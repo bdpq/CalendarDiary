@@ -1,10 +1,1 @@
-package xyz.luan.audioplayers.source
-
-import android.media.MediaPlayer
-import xyz.luan.audioplayers.player.SoundPoolPlayer
-
-// TODO(luan) replace this indirection with a sealed interface once we have that option!
-interface Source {
-    fun setForMediaPlayer(mediaPlayer: MediaPlayer)
-    fun setForSoundPool(soundPoolPlayer: SoundPoolPlayer)
-}
+cGFja2FnZSB4eXoubHVhbi5hdWRpb3BsYXllcnMuc291cmNlCgppbXBvcnQgYW5kcm9pZC5tZWRpYS5NZWRpYVBsYXllcgppbXBvcnQgeHl6Lmx1YW4uYXVkaW9wbGF5ZXJzLnBsYXllci5Tb3VuZFBvb2xQbGF5ZXIKCi8vIFRPRE8obHVhbikgcmVwbGFjZSB0aGlzIGluZGlyZWN0aW9uIHdpdGggYSBzZWFsZWQgaW50ZXJmYWNlIG9uY2Ugd2UgaGF2ZSB0aGF0IG9wdGlvbiEKaW50ZXJmYWNlIFNvdXJjZSB7CiAgICBmdW4gc2V0Rm9yTWVkaWFQbGF5ZXIobWVkaWFQbGF5ZXI6IE1lZGlhUGxheWVyKQogICAgZnVuIHNldEZvclNvdW5kUG9vbChzb3VuZFBvb2xQbGF5ZXI6IFNvdW5kUG9vbFBsYXllcikKfQo=
