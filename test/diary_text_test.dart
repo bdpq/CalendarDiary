@@ -1,1 +1,105 @@
-Ly8g5pel6K6w57qv5paH5pys5qC85byP5YyW5Y2V5YWD5rWL6K+VCi8vCi8vIGBsaWIvdXNlcl9kYXRhL2RpYXJ5X3RleHQuZGFydGAg5Yi75oSP5LiN5a+85YWlIEZsdXR0ZXIgLyDmj5Lku7bvvIzlsZ7kuo7nuq/pgLvovpHvvIwKLy8g5Zug5q2k6L+Z6YeM55qE5pat6KiA5peg6ZyA5Lu75L2V5bmz5Y+w546v5aKD5Y2z5Y+v5oiQ56uL44CCCmltcG9ydCAncGFja2FnZTpmbHV0dGVyX3Rlc3QvZmx1dHRlcl90ZXN0LmRhcnQnOwppbXBvcnQgJ3BhY2thZ2U6Y2FsZW5kYXJkaWFyeS91c2VyX2RhdGEvZGlhcnlfdGV4dC5kYXJ0JzsKCnZvaWQgbWFpbigpIHsKICBncm91cCgnZGlhcnlQcmV2aWV3VGV4dCcsICgpIHsKICAgIHRlc3QoJ+epuuWGheWuueS4jue6r+epuueZvSDihpIg56m65LiyJywgKCkgewogICAgICBleHBlY3QoZGlhcnlQcmV2aWV3VGV4dCgnJyksICcnKTsKICAgICAgZXhwZWN0KGRpYXJ5UHJldmlld1RleHQoJyAgIFxuICAnKSwgJycpOwogICAgfSk7CgogICAgdGVzdCgn5o2i6KGM5ZCI5bm25Li656m65qC877yM5bm25Y675o6J6aaW5bC+56m655m9JywgKCkgewogICAgICBleHBlY3QoZGlhcnlQcmV2aWV3VGV4dCgnIOesrOS4gOihjFxu56ys5LqM6KGMIFxuJyksICfnrKzkuIDooYwg56ys5LqM6KGMJyk7CiAgICB9KTsKCiAgICB0ZXN0KCfmgbDlpb0gNjAg5a2X5LiN5oiq5patJywgKCkgewogICAgICBmaW5hbCBleGFjdGx5NjAgPSAn5a2XJyAqIDYwOwogICAgICBleHBlY3QoZGlhcnlQcmV2aWV3VGV4dChleGFjdGx5NjApLCBleGFjdGx5NjApOwogICAgICBleHBlY3QoZGlhcnlQcmV2aWV3VGV4dChleGFjdGx5NjApLmxlbmd0aCwgNjApOwogICAgfSk7CgogICAgdGVzdCgnNjEg5a2X5oiq5pat5Li6IDYwIOWtlyArIOecgeeVpeWPtycsICgpIHsKICAgICAgZXhwZWN0KGRpYXJ5UHJldmlld1RleHQoJ+WtlycgKiA2MSksICckeyflrZcnICogNjB94oCmJyk7CiAgICB9KTsKICB9KTsKCiAgZ3JvdXAoJ2RpYXJ5TWVkaWFMYWJlbCcsICgpIHsKICAgIHRlc3QoJ+S4ieexu+Wdh+S4uiAwIOKGkiDnqbrkuLInLCAoKSB7CiAgICAgIGV4cGVjdCgKICAgICAgICBkaWFyeU1lZGlhTGFiZWwoaW1hZ2VDb3VudDogMCwgdmlkZW9Db3VudDogMCwgYXVkaW9Db3VudDogMCksCiAgICAgICAgJycsCiAgICAgICk7CiAgICB9KTsKCiAgICB0ZXN0KCfljZXnsbvlnosnLCAoKSB7CiAgICAgIGV4cGVjdChkaWFyeU1lZGlhTGFiZWwoaW1hZ2VDb3VudDogMywgdmlkZW9Db3VudDogMCwgYXVkaW9Db3VudDogMCksICcz5Zu+Jyk7CiAgICAgIGV4cGVjdChkaWFyeU1lZGlhTGFiZWwoaW1hZ2VDb3VudDogMCwgdmlkZW9Db3VudDogMSwgYXVkaW9Db3VudDogMCksICcx6KeG6aKRJyk7CiAgICAgIGV4cGVjdChkaWFyeU1lZGlhTGFiZWwoaW1hZ2VDb3VudDogMCwgdmlkZW9Db3VudDogMCwgYXVkaW9Db3VudDogMiksICcy6K+t6Z+zJyk7CiAgICB9KTsKCiAgICB0ZXN0KCflpJrnsbvlnovmjIkg5Zu+IMK3IOinhumikSDCtyDor63pn7Mg6aG65bqP6L+e5o6lJywgKCkgewogICAgICBleHBlY3QoCiAgICAgICAgZGlhcnlNZWRpYUxhYmVsKGltYWdlQ291bnQ6IDMsIHZpZGVvQ291bnQ6IDEsIGF1ZGlvQ291bnQ6IDIpLAogICAgICAgICcz5Zu+IMK3IDHop4bpopEgwrcgMuivremfsycsCiAgICAgICk7CiAgICB9KTsKCiAgICB0ZXN0KCfot7Pov4fkuLogMCDnmoTnsbvlnosnLCAoKSB7CiAgICAgIGV4cGVjdCgKICAgICAgICBkaWFyeU1lZGlhTGFiZWwoaW1hZ2VDb3VudDogMiwgdmlkZW9Db3VudDogMCwgYXVkaW9Db3VudDogMSksCiAgICAgICAgJzLlm74gwrcgMeivremfsycsCiAgICAgICk7CiAgICB9KTsKICB9KTsKCiAgZ3JvdXAoJ21lZGlhRHVyYXRpb25UZXh0JywgKCkgewogICAgdGVzdCgn6Z2e5q2j5YC8IOKGkiDnqbrkuLLvvIjmnKrph4fpm4bliLDml7bplb/ml7bpmpDol4/or6XlrZfmrrXvvIknLCAoKSB7CiAgICAgIGV4cGVjdChtZWRpYUR1cmF0aW9uVGV4dCgwKSwgJycpOwogICAgICBleHBlY3QobWVkaWFEdXJhdGlvblRleHQoLTEpLCAnJyk7CiAgICB9KTsKCiAgICB0ZXN0KCfkuI3otrMgMSDliIbpkp/lj6rmmL7npLrnp5InLCAoKSB7CiAgICAgIGV4cGVjdChtZWRpYUR1cmF0aW9uVGV4dCg3MDAwKSwgJzfnp5InKTsKICAgICAgZXhwZWN0KG1lZGlhRHVyYXRpb25UZXh0KDU5OTk5KSwgJzU556eSJyk7CiAgICB9KTsKCiAgICB0ZXN0KCfmlbTliIbpkp/ooaUgMCDnp5InLCAoKSB7CiAgICAgIGV4cGVjdChtZWRpYUR1cmF0aW9uVGV4dCg2MDAwMCksICcx5YiGMOenkicpOwogICAgfSk7CgogICAgdGVzdCgn5YiG56eS57uE5ZCI77yb6LaF6L+HIDYwIOWIhuS4jei/m+S9jeS4uuWwj+aXticsICgpIHsKICAgICAgZXhwZWN0KG1lZGlhRHVyYXRpb25UZXh0KDgzMDAwKSwgJzHliIYyM+enkicpOwogICAgICBleHBlY3QobWVkaWFEdXJhdGlvblRleHQoMzY2MTAwMCksICc2MeWIhjHnp5InKTsKICAgIH0pOwoKICAgIHRlc3QoJ+i+ueeVjO+8mjk5OW1zIOWboOaVtOmZpOaIquaWreS4uiAwIOenku+8iOW9k+WJjeWunueOsOeahOaXouacieihjOS4uu+8iScsICgpIHsKICAgICAgZXhwZWN0KG1lZGlhRHVyYXRpb25UZXh0KDk5OSksICcw56eSJyk7CiAgICB9KTsKICB9KTsKCiAgZ3JvdXAoJ21lZGlhU2l6ZVRleHQnLCAoKSB7CiAgICB0ZXN0KCfpnZ7mraPlgLwg4oaSIOepuuS4sicsICgpIHsKICAgICAgZXhwZWN0KG1lZGlhU2l6ZVRleHQoMCksICcnKTsKICAgICAgZXhwZWN0KG1lZGlhU2l6ZVRleHQoLTUpLCAnJyk7CiAgICB9KTsKCiAgICB0ZXN0KCflsI/kuo4gMUtCIOeUqCBCJywgKCkgewogICAgICBleHBlY3QobWVkaWFTaXplVGV4dCgxKSwgJzEgQicpOwogICAgICBleHBlY3QobWVkaWFTaXplVGV4dCgxMDIzKSwgJzEwMjMgQicpOwogICAgfSk7CgogICAgdGVzdCgnS0Ig5Y+W5pW077yaMTAyNEIg5Y2zIDFLQicsICgpIHsKICAgICAgZXhwZWN0KG1lZGlhU2l6ZVRleHQoMTAyNCksICcxIEtCJyk7CiAgICAgIGV4cGVjdChtZWRpYVNpemVUZXh0KDEwMjQgKiAxMiksICcxMiBLQicpOwogICAgfSk7CgogICAgdGVzdCgnTUIg5L+d55WZ5LiA5L2N5bCP5pWwJywgKCkgewogICAgICBleHBlY3QobWVkaWFTaXplVGV4dCgxMDI0ICogMTAyNCksICcxLjAgTUInKTsKICAgICAgZXhwZWN0KG1lZGlhU2l6ZVRleHQoKDMuNCAqIDEwMjQgKiAxMDI0KS5yb3VuZCgpKSwgJzMuNCBNQicpOwogICAgfSk7CiAgfSk7Cn0K
+// 日记纯文本格式化单元测试
+//
+// `lib/user_data/diary_text.dart` 刻意不导入 Flutter / 插件，属于纯逻辑，
+// 因此这里的断言无需任何平台环境即可成立。
+import 'package:flutter_test/flutter_test.dart';
+import 'package:calendardiary/user_data/diary_text.dart';
+
+void main() {
+  group('diaryPreviewText', () {
+    test('空内容与纯空白 → 空串', () {
+      expect(diaryPreviewText(''), '');
+      expect(diaryPreviewText('   \n  '), '');
+    });
+
+    test('换行合并为空格，并去掉首尾空白', () {
+      expect(diaryPreviewText(' 第一行\n第二行 \n'), '第一行 第二行');
+    });
+
+    test('恰好 60 字不截断', () {
+      final exactly60 = '字' * 60;
+      expect(diaryPreviewText(exactly60), exactly60);
+      expect(diaryPreviewText(exactly60).length, 60);
+    });
+
+    test('61 字截断为 60 字 + 省略号', () {
+      expect(diaryPreviewText('字' * 61), '${'字' * 60}…');
+    });
+  });
+
+  group('diaryMediaLabel', () {
+    test('三类均为 0 → 空串', () {
+      expect(
+        diaryMediaLabel(imageCount: 0, videoCount: 0, audioCount: 0),
+        '',
+      );
+    });
+
+    test('单类型', () {
+      expect(diaryMediaLabel(imageCount: 3, videoCount: 0, audioCount: 0), '3图');
+      expect(diaryMediaLabel(imageCount: 0, videoCount: 1, audioCount: 0), '1视频');
+      expect(diaryMediaLabel(imageCount: 0, videoCount: 0, audioCount: 2), '2语音');
+    });
+
+    test('多类型按 图 · 视频 · 语音 顺序连接', () {
+      expect(
+        diaryMediaLabel(imageCount: 3, videoCount: 1, audioCount: 2),
+        '3图 · 1视频 · 2语音',
+      );
+    });
+
+    test('跳过为 0 的类型', () {
+      expect(
+        diaryMediaLabel(imageCount: 2, videoCount: 0, audioCount: 1),
+        '2图 · 1语音',
+      );
+    });
+  });
+
+  group('mediaDurationText', () {
+    test('非正值 → 空串（未采集到时长时隐藏该字段）', () {
+      expect(mediaDurationText(0), '');
+      expect(mediaDurationText(-1), '');
+    });
+
+    test('不足 1 分钟只显示秒', () {
+      expect(mediaDurationText(7000), '7秒');
+      expect(mediaDurationText(59999), '59秒');
+    });
+
+    test('整分钟补 0 秒', () {
+      expect(mediaDurationText(60000), '1分0秒');
+    });
+
+    test('分秒组合；超过 60 分不进位为小时', () {
+      expect(mediaDurationText(83000), '1分23秒');
+      expect(mediaDurationText(3661000), '61分1秒');
+    });
+
+    test('边界：999ms 因整除截断为 0 秒（当前实现的既有行为）', () {
+      expect(mediaDurationText(999), '0秒');
+    });
+  });
+
+  group('mediaSizeText', () {
+    test('非正值 → 空串', () {
+      expect(mediaSizeText(0), '');
+      expect(mediaSizeText(-5), '');
+    });
+
+    test('小于 1KB 用 B', () {
+      expect(mediaSizeText(1), '1 B');
+      expect(mediaSizeText(1023), '1023 B');
+    });
+
+    test('KB 取整：1024B 即 1KB', () {
+      expect(mediaSizeText(1024), '1 KB');
+      expect(mediaSizeText(1024 * 12), '12 KB');
+    });
+
+    test('MB 保留一位小数', () {
+      expect(mediaSizeText(1024 * 1024), '1.0 MB');
+      expect(mediaSizeText((3.4 * 1024 * 1024).round()), '3.4 MB');
+    });
+  });
+}

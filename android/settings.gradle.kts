@@ -1,1 +1,29 @@
-cGx1Z2luTWFuYWdlbWVudCB7CiAgICB2YWwgZmx1dHRlclNka1BhdGggPQogICAgICAgIHJ1biB7CiAgICAgICAgICAgIHZhbCBwcm9wZXJ0aWVzID0gamF2YS51dGlsLlByb3BlcnRpZXMoKQogICAgICAgICAgICBmaWxlKCJsb2NhbC5wcm9wZXJ0aWVzIikuaW5wdXRTdHJlYW0oKS51c2UgeyBwcm9wZXJ0aWVzLmxvYWQoaXQpIH0KICAgICAgICAgICAgdmFsIGZsdXR0ZXJTZGtQYXRoID0gcHJvcGVydGllcy5nZXRQcm9wZXJ0eSgiZmx1dHRlci5zZGsiKQogICAgICAgICAgICByZXF1aXJlKGZsdXR0ZXJTZGtQYXRoICE9IG51bGwpIHsgImZsdXR0ZXIuc2RrIG5vdCBzZXQgaW4gbG9jYWwucHJvcGVydGllcyIgfQogICAgICAgICAgICBmbHV0dGVyU2RrUGF0aAogICAgICAgIH0KCiAgICBpbmNsdWRlQnVpbGQoIiRmbHV0dGVyU2RrUGF0aC9wYWNrYWdlcy9mbHV0dGVyX3Rvb2xzL2dyYWRsZSIpCgogICAgcmVwb3NpdG9yaWVzIHsKICAgICAgICBtYXZlbiB7IHVybCA9IHVyaSgiaHR0cHM6Ly9tYXZlbi5hbGl5dW4uY29tL3JlcG9zaXRvcnkvZ3JhZGxlLXBsdWdpbiIpIH0KICAgICAgICBtYXZlbiB7IHVybCA9IHVyaSgiaHR0cHM6Ly9tYXZlbi5hbGl5dW4uY29tL3JlcG9zaXRvcnkvZ29vZ2xlIikgfQogICAgICAgIG1hdmVuIHsgdXJsID0gdXJpKCJodHRwczovL21hdmVuLmFsaXl1bi5jb20vcmVwb3NpdG9yeS9wdWJsaWMiKSB9CiAgICAgICAgZ29vZ2xlKCkKICAgICAgICBtYXZlbkNlbnRyYWwoKQogICAgICAgIGdyYWRsZVBsdWdpblBvcnRhbCgpCiAgICB9Cn0KCnBsdWdpbnMgewogICAgaWQoImRldi5mbHV0dGVyLmZsdXR0ZXItcGx1Z2luLWxvYWRlciIpIHZlcnNpb24gIjEuMC4wIgogICAgaWQoImNvbS5hbmRyb2lkLmFwcGxpY2F0aW9uIikgdmVyc2lvbiAiOS4xLjEiIGFwcGx5IGZhbHNlCiAgICBpZCgib3JnLmpldGJyYWlucy5rb3RsaW4uYW5kcm9pZCIpIHZlcnNpb24gIjIuMi4yMCIgYXBwbHkgZmFsc2UKfQoKaW5jbHVkZSgiOmFwcCIpCg==
+pluginManagement {
+    val flutterSdkPath =
+        run {
+            val properties = java.util.Properties()
+            file("local.properties").inputStream().use { properties.load(it) }
+            val flutterSdkPath = properties.getProperty("flutter.sdk")
+            require(flutterSdkPath != null) { "flutter.sdk not set in local.properties" }
+            flutterSdkPath
+        }
+
+    includeBuild("$flutterSdkPath/packages/flutter_tools/gradle")
+
+    repositories {
+        maven { url = uri("https://maven.aliyun.com/repository/gradle-plugin") }
+        maven { url = uri("https://maven.aliyun.com/repository/google") }
+        maven { url = uri("https://maven.aliyun.com/repository/public") }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id("dev.flutter.flutter-plugin-loader") version "1.0.0"
+    id("com.android.application") version "9.1.1" apply false
+    id("org.jetbrains.kotlin.android") version "2.2.20" apply false
+}
+
+include(":app")

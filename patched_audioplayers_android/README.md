@@ -1,1 +1,23 @@
-PHAgYWxpZ249ImNlbnRlciI+CiAgPGEgaHJlZj0iaHR0cHM6Ly9wdWIuZGV2L3BhY2thZ2VzL2F1ZGlvcGxheWVycyI+CiAgICA8aW1nIGFsdD0iQXVkaW9QbGF5ZXJzIiBoZWlnaHQ9IjE1MHB4IiBzcmM9Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9ibHVlZmlyZXRlYW0vYXVkaW9wbGF5ZXJzL21haW4vaW1hZ2VzL2xvZ29fYXBfY29tcGFjdC5zdmciPgogIDwvYT4KPC9wPgoKLS0tCgojIGF1ZGlvcGxheWVyc19hbmRyb2lkCjxwPgogIDxhIHRpdGxlPSJQdWIiIGhyZWY9Imh0dHBzOi8vcHViLmRldi9wYWNrYWdlcy9hdWRpb3BsYXllcnNfYW5kcm9pZCI+PGltZyBzcmM9Imh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vcHViL3YvYXVkaW9wbGF5ZXJzX2FuZHJvaWQuc3ZnP3N0eWxlPXBvcG91dCZpbmNsdWRlX3ByZXJlbGVhc2VzIi8+PC9hPgogIDxhIHRpdGxlPSJCdWlsZCBTdGF0dXMiIGhyZWY9Imh0dHBzOi8vZ2l0aHViLmNvbS9ibHVlZmlyZXRlYW0vYXVkaW9wbGF5ZXJzL2FjdGlvbnM/cXVlcnk9d29ya2Zsb3clM0FidWlsZCticmFuY2glM0FtYWluIj48aW1nIHNyYz0iaHR0cHM6Ly9naXRodWIuY29tL2JsdWVmaXJldGVhbS9hdWRpb3BsYXllcnMvYWN0aW9ucy93b3JrZmxvd3MvYnVpbGQueW1sL2JhZGdlLnN2Zz9icmFuY2g9bWFpbiIvPjwvYT4KICA8YSB0aXRsZT0iRGlzY29yZCIgaHJlZj0iaHR0cHM6Ly9kaXNjb3JkLmdnL3B4ckJteTQiPjxpbWcgc3JjPSJodHRwczovL2ltZy5zaGllbGRzLmlvL2Rpc2NvcmQvNTA5NzE0NTE4MDA4NTI4ODk2LnN2ZyIvPjwvYT4KICA8YSB0aXRsZT0iTWVsb3MiIGhyZWY9Imh0dHBzOi8vZ2l0aHViLmNvbS9pbnZlcnRhc2UvbWVsb3MiPjxpbWcgc3JjPSJodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL21haW50YWluZWQlMjB3aXRoLW1lbG9zLWY3MDBmZi5zdmciLz48L2E+CjwvcD4KClRoZSBBbmRyb2lkIGltcGxlbWVudGF0aW9uIG9mIFtgYXVkaW9wbGF5ZXJzYF0oaHR0cHM6Ly9wdWIuZGV2L3BhY2thZ2VzL2F1ZGlvcGxheWVycykuCgojIyBVc2FnZQoKVGhpcyBwYWNrYWdlIGlzIFtlbmRvcnNlZF0oaHR0cHM6Ly9mbHV0dGVyLmRldi9kb2NzL2RldmVsb3BtZW50L3BhY2thZ2VzLWFuZC1wbHVnaW5zL2RldmVsb3BpbmctcGFja2FnZXMjZW5kb3JzZWQtZmVkZXJhdGVkLXBsdWdpbiksCndoaWNoIG1lYW5zIHlvdSBjYW4gc2ltcGx5IHVzZSBgYXVkaW9wbGF5ZXJzYCBub3JtYWxseS4gClRoaXMgcGFja2FnZSB3aWxsIGJlIGF1dG9tYXRpY2FsbHkgaW5jbHVkZWQgaW4geW91ciBhcHAgd2hlbiB5b3UgZG8sIHNvIHlvdSBkbyBub3QgbmVlZCB0byBhZGQgaXQgdG8geW91ciBgcHVic3BlYy55YW1sYC4K
+<p align="center">
+  <a href="https://pub.dev/packages/audioplayers">
+    <img alt="AudioPlayers" height="150px" src="https://raw.githubusercontent.com/bluefireteam/audioplayers/main/images/logo_ap_compact.svg">
+  </a>
+</p>
+
+---
+
+# audioplayers_android
+<p>
+  <a title="Pub" href="https://pub.dev/packages/audioplayers_android"><img src="https://img.shields.io/pub/v/audioplayers_android.svg?style=popout&include_prereleases"/></a>
+  <a title="Build Status" href="https://github.com/bluefireteam/audioplayers/actions?query=workflow%3Abuild+branch%3Amain"><img src="https://github.com/bluefireteam/audioplayers/actions/workflows/build.yml/badge.svg?branch=main"/></a>
+  <a title="Discord" href="https://discord.gg/pxrBmy4"><img src="https://img.shields.io/discord/509714518008528896.svg"/></a>
+  <a title="Melos" href="https://github.com/invertase/melos"><img src="https://img.shields.io/badge/maintained%20with-melos-f700ff.svg"/></a>
+</p>
+
+The Android implementation of [`audioplayers`](https://pub.dev/packages/audioplayers).
+
+## Usage
+
+This package is [endorsed](https://flutter.dev/docs/development/packages-and-plugins/developing-packages#endorsed-federated-plugin),
+which means you can simply use `audioplayers` normally. 
+This package will be automatically included in your app when you do, so you do not need to add it to your `pubspec.yaml`.

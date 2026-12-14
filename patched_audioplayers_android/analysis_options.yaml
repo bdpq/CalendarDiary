@@ -1,1 +1,4 @@
-IyDmnKzlnLDooaXkuIHljIXvvJrku4Xku6UgcGF0aCDopobnm5blj4LkuI7kuLvlt6XnqIvmnoTlu7rvvIzoh6rouqvkuI3miafooYwgcHViIGdldOOAggojIOS4iua4uOWOn+aWh+S7tiBpbmNsdWRlIOeahCBmbGFtZV9saW50IOS4jeS8mumajyBwYXRoIOimhuebluWuieijhe+8jAojIOS8muaKpSBpbmNsdWRlX2ZpbGVfbm90X2ZvdW5kIOWZquWjsO+8m+i/memHjOS4jeW8leWFpeS7u+S9lSBpbmNsdWRl77yMCiMg5Luj56CB6aOO5qC857uf5LiA55Sx5Li75bel56iL55qEIGFuYWx5c2lzX29wdGlvbnMueWFtbCDnuqbmnZ/jgIIK
+# 本地补丁包：仅以 path 覆盖参与主工程构建，自身不执行 pub get。
+# 上游原文件 include 的 flame_lint 不会随 path 覆盖安装，
+# 会报 include_file_not_found 噪声；这里不引入任何 include，
+# 代码风格统一由主工程的 analysis_options.yaml 约束。

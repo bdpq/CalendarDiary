@@ -1,1 +1,8 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHBhdGhzIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+CiAgICA8Y2FjaGUtcGF0aCBuYW1lPSJjYWNoZSIgcGF0aD0iLiIgLz4KICAgIDxmaWxlcy1wYXRoIG5hbWU9ImZpbGVzIiBwYXRoPSIuIiAvPgogICAgPGV4dGVybmFsLXBhdGggbmFtZT0iZXh0ZXJuYWwiIHBhdGg9Ii4iIC8+CiAgICA8ZXh0ZXJuYWwtZmlsZXMtcGF0aCBuYW1lPSJleHRlcm5hbF9maWxlcyIgcGF0aD0iLiIgLz4KICAgIDxleHRlcm5hbC1jYWNoZS1wYXRoIG5hbWU9ImV4dGVybmFsX2NhY2hlIiBwYXRoPSIuIiAvPgo8L3BhdGhzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="cache" path="." />
+    <files-path name="files" path="." />
+    <external-path name="external" path="." />
+    <external-files-path name="external_files" path="." />
+    <external-cache-path name="external_cache" path="." />
+</paths>

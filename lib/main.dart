@@ -1,1 +1,86 @@
-aW1wb3J0ICdkYXJ0OmFzeW5jJzsKCmltcG9ydCAncGFja2FnZTpjdXBlcnRpbm9fdWkvY3VwZXJ0aW5vX3VpLmRhcnQnOwppbXBvcnQgJ3BhY2thZ2U6bWF0ZXJpYWxfdWkvbWF0ZXJpYWxfdWkuZGFydCc7CmltcG9ydCAncGFja2FnZTpmbHV0dGVyL3NlcnZpY2VzLmRhcnQnOwovLyBmbHV0dGVyX2xvY2FsaXphdGlvbnMg5LiO5ouG5YiG5ZCO55qEIG1hdGVyaWFsX3VpL2N1cGVydGlub191aSDlrZjlnKjlkIzlkI0gZGVsZWdhdGXvvIwKLy8g6L+Z6YeM6ZqQ6JeP5Yay56qB56ym5Y+377yM57uf5LiA55So5paw5YyF5a+85Ye655qEIGRlbGVnYXRl77yI5LiL5pa5IGxvY2FsaXphdGlvbnNEZWxlZ2F0ZXPvvIkKaW1wb3J0ICdwYWNrYWdlOmZsdXR0ZXJfbG9jYWxpemF0aW9ucy9mbHV0dGVyX2xvY2FsaXphdGlvbnMuZGFydCcKICAgIGhpZGUgR2xvYmFsTWF0ZXJpYWxMb2NhbGl6YXRpb25zLCBHbG9iYWxDdXBlcnRpbm9Mb2NhbGl6YXRpb25zOwoKaW1wb3J0ICdob21lL2FwcF9sb2NrX2dhdGUuZGFydCc7CmltcG9ydCAnaG9tZS9ob21lcGFnZS5kYXJ0JzsKaW1wb3J0ICd1c2VyX2RhdGEvZGlhcnlfZGF0YWJhc2UuZGFydCc7CmltcG9ydCAndXNlcl9kYXRhL3Rhc2tfcmVtaW5kZXIuZGFydCc7CmltcG9ydCAndGhlbWUvYXBwX2NvbG9ycy5kYXJ0JzsKCnZvaWQgbWFpbigpIHsKICBXaWRnZXRzRmx1dHRlckJpbmRpbmcuZW5zdXJlSW5pdGlhbGl6ZWQoKTsKICAvLyDkuovpobnpl7npkp/mj5DphpLvvJrliJ3lp4vljJbpgJrnn6XmuKDpgZPvvIzlubblnKjlkK/liqjml7bph43mjpLmnKrliLDmnJ/mj5DphpIKICBUYXNrUmVtaW5kZXJTZXJ2aWNlLmluc3RhbmNlLmluaXQoKTsKICAvLyDlqpLkvZPlraTlhL/mlofku7bmuIXmiavvvJrliKDmjonjgIzmnKrooqvku7vkvZXml6XorrDlvJXnlKjkuJTlt7LlrZjlnKjotoXov4cgMjQg5bCP5pe244CN55qE5paH5Lu277yMCiAgLy8g5YWc5bqV6KaG55uW44CM5b2V6Z+zL+mAieWbvuWQjuacquS/neWtmOOAgemaj+WQjui/m+eoi+iiq+ezu+e7n+adgOatu+OAjeWvvOiHtOeahOaui+eVmeOAggogIC8vIOWQjuWPsOmdmem7mOaJp+ihjO+8jOWksei0peS4jeW9seWTjeWQr+WKqO+8iOivpuingSBEaWFyeURhdGFiYXNlLnB1cmdlT3JwaGFuTWVkaWHvvIkKICB1bmF3YWl0ZWQoRGlhcnlEYXRhYmFzZS5pbnN0YW5jZS5wdXJnZU9ycGhhbk1lZGlhKCkpOwogIC8vIOezu+e7n+agj+S4jiBBcHAg6IOM5pmv57uf5LiA5Li655m96Imy77ya54q25oCB5qCP6YCP5piOICsg5rex6Imy5Zu+5qCH77yMCiAgLy8g57O757uf5a+86Iiq5qCP55m96ImyICsg5rex6Imy5Zu+5qCH77yIQW5kcm9pZCAxNSsg5by65Yi2IGVkZ2UtdG8tZWRnZSDml7bvvIwKICAvLyDlr7zoiKrmoI/ljLrln5/kvJrpgI/lh7ogQXBwIOiHqui6q+iDjOaZr++8jOW6lemDqCBUYWIg5qCP5Li655m96Imy5Y2z5L+d5oyB5LiA6Ie077yJCiAgU3lzdGVtQ2hyb21lLnNldEVuYWJsZWRTeXN0ZW1VSU1vZGUoU3lzdGVtVWlNb2RlLmVkZ2VUb0VkZ2UpOwogIFN5c3RlbUNocm9tZS5zZXRTeXN0ZW1VSU92ZXJsYXlTdHlsZShjb25zdCBTeXN0ZW1VaU92ZXJsYXlTdHlsZSgKICAgIHN0YXR1c0JhckNvbG9yOiBDb2xvcnMudHJhbnNwYXJlbnQsCiAgICBzdGF0dXNCYXJJY29uQnJpZ2h0bmVzczogQnJpZ2h0bmVzcy5kYXJrLAogICAgc3lzdGVtTmF2aWdhdGlvbkJhckNvbG9yOiBDb2xvcnMud2hpdGUsCiAgICBzeXN0ZW1OYXZpZ2F0aW9uQmFyRGl2aWRlckNvbG9yOiBDb2xvcnMudHJhbnNwYXJlbnQsCiAgICBzeXN0ZW1OYXZpZ2F0aW9uQmFySWNvbkJyaWdodG5lc3M6IEJyaWdodG5lc3MuZGFyaywKICAgIHN5c3RlbU5hdmlnYXRpb25CYXJDb250cmFzdEVuZm9yY2VkOiBmYWxzZSwKICApKTsKICBydW5BcHAoY29uc3QgV2FubmlhbkRpYXJ5QXBwKCkpOwp9CgpjbGFzcyBXYW5uaWFuRGlhcnlBcHAgZXh0ZW5kcyBTdGF0ZWxlc3NXaWRnZXQgewogIGNvbnN0IFdhbm5pYW5EaWFyeUFwcCh7c3VwZXIua2V5fSk7CgogIEBvdmVycmlkZQogIFdpZGdldCBidWlsZChCdWlsZENvbnRleHQgY29udGV4dCkgewogICAgLy8g5rK/55So5Y6f5bCP5p6j5pel5Y6G6YWN6Imy5Z+66LCD77yaI0MzOEQ0QiDmj4/ovrkgLyAjRkNGNkYxIOW6lQogICAgY29uc3Qgc2VlZCA9IEFwcENvbG9ycy5wcmltYXJ5OwogICAgZmluYWwgc2NoZW1lID0gQ29sb3JTY2hlbWUuZnJvbVNlZWQoCiAgICAgIHNlZWRDb2xvcjogc2VlZCwKICAgICAgcHJpbWFyeTogc2VlZCwKICAgICAgc2Vjb25kYXJ5OiBBcHBDb2xvcnMuZ3JlZW4sCiAgICAgIHN1cmZhY2U6IEFwcENvbG9ycy5zdXJmYWNlV2FybSwKICAgICk7CgogICAgcmV0dXJuIE1hdGVyaWFsQXBwKAogICAgICB0aXRsZTogJ+aXpeWOhuaXpeiusCcsCiAgICAgIGRlYnVnU2hvd0NoZWNrZWRNb2RlQmFubmVyOiBmYWxzZSwKICAgICAgLy8g5Lit5paH5pys5Zyw5YyW77ya5pel5pyfL+aXtumXtOmAieaLqeWZqOetieezu+e7n+e7hOS7tuaMiemSruS4juaciOS7veaYvuekuuS4reaWhwogICAgICBsb2NhbGU6IGNvbnN0IExvY2FsZSgnemgnLCAnQ04nKSwKICAgICAgc3VwcG9ydGVkTG9jYWxlczogY29uc3QgW0xvY2FsZSgnemgnLCAnQ04nKSwgTG9jYWxlKCdlbicsICdVUycpXSwKICAgICAgbG9jYWxpemF0aW9uc0RlbGVnYXRlczogY29uc3QgWwogICAgICAgIEdsb2JhbE1hdGVyaWFsTG9jYWxpemF0aW9ucy5kZWxlZ2F0ZSwKICAgICAgICBHbG9iYWxXaWRnZXRzTG9jYWxpemF0aW9ucy5kZWxlZ2F0ZSwKICAgICAgICBHbG9iYWxDdXBlcnRpbm9Mb2NhbGl6YXRpb25zLmRlbGVnYXRlLAogICAgICBdLAogICAgICB0aGVtZTogVGhlbWVEYXRhKAogICAgICAgIGNvbG9yU2NoZW1lOiBzY2hlbWUsCiAgICAgICAgdXNlTWF0ZXJpYWwzOiB0cnVlLAogICAgICAgIHNjYWZmb2xkQmFja2dyb3VuZENvbG9yOiBDb2xvcnMud2hpdGUsCiAgICAgICAgYXBwQmFyVGhlbWU6IGNvbnN0IEFwcEJhclRoZW1lKAogICAgICAgICAgYmFja2dyb3VuZENvbG9yOiBDb2xvcnMud2hpdGUsCiAgICAgICAgICBmb3JlZ3JvdW5kQ29sb3I6IEFwcENvbG9ycy50ZXh0U3Ryb25nLAogICAgICAgICAgZWxldmF0aW9uOiAwLAogICAgICAgICAgY2VudGVyVGl0bGU6IHRydWUsCiAgICAgICAgKSwKICAgICAgICBib3R0b21TaGVldFRoZW1lOiBjb25zdCBCb3R0b21TaGVldFRoZW1lRGF0YShiYWNrZ3JvdW5kQ29sb3I6IENvbG9ycy50cmFuc3BhcmVudCksCiAgICAgICAgZmlsbGVkQnV0dG9uVGhlbWU6IEZpbGxlZEJ1dHRvblRoZW1lRGF0YSgKICAgICAgICAgIHN0eWxlOiBGaWxsZWRCdXR0b24uc3R5bGVGcm9tKAogICAgICAgICAgICBiYWNrZ3JvdW5kQ29sb3I6IHNlZWQsCiAgICAgICAgICAgIHNoYXBlOiBSb3VuZGVkUmVjdGFuZ2xlQm9yZGVyKGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKDEwKSksCiAgICAgICAgICApLAogICAgICAgICksCiAgICAgICksCiAgICAgIGhvbWU6IGNvbnN0IEFwcExvY2tHYXRlKGNoaWxkOiBIb21lUGFnZSgpKSwKICAgICk7CiAgfQp9Cg==
+import 'dart:async';
+
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:flutter/services.dart';
+// flutter_localizations 与拆分后的 material_ui/cupertino_ui 存在同名 delegate，
+// 这里隐藏冲突符号，统一用新包导出的 delegate（下方 localizationsDelegates）
+import 'package:flutter_localizations/flutter_localizations.dart'
+    hide GlobalMaterialLocalizations, GlobalCupertinoLocalizations;
+
+import 'home/app_lock_gate.dart';
+import 'home/homepage.dart';
+import 'user_data/diary_database.dart';
+import 'user_data/task_reminder.dart';
+import 'theme/app_colors.dart';
+
+void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  // 事项闹钟提醒：初始化通知渠道，并在启动时重排未到期提醒
+  TaskReminderService.instance.init();
+  // 媒体孤儿文件清扫：删掉「未被任何日记引用且已存在超过 24 小时」的文件，
+  // 兜底覆盖「录音/选图后未保存、随后进程被系统杀死」导致的残留。
+  // 后台静默执行，失败不影响启动（详见 DiaryDatabase.purgeOrphanMedia）
+  unawaited(DiaryDatabase.instance.purgeOrphanMedia());
+  // 系统栏与 App 背景统一为白色：状态栏透明 + 深色图标，
+  // 系统导航栏白色 + 深色图标（Android 15+ 强制 edge-to-edge 时，
+  // 导航栏区域会透出 App 自身背景，底部 Tab 栏为白色即保持一致）
+  SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
+  SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle(
+    statusBarColor: Colors.transparent,
+    statusBarIconBrightness: Brightness.dark,
+    systemNavigationBarColor: Colors.white,
+    systemNavigationBarDividerColor: Colors.transparent,
+    systemNavigationBarIconBrightness: Brightness.dark,
+    systemNavigationBarContrastEnforced: false,
+  ));
+  runApp(const WannianDiaryApp());
+}
+
+class WannianDiaryApp extends StatelessWidget {
+  const WannianDiaryApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    // 沿用原小枣日历配色基调：#C38D4B 描边 / #FCF6F1 底
+    const seed = AppColors.primary;
+    final scheme = ColorScheme.fromSeed(
+      seedColor: seed,
+      primary: seed,
+      secondary: AppColors.green,
+      surface: AppColors.surfaceWarm,
+    );
+
+    return MaterialApp(
+      title: '日历日记',
+      debugShowCheckedModeBanner: false,
+      // 中文本地化：日期/时间选择器等系统组件按钮与月份显示中文
+      locale: const Locale('zh', 'CN'),
+      supportedLocales: const [Locale('zh', 'CN'), Locale('en', 'US')],
+      localizationsDelegates: const [
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+      ],
+      theme: ThemeData(
+        colorScheme: scheme,
+        useMaterial3: true,
+        scaffoldBackgroundColor: Colors.white,
+        appBarTheme: const AppBarTheme(
+          backgroundColor: Colors.white,
+          foregroundColor: AppColors.textStrong,
+          elevation: 0,
+          centerTitle: true,
+        ),
+        bottomSheetTheme: const BottomSheetThemeData(backgroundColor: Colors.transparent),
+        filledButtonTheme: FilledButtonThemeData(
+          style: FilledButton.styleFrom(
+            backgroundColor: seed,
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+          ),
+        ),
+      ),
+      home: const AppLockGate(child: HomePage()),
+    );
+  }
+}

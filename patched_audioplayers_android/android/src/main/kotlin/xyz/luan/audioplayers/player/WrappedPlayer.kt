@@ -1,1 +1,396 @@
-cGFja2FnZSB4eXoubHVhbi5hdWRpb3BsYXllcnMucGxheWVyCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQubWVkaWEuQXVkaW9NYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm1lZGlhLk1lZGlhUGxheWVyCmltcG9ydCB4eXoubHVhbi5hdWRpb3BsYXllcnMuQXVkaW9Db250ZXh0QW5kcm9pZAppbXBvcnQgeHl6Lmx1YW4uYXVkaW9wbGF5ZXJzLkF1ZGlvcGxheWVyc1BsdWdpbgppbXBvcnQgeHl6Lmx1YW4uYXVkaW9wbGF5ZXJzLkV2ZW50SGFuZGxlcgppbXBvcnQgeHl6Lmx1YW4uYXVkaW9wbGF5ZXJzLlBsYXllck1vZGUKaW1wb3J0IHh5ei5sdWFuLmF1ZGlvcGxheWVycy5QbGF5ZXJNb2RlLkxPV19MQVRFTkNZCmltcG9ydCB4eXoubHVhbi5hdWRpb3BsYXllcnMuUGxheWVyTW9kZS5NRURJQV9QTEFZRVIKaW1wb3J0IHh5ei5sdWFuLmF1ZGlvcGxheWVycy5SZWxlYXNlTW9kZQppbXBvcnQgeHl6Lmx1YW4uYXVkaW9wbGF5ZXJzLnNldFNwZWFrZXJwaG9uZU9uQ29tcGF0CmltcG9ydCB4eXoubHVhbi5hdWRpb3BsYXllcnMuc291cmNlLlNvdXJjZQppbXBvcnQga290bGluLm1hdGgubWluCgovLyBGb3Igc29tZSByZWFzb24gdGhpcyBjYW5ub3QgYmUgYWNjZXNzZWQgZnJvbSBNZWRpYVBsYXllci5NRURJQV9FUlJPUl9TWVNURU0KcHJpdmF0ZSBjb25zdCB2YWwgTUVESUFfRVJST1JfU1lTVEVNID0gLTIxNDc0ODM2NDgKCmNsYXNzIFdyYXBwZWRQbGF5ZXIgaW50ZXJuYWwgY29uc3RydWN0b3IoCiAgICBwcml2YXRlIHZhbCByZWY6IEF1ZGlvcGxheWVyc1BsdWdpbiwKICAgIHZhbCBldmVudEhhbmRsZXI6IEV2ZW50SGFuZGxlciwKICAgIHZhciBjb250ZXh0OiBBdWRpb0NvbnRleHRBbmRyb2lkLAogICAgcHJpdmF0ZSB2YWwgc291bmRQb29sTWFuYWdlcjogU291bmRQb29sTWFuYWdlciwKKSB7CiAgICBwcml2YXRlIHZhciBwbGF5ZXI6IFBsYXllcldyYXBwZXI/ID0gbnVsbAoKICAgIHZhciBzb3VyY2U6IFNvdXJjZT8gPSBudWxsCiAgICAgICAgc2V0KHZhbHVlKSB7CiAgICAgICAgICAgIGlmIChmaWVsZCAhPSB2YWx1ZSkgewogICAgICAgICAgICAgICAgaWYgKHZhbHVlICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgcGxheWVyID0gZ2V0T3JDcmVhdGVQbGF5ZXIoKQogICAgICAgICAgICAgICAgICAgIHBsYXllci5zZXRTb3VyY2UodmFsdWUpCiAgICAgICAgICAgICAgICAgICAgcGxheWVyLmNvbmZpZ0FuZFByZXBhcmUoKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICByZWxlYXNlZCA9IHRydWUKICAgICAgICAgICAgICAgICAgICBwcmVwYXJlZCA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgcGxheWluZyA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgcGxheWVyPy5yZWxlYXNlKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGZpZWxkID0gdmFsdWUKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHJlZi5oYW5kbGVQcmVwYXJlZCh0aGlzLCB0cnVlKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIHZhciB2b2x1bWUgPSAxLjBmCiAgICAgICAgc2V0KHZhbHVlKSB7CiAgICAgICAgICAgIGlmIChmaWVsZCAhPSB2YWx1ZSkgewogICAgICAgICAgICAgICAgZmllbGQgPSB2YWx1ZQogICAgICAgICAgICAgICAgaWYgKCFyZWxlYXNlZCkgewogICAgICAgICAgICAgICAgICAgIHBsYXllcj8uc2V0Vm9sdW1lQW5kQmFsYW5jZSh2YWx1ZSwgYmFsYW5jZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICB2YXIgYmFsYW5jZSA9IDAuMGYKICAgICAgICBzZXQodmFsdWUpIHsKICAgICAgICAgICAgaWYgKGZpZWxkICE9IHZhbHVlKSB7CiAgICAgICAgICAgICAgICBmaWVsZCA9IHZhbHVlCiAgICAgICAgICAgICAgICBpZiAoIXJlbGVhc2VkKSB7CiAgICAgICAgICAgICAgICAgICAgcGxheWVyPy5zZXRWb2x1bWVBbmRCYWxhbmNlKHZvbHVtZSwgdmFsdWUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgdmFyIHJhdGUgPSAxLjBmCiAgICAgICAgc2V0KHZhbHVlKSB7CiAgICAgICAgICAgIGlmIChmaWVsZCAhPSB2YWx1ZSkgewogICAgICAgICAgICAgICAgZmllbGQgPSB2YWx1ZQogICAgICAgICAgICAgICAgaWYgKHBsYXlpbmcpIHsKICAgICAgICAgICAgICAgICAgICBwbGF5ZXI/LnNldFJhdGUodmFsdWUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgdmFyIHJlbGVhc2VNb2RlID0gUmVsZWFzZU1vZGUuUkVMRUFTRQogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICBpZiAoZmllbGQgIT0gdmFsdWUpIHsKICAgICAgICAgICAgICAgIGZpZWxkID0gdmFsdWUKICAgICAgICAgICAgICAgIGlmICghcmVsZWFzZWQpIHsKICAgICAgICAgICAgICAgICAgICBwbGF5ZXI/LnNldExvb3BpbmcoaXNMb29waW5nKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIHZhbCBpc0xvb3Bpbmc6IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IHJlbGVhc2VNb2RlID09IFJlbGVhc2VNb2RlLkxPT1AKCiAgICB2YXIgcGxheWVyTW9kZTogUGxheWVyTW9kZSA9IE1FRElBX1BMQVlFUgogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICBpZiAoZmllbGQgIT0gdmFsdWUpIHsKICAgICAgICAgICAgICAgIGZpZWxkID0gdmFsdWUKCiAgICAgICAgICAgICAgICAvLyBpZiB0aGUgcGxheWVyIGV4aXN0cywgd2UgbmVlZCB0byByZS1jcmVhdGUgaXQgZnJvbSBzY3JhdGNoOwogICAgICAgICAgICAgICAgLy8gdGhpcyB3aWxsIHByb2JhYmx5IGNhdXNlIG11c2ljIHRvIHBhdXNlIGZvciBhIHNlY29uZAogICAgICAgICAgICAgICAgcGxheWVyPy5sZXQgewogICAgICAgICAgICAgICAgICAgIHNob3VsZFNlZWtUbyA9IG1heWJlR2V0Q3VycmVudFBvc2l0aW9uKCkKICAgICAgICAgICAgICAgICAgICBwcmVwYXJlZCA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgaXQucmVsZWFzZSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpbml0UGxheWVyKCkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICB2YXIgcmVsZWFzZWQgPSB0cnVlCgogICAgdmFyIHByZXBhcmVkOiBCb29sZWFuID0gZmFsc2UKICAgICAgICBzZXQodmFsdWUpIHsKICAgICAgICAgICAgaWYgKGZpZWxkICE9IHZhbHVlKSB7CiAgICAgICAgICAgICAgICBmaWVsZCA9IHZhbHVlCiAgICAgICAgICAgICAgICByZWYuaGFuZGxlUHJlcGFyZWQodGhpcywgdmFsdWUpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgdmFyIHBsYXlpbmcgPSBmYWxzZQogICAgdmFyIHNob3VsZFNlZWtUbyA9IC0xCgogICAgcHJpdmF0ZSB2YWwgZm9jdXNNYW5hZ2VyID0gRm9jdXNNYW5hZ2VyLmNyZWF0ZSgKICAgICAgICB0aGlzLAogICAgICAgIG9uR3JhbnRlZCA9IHsKICAgICAgICAgICAgLy8gQ2hlY2sgaWYgaW4gcGxheWluZyBzdGF0ZSwgYXMgdGhlIGZvY3VzIGNhbiBhbHNvIGJlIGdhaW5lZCBlLmcuIGFmdGVyIGEgcGhvbmUgY2FsbCwgZXZlbiBpZiBub3QgcGxheWluZy4KICAgICAgICAgICAgaWYgKHBsYXlpbmcpIHsKICAgICAgICAgICAgICAgIHBsYXllcj8uc3RhcnQoKQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICBvbkxvc3MgPSB7IGlzVHJhbnNpZW50IC0+CiAgICAgICAgICAgIGlmIChpc1RyYW5zaWVudCkgewogICAgICAgICAgICAgICAgLy8gRG8gbm90IGNoZWNrIG9yIHNldCBwbGF5aW5nIHN0YXRlLCBhcyB0aGUgc3RhdGUgc2hvdWxkIGJlIHJlY292ZXJlZCBhZnRlciBncmFudGluZyBmb2N1cyBhZ2Fpbi4KICAgICAgICAgICAgICAgIHBsYXllcj8ucGF1c2UoKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgLy8gQXVkaW8gZm9jdXMgd29uJ3QgYmUgcmVjb3ZlcmVkCiAgICAgICAgICAgICAgICBwYXVzZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgKQoKICAgIHByaXZhdGUgZnVuIG1heWJlR2V0Q3VycmVudFBvc2l0aW9uKCk6IEludCB7CiAgICAgICAgLy8gZm9yIFNvdW5kIFBvb2wsIHdlIGNhbid0IGdldCBjdXJyZW50IHBvc2l0aW9uLCBzbyB3ZSBqdXN0IHN0YXJ0IG92ZXIKICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgeyBwbGF5ZXI/LmdldEN1cnJlbnRQb3NpdGlvbigpLnRha2VVbmxlc3MgeyBpdCA9PSAwIH0gfS5nZXRPck51bGwoKSA/OiAtMQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldE9yQ3JlYXRlUGxheWVyKCk6IFBsYXllcldyYXBwZXIgewogICAgICAgIHZhbCBjdXJyZW50UGxheWVyID0gcGxheWVyCiAgICAgICAgcmV0dXJuIGlmIChyZWxlYXNlZCB8fCBjdXJyZW50UGxheWVyID09IG51bGwpIHsKICAgICAgICAgICAgY3JlYXRlUGxheWVyKCkuYWxzbyB7CiAgICAgICAgICAgICAgICBwbGF5ZXIgPSBpdAogICAgICAgICAgICAgICAgcmVsZWFzZWQgPSBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIGlmIChwcmVwYXJlZCkgewogICAgICAgICAgICBjdXJyZW50UGxheWVyLmFsc28gewogICAgICAgICAgICAgICAgaXQucmVzZXQoKQogICAgICAgICAgICAgICAgcHJlcGFyZWQgPSBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgY3VycmVudFBsYXllcgogICAgICAgIH0KICAgIH0KCiAgICBmdW4gdXBkYXRlQXVkaW9Db250ZXh0KGF1ZGlvQ29udGV4dDogQXVkaW9Db250ZXh0QW5kcm9pZCkgewogICAgICAgIGlmIChjb250ZXh0ID09IGF1ZGlvQ29udGV4dCkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgaWYgKGNvbnRleHQuYXVkaW9Gb2N1cyAhPSBBdWRpb01hbmFnZXIuQVVESU9GT0NVU19OT05FICYmCiAgICAgICAgICAgIGF1ZGlvQ29udGV4dC5hdWRpb0ZvY3VzID09IEF1ZGlvTWFuYWdlci5BVURJT0ZPQ1VTX05PTkUKICAgICAgICApIHsKICAgICAgICAgICAgZm9jdXNNYW5hZ2VyLmhhbmRsZVN0b3AoKQogICAgICAgIH0KICAgICAgICB0aGlzLmNvbnRleHQgPSBhdWRpb0NvbnRleHQuY29weSgpCgogICAgICAgIC8vIEF1ZGlvTWFuYWdlciB2YWx1ZXMgYXJlIHNldCBnbG9iYWxseQogICAgICAgIGF1ZGlvTWFuYWdlci5tb2RlID0gY29udGV4dC5hdWRpb01vZGUKICAgICAgICBhdWRpb01hbmFnZXIuc2V0U3BlYWtlcnBob25lT25Db21wYXQoY29udGV4dC5pc1NwZWFrZXJwaG9uZU9uKQoKICAgICAgICBwbGF5ZXI/LmxldCB7IHAgLT4KICAgICAgICAgICAgcC5zdG9wKCkKICAgICAgICAgICAgcHJlcGFyZWQgPSBmYWxzZQogICAgICAgICAgICAvLyBDb250ZXh0IGlzIG9ubHkgYXBwbGllZCwgb25jZSB0aGUgcGxheWVyLnJlc2V0KCkgd2FzIGNhbGxlZAogICAgICAgICAgICBwLnVwZGF0ZUNvbnRleHQoY29udGV4dCkKICAgICAgICAgICAgc291cmNlPy5sZXQgewogICAgICAgICAgICAgICAgcC5zZXRTb3VyY2UoaXQpCiAgICAgICAgICAgICAgICBwLmNvbmZpZ0FuZFByZXBhcmUoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8vIEdldHRlcnMKCiAgICAvKioKICAgICAqIFJldHVybnMgdGhlIGR1cmF0aW9uIG9mIHRoZSBtZWRpYSBpbiBtaWxsaXNlY29uZHMsIGlmIGF2YWlsYWJsZS4KICAgICAqLwogICAgZnVuIGdldER1cmF0aW9uKCk6IEludD8gewogICAgICAgIHJldHVybiBpZiAocHJlcGFyZWQpIHBsYXllcj8uZ2V0RHVyYXRpb24oKSBlbHNlIG51bGwKICAgIH0KCiAgICAvKioKICAgICAqIFJldHVybnMgdGhlIGN1cnJlbnQgcG9zaXRpb24gb2YgdGhlIHBsYXliYWNrIGluIG1pbGxpc2Vjb25kcywgaWYgYXZhaWxhYmxlLgogICAgICovCiAgICBmdW4gZ2V0Q3VycmVudFBvc2l0aW9uKCk6IEludD8gewogICAgICAgIHJldHVybiBpZiAocHJlcGFyZWQpIHBsYXllcj8uZ2V0Q3VycmVudFBvc2l0aW9uKCkgZWxzZSBudWxsCiAgICB9CgogICAgdmFsIGFwcGxpY2F0aW9uQ29udGV4dDogQ29udGV4dAogICAgICAgIGdldCgpID0gcmVmLmdldEFwcGxpY2F0aW9uQ29udGV4dCgpCgogICAgdmFsIGF1ZGlvTWFuYWdlcjogQXVkaW9NYW5hZ2VyCiAgICAgICAgZ2V0KCkgPSByZWYuZ2V0QXVkaW9NYW5hZ2VyKCkKCiAgICAvKioKICAgICAqIFBsYXliYWNrIGhhbmRsaW5nIG1ldGhvZHMKICAgICAqLwogICAgZnVuIHBsYXkoKSB7CiAgICAgICAgaWYgKCFwbGF5aW5nICYmICFyZWxlYXNlZCkgewogICAgICAgICAgICBwbGF5aW5nID0gdHJ1ZQogICAgICAgICAgICBpZiAocGxheWVyID09IG51bGwpIHsKICAgICAgICAgICAgICAgIGluaXRQbGF5ZXIoKQogICAgICAgICAgICB9IGVsc2UgaWYgKHByZXBhcmVkKSB7CiAgICAgICAgICAgICAgICByZXF1ZXN0Rm9jdXNBbmRTdGFydCgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgLy8gVHJ5IHRvIGdldCBhdWRpbyBmb2N1cyBhbmQgdGhlbiBzdGFydC4KICAgIHByaXZhdGUgZnVuIHJlcXVlc3RGb2N1c0FuZFN0YXJ0KCkgewogICAgICAgIGZvY3VzTWFuYWdlci5tYXliZVJlcXVlc3RBdWRpb0ZvY3VzKCkKICAgIH0KCiAgICBmdW4gc3RvcCgpIHsKICAgICAgICBmb2N1c01hbmFnZXIuaGFuZGxlU3RvcCgpCiAgICAgICAgaWYgKHJlbGVhc2VkKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpZiAocmVsZWFzZU1vZGUgIT0gUmVsZWFzZU1vZGUuUkVMRUFTRSkgewogICAgICAgICAgICBwYXVzZSgpCiAgICAgICAgICAgIGlmIChwcmVwYXJlZCkgewogICAgICAgICAgICAgICAgaWYgKHBsYXllcj8uaXNMaXZlU3RyZWFtKCkgPT0gdHJ1ZSkgewogICAgICAgICAgICAgICAgICAgIHBsYXllcj8uc3RvcCgpCiAgICAgICAgICAgICAgICAgICAgcHJlcGFyZWQgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgIHBsYXllcj8ucHJlcGFyZSgpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIC8vIE1lZGlhUGxheWVyIGRvZXMgbm90IGFsbG93IHRvIGNhbGwgcGxheWVyLnNlZWtUbyBhZnRlciBjYWxsaW5nIHBsYXllci5zdG9wCiAgICAgICAgICAgICAgICAgICAgc2VlaygwKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmVsZWFzZSgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biByZWxlYXNlKCkgewogICAgICAgIGZvY3VzTWFuYWdlci5oYW5kbGVTdG9wKCkKICAgICAgICBpZiAocmVsZWFzZWQpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlmIChwbGF5aW5nKSB7CiAgICAgICAgICAgIHBsYXllcj8uc3RvcCgpCiAgICAgICAgfQoKICAgICAgICAvLyBTZXR0aW5nIHNvdXJjZSB0byBudWxsIHdpbGwgcmVzZXQgcmVsZWFzZWQsIHByZXBhcmVkIGFuZCBwbGF5aW5nCiAgICAgICAgLy8gYW5kIGFsc28gY2FsbHMgcGxheWVyLnJlbGVhc2UoKQogICAgICAgIHNvdXJjZSA9IG51bGwKICAgICAgICBwbGF5ZXIgPSBudWxsCiAgICB9CgogICAgZnVuIHBhdXNlKCkgewogICAgICAgIGlmIChwbGF5aW5nKSB7CiAgICAgICAgICAgIHBsYXlpbmcgPSBmYWxzZQogICAgICAgICAgICBpZiAocHJlcGFyZWQpIHsKICAgICAgICAgICAgICAgIHBsYXllcj8ucGF1c2UoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8vIHNlZWsgb3BlcmF0aW9ucyBjYW5ub3QgYmUgY2FsbGVkIHVudGlsIGFmdGVyCiAgICAvLyB0aGUgcGxheWVyIGlzIHJlYWR5LgogICAgZnVuIHNlZWsocG9zaXRpb246IEludCkgewogICAgICAgIHNob3VsZFNlZWtUbyA9IGlmIChwcmVwYXJlZCAmJiBwbGF5ZXI/LmlzTGl2ZVN0cmVhbSgpICE9IHRydWUpIHsKICAgICAgICAgICAgcGxheWVyPy5zZWVrVG8ocG9zaXRpb24pCiAgICAgICAgICAgIC0xCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcG9zaXRpb24KICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBQbGF5ZXIgY2FsbGJhY2tzCiAgICAgKi8KICAgIGZ1biBvblByZXBhcmVkKCkgewogICAgICAgIHByZXBhcmVkID0gdHJ1ZQogICAgICAgIHJlZi5oYW5kbGVEdXJhdGlvbih0aGlzKQogICAgICAgIGlmIChwbGF5aW5nKSB7CiAgICAgICAgICAgIHJlcXVlc3RGb2N1c0FuZFN0YXJ0KCkKICAgICAgICB9CiAgICAgICAgaWYgKHNob3VsZFNlZWtUbyA+PSAwICYmIHBsYXllcj8uaXNMaXZlU3RyZWFtKCkgIT0gdHJ1ZSkgewogICAgICAgICAgICBwbGF5ZXI/LnNlZWtUbyhzaG91bGRTZWVrVG8pCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBvbkNvbXBsZXRpb24oKSB7CiAgICAgICAgaWYgKHJlbGVhc2VNb2RlICE9IFJlbGVhc2VNb2RlLkxPT1ApIHsKICAgICAgICAgICAgc3RvcCgpCiAgICAgICAgfQogICAgICAgIHJlZi5oYW5kbGVDb21wbGV0ZSh0aGlzKQogICAgfQoKICAgIEBTdXBwcmVzcygiVU5VU0VEX1BBUkFNRVRFUiIpCiAgICBmdW4gb25CdWZmZXJpbmcocGVyY2VudDogSW50KSB7CiAgICAgICAgLy8gVE9ETyhsdWFuKTogZXhwb3NlIHRoaXMgYXMgYSBzdHJlYW0KICAgIH0KCiAgICBmdW4gb25TZWVrQ29tcGxldGUoKSB7CiAgICAgICAgcmVmLmhhbmRsZVNlZWtDb21wbGV0ZSh0aGlzKQogICAgfQoKICAgIGZ1biBoYW5kbGVMb2cobWVzc2FnZTogU3RyaW5nKSB7CiAgICAgICAgcmVmLmhhbmRsZUxvZyh0aGlzLCBtZXNzYWdlKQogICAgfQoKICAgIGZ1biBoYW5kbGVFcnJvcihlcnJvckNvZGU6IFN0cmluZz8sIGVycm9yTWVzc2FnZTogU3RyaW5nPywgZXJyb3JEZXRhaWxzOiBBbnk/KSB7CiAgICAgICAgcmVmLmhhbmRsZUVycm9yKHRoaXMsIGVycm9yQ29kZSwgZXJyb3JNZXNzYWdlLCBlcnJvckRldGFpbHMpCiAgICB9CgogICAgZnVuIG9uRXJyb3Iod2hhdDogSW50LCBleHRyYTogSW50KTogQm9vbGVhbiB7CiAgICAgICAgdmFsIHdoYXRNc2cgPSBpZiAod2hhdCA9PSBNZWRpYVBsYXllci5NRURJQV9FUlJPUl9TRVJWRVJfRElFRCkgewogICAgICAgICAgICAiTUVESUFfRVJST1JfU0VSVkVSX0RJRUQiCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgIk1FRElBX0VSUk9SX1VOS05PV04ge3doYXQ6JHdoYXR9IgogICAgICAgIH0KICAgICAgICB2YWwgZXh0cmFNc2cgPSB3aGVuIChleHRyYSkgewogICAgICAgICAgICBNRURJQV9FUlJPUl9TWVNURU0gLT4gIk1FRElBX0VSUk9SX1NZU1RFTSIKICAgICAgICAgICAgTWVkaWFQbGF5ZXIuTUVESUFfRVJST1JfSU8gLT4gIk1FRElBX0VSUk9SX0lPIgogICAgICAgICAgICBNZWRpYVBsYXllci5NRURJQV9FUlJPUl9NQUxGT1JNRUQgLT4gIk1FRElBX0VSUk9SX01BTEZPUk1FRCIKICAgICAgICAgICAgTWVkaWFQbGF5ZXIuTUVESUFfRVJST1JfVU5TVVBQT1JURUQgLT4gIk1FRElBX0VSUk9SX1VOU1VQUE9SVEVEIgogICAgICAgICAgICBNZWRpYVBsYXllci5NRURJQV9FUlJPUl9USU1FRF9PVVQgLT4gIk1FRElBX0VSUk9SX1RJTUVEX09VVCIKICAgICAgICAgICAgZWxzZSAtPiAiTUVESUFfRVJST1JfVU5LTk9XTiB7ZXh0cmE6JGV4dHJhfSIKICAgICAgICB9CiAgICAgICAgaWYgKCFwcmVwYXJlZCAmJiBleHRyYU1zZyA9PSAiTUVESUFfRVJST1JfU1lTVEVNIikgewogICAgICAgICAgICBoYW5kbGVFcnJvcigKICAgICAgICAgICAgICAgICJBbmRyb2lkQXVkaW9FcnJvciIsCiAgICAgICAgICAgICAgICAiRmFpbGVkIHRvIHNldCBzb3VyY2UuIEZvciB0cm91Ymxlc2hvb3RpbmcsIHNlZTogIiArCiAgICAgICAgICAgICAgICAgICAgImh0dHBzOi8vZ2l0aHViLmNvbS9ibHVlZmlyZXRlYW0vYXVkaW9wbGF5ZXJzL2Jsb2IvbWFpbi90cm91Ymxlc2hvb3RpbmcubWQiLAogICAgICAgICAgICAgICAgIiR3aGF0TXNnLCAkZXh0cmFNc2ciLAogICAgICAgICAgICApCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgLy8gV2hlbiBhbiBlcnJvciBvY2N1cnMsIHJlc2V0IHBsYXllciB0byBub3QgW3ByZXBhcmVkXS4KICAgICAgICAgICAgLy8gVGhlbiBubyBmdW5jdGlvbnMgd2lsbCBiZSBjYWxsZWQsIHdoaWNoIGVuZCB1cCBpbiBhbiBpbGxlZ2FsIHBsYXllciBzdGF0ZS4KICAgICAgICAgICAgcHJlcGFyZWQgPSBmYWxzZQogICAgICAgICAgICBoYW5kbGVFcnJvcigiQW5kcm9pZEF1ZGlvRXJyb3IiLCB3aGF0TXNnLCBleHRyYU1zZykKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICB9CgogICAgLyoqCiAgICAgKiBJbnRlcm5hbCBsb2dpYy4gUHJpdmF0ZSBtZXRob2RzCiAgICAgKi8KCiAgICAvKioKICAgICAqIENyZWF0ZSBuZXcgcGxheWVyCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGNyZWF0ZVBsYXllcigpOiBQbGF5ZXJXcmFwcGVyIHsKICAgICAgICByZXR1cm4gd2hlbiAocGxheWVyTW9kZSkgewogICAgICAgICAgICBNRURJQV9QTEFZRVIgLT4gTWVkaWFQbGF5ZXJXcmFwcGVyKHRoaXMpCiAgICAgICAgICAgIExPV19MQVRFTkNZIC0+IFNvdW5kUG9vbFBsYXllcih0aGlzLCBzb3VuZFBvb2xNYW5hZ2VyKQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIENyZWF0ZSBuZXcgcGxheWVyLCBhc3NpZ24gYW5kIGNvbmZpZ3VyZSBzb3VyY2UKICAgICAqLwogICAgcHJpdmF0ZSBmdW4gaW5pdFBsYXllcigpIHsKICAgICAgICB2YWwgcGxheWVyID0gY3JlYXRlUGxheWVyKCkKICAgICAgICAvLyBOZWVkIHRvIHNldCBwbGF5ZXIgYmVmb3JlIGNhbGxpbmcgcHJlcGFyZSwgYXMgb25QcmVwYXJlZCBtYXkgaXMgY2FsbGVkIGJlZm9yZSBwbGF5ZXIgaXMgYXNzaWduZWQKICAgICAgICB0aGlzLnBsYXllciA9IHBsYXllcgogICAgICAgIHNvdXJjZT8ubGV0IHsKICAgICAgICAgICAgcGxheWVyLnNldFNvdXJjZShpdCkKICAgICAgICAgICAgcGxheWVyLmNvbmZpZ0FuZFByZXBhcmUoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBQbGF5ZXJXcmFwcGVyLmNvbmZpZ0FuZFByZXBhcmUoKSB7CiAgICAgICAgc2V0Vm9sdW1lQW5kQmFsYW5jZSh2b2x1bWUsIGJhbGFuY2UpCiAgICAgICAgc2V0TG9vcGluZyhpc0xvb3BpbmcpCiAgICAgICAgcHJlcGFyZSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gUGxheWVyV3JhcHBlci5zZXRWb2x1bWVBbmRCYWxhbmNlKHZvbHVtZTogRmxvYXQsIGJhbGFuY2U6IEZsb2F0KSB7CiAgICAgICAgdmFsIGxlZnRWb2x1bWUgPSBtaW4oMWYsIDFmIC0gYmFsYW5jZSkgKiB2b2x1bWUKICAgICAgICB2YWwgcmlnaHRWb2x1bWUgPSBtaW4oMWYsIDFmICsgYmFsYW5jZSkgKiB2b2x1bWUKICAgICAgICBzZXRWb2x1bWUobGVmdFZvbHVtZSwgcmlnaHRWb2x1bWUpCiAgICB9CgogICAgZnVuIGRpc3Bvc2UoKSB7CiAgICAgICAgcmVsZWFzZSgpCiAgICAgICAgZXZlbnRIYW5kbGVyLmRpc3Bvc2UoKQogICAgfQp9Cg==
+package xyz.luan.audioplayers.player
+
+import android.content.Context
+import android.media.AudioManager
+import android.media.MediaPlayer
+import xyz.luan.audioplayers.AudioContextAndroid
+import xyz.luan.audioplayers.AudioplayersPlugin
+import xyz.luan.audioplayers.EventHandler
+import xyz.luan.audioplayers.PlayerMode
+import xyz.luan.audioplayers.PlayerMode.LOW_LATENCY
+import xyz.luan.audioplayers.PlayerMode.MEDIA_PLAYER
+import xyz.luan.audioplayers.ReleaseMode
+import xyz.luan.audioplayers.setSpeakerphoneOnCompat
+import xyz.luan.audioplayers.source.Source
+import kotlin.math.min
+
+// For some reason this cannot be accessed from MediaPlayer.MEDIA_ERROR_SYSTEM
+private const val MEDIA_ERROR_SYSTEM = -2147483648
+
+class WrappedPlayer internal constructor(
+    private val ref: AudioplayersPlugin,
+    val eventHandler: EventHandler,
+    var context: AudioContextAndroid,
+    private val soundPoolManager: SoundPoolManager,
+) {
+    private var player: PlayerWrapper? = null
+
+    var source: Source? = null
+        set(value) {
+            if (field != value) {
+                if (value != null) {
+                    val player = getOrCreatePlayer()
+                    player.setSource(value)
+                    player.configAndPrepare()
+                } else {
+                    released = true
+                    prepared = false
+                    playing = false
+                    player?.release()
+                }
+                field = value
+            } else {
+                ref.handlePrepared(this, true)
+            }
+        }
+
+    var volume = 1.0f
+        set(value) {
+            if (field != value) {
+                field = value
+                if (!released) {
+                    player?.setVolumeAndBalance(value, balance)
+                }
+            }
+        }
+
+    var balance = 0.0f
+        set(value) {
+            if (field != value) {
+                field = value
+                if (!released) {
+                    player?.setVolumeAndBalance(volume, value)
+                }
+            }
+        }
+
+    var rate = 1.0f
+        set(value) {
+            if (field != value) {
+                field = value
+                if (playing) {
+                    player?.setRate(value)
+                }
+            }
+        }
+
+    var releaseMode = ReleaseMode.RELEASE
+        set(value) {
+            if (field != value) {
+                field = value
+                if (!released) {
+                    player?.setLooping(isLooping)
+                }
+            }
+        }
+
+    val isLooping: Boolean
+        get() = releaseMode == ReleaseMode.LOOP
+
+    var playerMode: PlayerMode = MEDIA_PLAYER
+        set(value) {
+            if (field != value) {
+                field = value
+
+                // if the player exists, we need to re-create it from scratch;
+                // this will probably cause music to pause for a second
+                player?.let {
+                    shouldSeekTo = maybeGetCurrentPosition()
+                    prepared = false
+                    it.release()
+                }
+                initPlayer()
+            }
+        }
+
+    var released = true
+
+    var prepared: Boolean = false
+        set(value) {
+            if (field != value) {
+                field = value
+                ref.handlePrepared(this, value)
+            }
+        }
+
+    var playing = false
+    var shouldSeekTo = -1
+
+    private val focusManager = FocusManager.create(
+        this,
+        onGranted = {
+            // Check if in playing state, as the focus can also be gained e.g. after a phone call, even if not playing.
+            if (playing) {
+                player?.start()
+            }
+        },
+        onLoss = { isTransient ->
+            if (isTransient) {
+                // Do not check or set playing state, as the state should be recovered after granting focus again.
+                player?.pause()
+            } else {
+                // Audio focus won't be recovered
+                pause()
+            }
+        },
+    )
+
+    private fun maybeGetCurrentPosition(): Int {
+        // for Sound Pool, we can't get current position, so we just start over
+        return runCatching { player?.getCurrentPosition().takeUnless { it == 0 } }.getOrNull() ?: -1
+    }
+
+    private fun getOrCreatePlayer(): PlayerWrapper {
+        val currentPlayer = player
+        return if (released || currentPlayer == null) {
+            createPlayer().also {
+                player = it
+                released = false
+            }
+        } else if (prepared) {
+            currentPlayer.also {
+                it.reset()
+                prepared = false
+            }
+        } else {
+            currentPlayer
+        }
+    }
+
+    fun updateAudioContext(audioContext: AudioContextAndroid) {
+        if (context == audioContext) {
+            return
+        }
+        if (context.audioFocus != AudioManager.AUDIOFOCUS_NONE &&
+            audioContext.audioFocus == AudioManager.AUDIOFOCUS_NONE
+        ) {
+            focusManager.handleStop()
+        }
+        this.context = audioContext.copy()
+
+        // AudioManager values are set globally
+        audioManager.mode = context.audioMode
+        audioManager.setSpeakerphoneOnCompat(context.isSpeakerphoneOn)
+
+        player?.let { p ->
+            p.stop()
+            prepared = false
+            // Context is only applied, once the player.reset() was called
+            p.updateContext(context)
+            source?.let {
+                p.setSource(it)
+                p.configAndPrepare()
+            }
+        }
+    }
+
+    // Getters
+
+    /**
+     * Returns the duration of the media in milliseconds, if available.
+     */
+    fun getDuration(): Int? {
+        return if (prepared) player?.getDuration() else null
+    }
+
+    /**
+     * Returns the current position of the playback in milliseconds, if available.
+     */
+    fun getCurrentPosition(): Int? {
+        return if (prepared) player?.getCurrentPosition() else null
+    }
+
+    val applicationContext: Context
+        get() = ref.getApplicationContext()
+
+    val audioManager: AudioManager
+        get() = ref.getAudioManager()
+
+    /**
+     * Playback handling methods
+     */
+    fun play() {
+        if (!playing && !released) {
+            playing = true
+            if (player == null) {
+                initPlayer()
+            } else if (prepared) {
+                requestFocusAndStart()
+            }
+        }
+    }
+
+    // Try to get audio focus and then start.
+    private fun requestFocusAndStart() {
+        focusManager.maybeRequestAudioFocus()
+    }
+
+    fun stop() {
+        focusManager.handleStop()
+        if (released) {
+            return
+        }
+        if (releaseMode != ReleaseMode.RELEASE) {
+            pause()
+            if (prepared) {
+                if (player?.isLiveStream() == true) {
+                    player?.stop()
+                    prepared = false
+                    player?.prepare()
+                } else {
+                    // MediaPlayer does not allow to call player.seekTo after calling player.stop
+                    seek(0)
+                }
+            }
+        } else {
+            release()
+        }
+    }
+
+    fun release() {
+        focusManager.handleStop()
+        if (released) {
+            return
+        }
+        if (playing) {
+            player?.stop()
+        }
+
+        // Setting source to null will reset released, prepared and playing
+        // and also calls player.release()
+        source = null
+        player = null
+    }
+
+    fun pause() {
+        if (playing) {
+            playing = false
+            if (prepared) {
+                player?.pause()
+            }
+        }
+    }
+
+    // seek operations cannot be called until after
+    // the player is ready.
+    fun seek(position: Int) {
+        shouldSeekTo = if (prepared && player?.isLiveStream() != true) {
+            player?.seekTo(position)
+            -1
+        } else {
+            position
+        }
+    }
+
+    /**
+     * Player callbacks
+     */
+    fun onPrepared() {
+        prepared = true
+        ref.handleDuration(this)
+        if (playing) {
+            requestFocusAndStart()
+        }
+        if (shouldSeekTo >= 0 && player?.isLiveStream() != true) {
+            player?.seekTo(shouldSeekTo)
+        }
+    }
+
+    fun onCompletion() {
+        if (releaseMode != ReleaseMode.LOOP) {
+            stop()
+        }
+        ref.handleComplete(this)
+    }
+
+    @Suppress("UNUSED_PARAMETER")
+    fun onBuffering(percent: Int) {
+        // TODO(luan): expose this as a stream
+    }
+
+    fun onSeekComplete() {
+        ref.handleSeekComplete(this)
+    }
+
+    fun handleLog(message: String) {
+        ref.handleLog(this, message)
+    }
+
+    fun handleError(errorCode: String?, errorMessage: String?, errorDetails: Any?) {
+        ref.handleError(this, errorCode, errorMessage, errorDetails)
+    }
+
+    fun onError(what: Int, extra: Int): Boolean {
+        val whatMsg = if (what == MediaPlayer.MEDIA_ERROR_SERVER_DIED) {
+            "MEDIA_ERROR_SERVER_DIED"
+        } else {
+            "MEDIA_ERROR_UNKNOWN {what:$what}"
+        }
+        val extraMsg = when (extra) {
+            MEDIA_ERROR_SYSTEM -> "MEDIA_ERROR_SYSTEM"
+            MediaPlayer.MEDIA_ERROR_IO -> "MEDIA_ERROR_IO"
+            MediaPlayer.MEDIA_ERROR_MALFORMED -> "MEDIA_ERROR_MALFORMED"
+            MediaPlayer.MEDIA_ERROR_UNSUPPORTED -> "MEDIA_ERROR_UNSUPPORTED"
+            MediaPlayer.MEDIA_ERROR_TIMED_OUT -> "MEDIA_ERROR_TIMED_OUT"
+            else -> "MEDIA_ERROR_UNKNOWN {extra:$extra}"
+        }
+        if (!prepared && extraMsg == "MEDIA_ERROR_SYSTEM") {
+            handleError(
+                "AndroidAudioError",
+                "Failed to set source. For troubleshooting, see: " +
+                    "https://github.com/bluefireteam/audioplayers/blob/main/troubleshooting.md",
+                "$whatMsg, $extraMsg",
+            )
+        } else {
+            // When an error occurs, reset player to not [prepared].
+            // Then no functions will be called, which end up in an illegal player state.
+            prepared = false
+            handleError("AndroidAudioError", whatMsg, extraMsg)
+        }
+        return false
+    }
+
+    /**
+     * Internal logic. Private methods
+     */
+
+    /**
+     * Create new player
+     */
+    private fun createPlayer(): PlayerWrapper {
+        return when (playerMode) {
+            MEDIA_PLAYER -> MediaPlayerWrapper(this)
+            LOW_LATENCY -> SoundPoolPlayer(this, soundPoolManager)
+        }
+    }
+
+    /**
+     * Create new player, assign and configure source
+     */
+    private fun initPlayer() {
+        val player = createPlayer()
+        // Need to set player before calling prepare, as onPrepared may is called before player is assigned
+        this.player = player
+        source?.let {
+            player.setSource(it)
+            player.configAndPrepare()
+        }
+    }
+
+    private fun PlayerWrapper.configAndPrepare() {
+        setVolumeAndBalance(volume, balance)
+        setLooping(isLooping)
+        prepare()
+    }
+
+    private fun PlayerWrapper.setVolumeAndBalance(volume: Float, balance: Float) {
+        val leftVolume = min(1f, 1f - balance) * volume
+        val rightVolume = min(1f, 1f + balance) * volume
+        setVolume(leftVolume, rightVolume)
+    }
+
+    fun dispose() {
+        release()
+        eventHandler.dispose()
+    }
+}

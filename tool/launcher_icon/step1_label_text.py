@@ -1,1 +1,175 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIiClN0ZXAgMTog5Zyo5oqg5aW955qE6YCP5piO5YmN5pmv5LiK5a6a5L2N55m96Imy5qCH562+77yM57uY5Yi2IENhbGVuZGFyIC8gRElBUlkg5Lik6KGM5paH5a2X44CCCui+k+WHujoKICBmb3JlZ3JvdW5kX3RleHQucG5nICAyMDQ4IOmAj+aYjuWJjeaZr++8iOW4puaWh+Wtl++8iQogIHByZXZpZXdfbGFiZWwucG5nICAgIOagh+etvuWumuS9jeaguOmqjOWbvgoiIiIKaW1wb3J0IG9zCmZyb20gUElMIGltcG9ydCBJbWFnZSwgSW1hZ2VEcmF3LCBJbWFnZUZvbnQKaW1wb3J0IG51bXB5IGFzIG5wCgpCQVNFID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpClNSQyA9IG9zLnBhdGguam9pbihCQVNFLCAiZm9yZWdyb3VuZF9jdXQucG5nIikKT1VUX0ZHID0gb3MucGF0aC5qb2luKEJBU0UsICJmb3JlZ3JvdW5kX3RleHQucG5nIikKT1VUX1BSRVZJRVcgPSBvcy5wYXRoLmpvaW4oQkFTRSwgInByZXZpZXdfbGFiZWwucG5nIikKCkZPTlRfQk9MRCA9IHIiQzpcV2luZG93c1xGb250c1xhcmlhbGJkLnR0ZiIKVEVYVF9DT0xPUiA9ICgyNiwgMjYsIDI2LCAyNTUpICAjIOi/kem7ke+8jOavlOe6r+m7keaflOWSjAoKCmRlZiBmaW5kX2NvbXBvbmVudHMobWFzayk6CiAgICAiIiLkuKTpgY3miavmj48gKyB1bmlvbi1maW5k77yM6L+U5ZueIChsYWJlbHMsIHBhcmVudF9jb3VudCnjgIJtYXNrOiBib29sIEh4VyIiIgogICAgaCwgdyA9IG1hc2suc2hhcGUKICAgIGxhYmVscyA9IG5wLnplcm9zKChoLCB3KSwgZHR5cGU9bnAuaW50MzIpCiAgICBwYXJlbnQgPSBbMF0KCiAgICBkZWYgZmluZCh4KToKICAgICAgICByb290ID0geAogICAgICAgIHdoaWxlIHBhcmVudFtyb290XSAhPSByb290OgogICAgICAgICAgICByb290ID0gcGFyZW50W3Jvb3RdCiAgICAgICAgd2hpbGUgcGFyZW50W3hdICE9IHJvb3Q6CiAgICAgICAgICAgIHBhcmVudFt4XSwgeCA9IHJvb3QsIHBhcmVudFt4XQogICAgICAgIHJldHVybiByb290CgogICAgZGVmIHVuaW9uKGEsIGIpOgogICAgICAgIHJhLCByYiA9IGZpbmQoYSksIGZpbmQoYikKICAgICAgICBpZiByYSAhPSByYjoKICAgICAgICAgICAgcGFyZW50W21heChyYSwgcmIpXSA9IG1pbihyYSwgcmIpCgogICAgbmV4dF9pZCA9IDEKICAgIHlzLCB4cyA9IG5wLm5vbnplcm8obWFzaykKICAgIGZvciB5LCB4IGluIHppcCh5cy50b2xpc3QoKSwgeHMudG9saXN0KCkpOgogICAgICAgIHVwID0gbGFiZWxzW3kgLSAxLCB4XSBpZiB5ID4gMCBlbHNlIDAKICAgICAgICBsZWZ0ID0gbGFiZWxzW3ksIHggLSAxXSBpZiB4ID4gMCBlbHNlIDAKICAgICAgICBpZiB1cCBhbmQgbGVmdDoKICAgICAgICAgICAgbSA9IG1pbih1cCwgbGVmdCkKICAgICAgICAgICAgbGFiZWxzW3ksIHhdID0gbQogICAgICAgICAgICB1bmlvbih1cCwgbGVmdCkKICAgICAgICBlbGlmIHVwOgogICAgICAgICAgICBsYWJlbHNbeSwgeF0gPSB1cAogICAgICAgIGVsaWYgbGVmdDoKICAgICAgICAgICAgbGFiZWxzW3ksIHhdID0gbGVmdAogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGxhYmVsc1t5LCB4XSA9IG5leHRfaWQKICAgICAgICAgICAgcGFyZW50LmFwcGVuZChuZXh0X2lkKQogICAgICAgICAgICBuZXh0X2lkICs9IDEKICAgICMg5omB5bmz5YyWCiAgICBmbGF0ID0gbnAuemVyb3MobmV4dF9pZCwgZHR5cGU9bnAuaW50MzIpCiAgICBmb3IgaSBpbiByYW5nZSgxLCBuZXh0X2lkKToKICAgICAgICBmbGF0W2ldID0gZmluZChpKQogICAgcmV0dXJuIGxhYmVscywgZmxhdAoKCmRlZiBkZXRlY3RfbGFiZWwoaW0pOgogICAgIiIi6L+U5Zue5qCH562+5Zyo5Y6f5Zu+5Z2Q5qCH57O75Lit55qEIGJib3ggKHgwLHkwLHgxLHkxKSIiIgogICAgcmdiYSA9IG5wLmFycmF5KGltKQogICAgIyDlnKggMS8yIOWwuuW6puS4iuWBmui/numAmuWfn++8jOWKoOmAnwogICAgc2NhbGUgPSAyCiAgICBzbWFsbCA9IGltLnJlc2l6ZSgoaW0ud2lkdGggLy8gc2NhbGUsIGltLmhlaWdodCAvLyBzY2FsZSksIEltYWdlLkxBTkNaT1MpCiAgICBhID0gbnAuYXJyYXkoc21hbGwpCiAgICB3aGl0ZSA9IChhWy4uLiwgMF0gPiAyMzgpICYgKGFbLi4uLCAxXSA+IDIzOCkgJiAoYVsuLi4sIDJdID4gMjM4KSAmIChhWy4uLiwgM10gPiAxODApCiAgICBsYWJlbHMsIGZsYXQgPSBmaW5kX2NvbXBvbmVudHMod2hpdGUpCiAgICAjIOe7n+iuoeavj+S4qui/numAmuWdl+mdouenr+S4jiBiYm94CiAgICBzdGF0cyA9IHt9CiAgICB5cywgeHMgPSBucC5ub256ZXJvKGxhYmVscykKICAgIGZvciBsYWIsIHksIHggaW4gemlwKGZsYXRbbGFiZWxzW3lzLCB4c11dLnRvbGlzdCgpLCB5cy50b2xpc3QoKSwgeHMudG9saXN0KCkpOgogICAgICAgIHMgPSBzdGF0cy5nZXQobGFiKQogICAgICAgIGlmIHMgaXMgTm9uZToKICAgICAgICAgICAgc3RhdHNbbGFiXSA9IFsxLCB4LCB5LCB4LCB5XQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHNbMF0gKz0gMQogICAgICAgICAgICBzWzFdID0gbWluKHNbMV0sIHgpOyBzWzJdID0gbWluKHNbMl0sIHkpCiAgICAgICAgICAgIHNbM10gPSBtYXgoc1szXSwgeCk7IHNbNF0gPSBtYXgoc1s0XSwgeSkKICAgIGNhbmRpZGF0ZXMgPSBbXQogICAgZm9yIGxhYiwgKGFyZWEsIHgwLCB5MCwgeDEsIHkxKSBpbiBzdGF0cy5pdGVtcygpOgogICAgICAgIHcsIGggPSB4MSAtIHgwICsgMSwgeTEgLSB5MCArIDEKICAgICAgICBmaWxsID0gYXJlYSAvICh3ICogaCkKICAgICAgICBjYW5kaWRhdGVzLmFwcGVuZCgoYXJlYSwgdywgaCwgZmlsbCwgeDAsIHkwLCB4MSwgeTEpKQogICAgY2FuZGlkYXRlcy5zb3J0KHJldmVyc2U9VHJ1ZSkKICAgIHByaW50KCLnmb3oibLov57pgJrlnZcgVG9wIDggKHNtYWxsLWNvb3Jkcyk6IikKICAgIGZvciBjIGluIGNhbmRpZGF0ZXNbOjhdOgogICAgICAgIHByaW50KCIgIGFyZWE9JWQgdz0lZCBoPSVkIGZpbGw9JS4yZiBiYm94PSglZCwlZCwlZCwlZCkiICUgYykKICAgICMg5qCH562+77ya6Z2i56ev5aSn44CB5a69PjE1MOOAgemrmD4xNTDjgIHloavlhYXnjoc+MC4444CB5qiq5ZCR5YGP5a69CiAgICBsYWJlbCA9IE5vbmUKICAgIGZvciBjIGluIGNhbmRpZGF0ZXM6CiAgICAgICAgYXJlYSwgdywgaCwgZmlsbCwgeDAsIHkwLCB4MSwgeTEgPSBjCiAgICAgICAgaWYgdyA+IDE1MCBhbmQgaCA+IDE1MCBhbmQgZmlsbCA+IDAuODAgYW5kIDAuNyA8IHcgLyBoIDwgMi4wOgogICAgICAgICAgICBsYWJlbCA9IGMKICAgICAgICAgICAgYnJlYWsKICAgIGlmIGxhYmVsIGlzIE5vbmU6CiAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCLmnKrmo4DmtYvliLDmoIfnrb7nmb3oibLljLrln58iKQogICAgXywgXywgXywgXywgeDAsIHkwLCB4MSwgeTEgPSBsYWJlbAogICAgIyDmmKDlsITlm57ljp/lm74KICAgIGJveCA9ICh4MCAqIHNjYWxlLCB5MCAqIHNjYWxlLCAoeDEgKyAxKSAqIHNjYWxlLCAoeTEgKyAxKSAqIHNjYWxlKQogICAgcHJpbnQoIuajgOa1i+WIsOagh+etviBiYm94IChmdWxsKToiLCBib3gpCiAgICByZXR1cm4gYm94CgoKZGVmIGZpdF9mb250KHRleHQsIG1heF93LCBtYXhfaCwgc3RhcnRfcmF0aW89MS4wKToKICAgICIiIuaMiemrmOW6puS4iumZkOWSjOWuveW6puS4iumZkOiHqumAguW6lOWtl+WPt++8jOi/lOWbniAoZm9udCwgc2l6ZSkiIiIKICAgIHNpemUgPSBpbnQobWF4X2ggKiBzdGFydF9yYXRpbykKICAgIHdoaWxlIHNpemUgPiA2OgogICAgICAgIGYgPSBJbWFnZUZvbnQudHJ1ZXR5cGUoRk9OVF9CT0xELCBzaXplKQogICAgICAgIHRiID0gZi5nZXRiYm94KHRleHQpCiAgICAgICAgdyA9IHRiWzJdIC0gdGJbMF0KICAgICAgICBoID0gdGJbM10gLSB0YlsxXQogICAgICAgIGlmIHcgPD0gbWF4X3cgYW5kIGggPD0gbWF4X2g6CiAgICAgICAgICAgIHJldHVybiBmLCBzaXplLCB0YgogICAgICAgIHNpemUgLT0gMgogICAgcmFpc2UgUnVudGltZUVycm9yKCLlrZflj7fmlLbmlZvlpLHotKU6ICIgKyB0ZXh0KQoKCmRlZiBkcmF3X3RleHRfY2VudGVyZWQoZHJhdywgY3gsIGN5LCB0ZXh0LCBmb250LCB0YmJveCwgZmlsbCk6CiAgICAiIiLku6Xlh6DkvZXkuK3lv4PlsYXkuK3nu5jliLbvvIhnZXRiYm94IOacieWBj+enu++8jOmcgOihpeWBv++8iSIiIgogICAgdyA9IHRiYm94WzJdIC0gdGJib3hbMF0KICAgIGggPSB0YmJveFszXSAtIHRiYm94WzFdCiAgICB4ID0gY3ggLSB3IC8gMiAtIHRiYm94WzBdCiAgICB5ID0gY3kgLSBoIC8gMiAtIHRiYm94WzFdCiAgICBkcmF3LnRleHQoKHgsIHkpLCB0ZXh0LCBmb250PWZvbnQsIGZpbGw9ZmlsbCkKCgpkZWYgbWFpbigpOgogICAgaW0gPSBJbWFnZS5vcGVuKFNSQykuY29udmVydCgiUkdCQSIpCiAgICBwcmludCgi5rqQ5Zu+OiIsIGltLnNpemUpCiAgICBib3ggPSBkZXRlY3RfbGFiZWwoaW0pCiAgICB4MCwgeTAsIHgxLCB5MSA9IGJveAogICAgYncsIGJoID0geDEgLSB4MCwgeTEgLSB5MAoKICAgICMgLS0tLSDlrprkvY3moLjpqozpooTop4ggLS0tLQogICAgcHJldmlldyA9IGltLmNvcHkoKQogICAgZCA9IEltYWdlRHJhdy5EcmF3KHByZXZpZXcpCiAgICBkLnJlY3RhbmdsZShib3gsIG91dGxpbmU9KDI1NSwgMCwgMCwgMjU1KSwgd2lkdGg9OCkKICAgIHByZXZpZXcucmVzaXplKCg1MTIsIDUxMiksIEltYWdlLkxBTkNaT1MpLnNhdmUoT1VUX1BSRVZJRVcpCgogICAgIyAtLS0tIOe7mOWItuS4pOihjOaWh+WtlyAtLS0tCiAgICBjYW52YXMgPSBpbS5jb3B5KCkKICAgIGRyYXcgPSBJbWFnZURyYXcuRHJhdyhjYW52YXMpCgogICAgcGFkX3ggPSBidyAqIDAuMTAKICAgIHBhZF95ID0gYmggKiAwLjEwCiAgICBpbm5lcl93ID0gYncgLSAyICogcGFkX3gKICAgIGlubmVyX2ggPSBiaCAtIDIgKiBwYWRfeQogICAgIyDkuIvooYwgRElBUlkg5aSn44CB5LiK6KGMIENhbGVuZGFyIOWwj++8m+ihjOi3nee6puS4uuWGhemrmCA4JQogICAgZ2FwID0gaW5uZXJfaCAqIDAuMTAKICAgIGhfY2FsID0gaW5uZXJfaCAqIDAuMzIKICAgIGhfZGlhcnkgPSBpbm5lcl9oICogMC41MgogICAgZl9jYWwsIHNfY2FsLCB0Yl9jYWwgPSBmaXRfZm9udCgiQ2FsZW5kYXIiLCBpbm5lcl93ICogMC45MiwgaF9jYWwpCiAgICBmX2RpYXJ5LCBzX2RpYXJ5LCB0Yl9kaWFyeSA9IGZpdF9mb250KCJESUFSWSIsIGlubmVyX3cgKiAwLjk1LCBoX2RpYXJ5KQogICAgcHJpbnQoIuWtl+WPtyBDYWxlbmRhcj0lZCAgRElBUlk9JWQiICUgKHNfY2FsLCBzX2RpYXJ5KSkKCiAgICBjeCA9ICh4MCArIHgxKSAvIDIKICAgIGN5X2NhbCA9IHkwICsgcGFkX3kgKyBoX2NhbCAvIDIKICAgIGN5X2RpYXJ5ID0geTAgKyBwYWRfeSArIGhfY2FsICsgZ2FwICsgaF9kaWFyeSAvIDIKICAgIGRyYXdfdGV4dF9jZW50ZXJlZChkcmF3LCBjeCwgY3lfY2FsLCAiQ2FsZW5kYXIiLCBmX2NhbCwgdGJfY2FsLCBURVhUX0NPTE9SKQogICAgZHJhd190ZXh0X2NlbnRlcmVkKGRyYXcsIGN4LCBjeV9kaWFyeSwgIkRJQVJZIiwgZl9kaWFyeSwgdGJfZGlhcnksIFRFWFRfQ09MT1IpCgogICAgY2FudmFzLnNhdmUoT1VUX0ZHKQogICAgcHJpbnQoIuW3suS/neWtmDoiLCBPVVRfRkcpCiAgICAjIOaWh+Wtl+aViOaenOmihOiniO+8iDUxMu+8iQogICAgY2FudmFzLnJlc2l6ZSgoNTEyLCA1MTIpLCBJbWFnZS5MQU5DWk9TKS5zYXZlKG9zLnBhdGguam9pbihCQVNFLCAicHJldmlld190ZXh0LnBuZyIpKQogICAgcHJpbnQoIuW3suS/neWtmOmihOiniDogcHJldmlld190ZXh0LnBuZyAvIHByZXZpZXdfbGFiZWwucG5nIikKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+# -*- coding: utf-8 -*-
+"""
+Step 1: 在抠好的透明前景上定位白色标签，绘制 Calendar / DIARY 两行文字。
+输出:
+  foreground_text.png  2048 透明前景（带文字）
+  preview_label.png    标签定位核验图
+"""
+import os
+from PIL import Image, ImageDraw, ImageFont
+import numpy as np
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(BASE, "foreground_cut.png")
+OUT_FG = os.path.join(BASE, "foreground_text.png")
+OUT_PREVIEW = os.path.join(BASE, "preview_label.png")
+
+FONT_BOLD = r"C:\Windows\Fonts\arialbd.ttf"
+TEXT_COLOR = (26, 26, 26, 255)  # 近黑，比纯黑柔和
+
+
+def find_components(mask):
+    """两遍扫描 + union-find，返回 (labels, parent_count)。mask: bool HxW"""
+    h, w = mask.shape
+    labels = np.zeros((h, w), dtype=np.int32)
+    parent = [0]
+
+    def find(x):
+        root = x
+        while parent[root] != root:
+            root = parent[root]
+        while parent[x] != root:
+            parent[x], x = root, parent[x]
+        return root
+
+    def union(a, b):
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[max(ra, rb)] = min(ra, rb)
+
+    next_id = 1
+    ys, xs = np.nonzero(mask)
+    for y, x in zip(ys.tolist(), xs.tolist()):
+        up = labels[y - 1, x] if y > 0 else 0
+        left = labels[y, x - 1] if x > 0 else 0
+        if up and left:
+            m = min(up, left)
+            labels[y, x] = m
+            union(up, left)
+        elif up:
+            labels[y, x] = up
+        elif left:
+            labels[y, x] = left
+        else:
+            labels[y, x] = next_id
+            parent.append(next_id)
+            next_id += 1
+    # 扁平化
+    flat = np.zeros(next_id, dtype=np.int32)
+    for i in range(1, next_id):
+        flat[i] = find(i)
+    return labels, flat
+
+
+def detect_label(im):
+    """返回标签在原图坐标系中的 bbox (x0,y0,x1,y1)"""
+    rgba = np.array(im)
+    # 在 1/2 尺度上做连通域，加速
+    scale = 2
+    small = im.resize((im.width // scale, im.height // scale), Image.LANCZOS)
+    a = np.array(small)
+    white = (a[..., 0] > 238) & (a[..., 1] > 238) & (a[..., 2] > 238) & (a[..., 3] > 180)
+    labels, flat = find_components(white)
+    # 统计每个连通块面积与 bbox
+    stats = {}
+    ys, xs = np.nonzero(labels)
+    for lab, y, x in zip(flat[labels[ys, xs]].tolist(), ys.tolist(), xs.tolist()):
+        s = stats.get(lab)
+        if s is None:
+            stats[lab] = [1, x, y, x, y]
+        else:
+            s[0] += 1
+            s[1] = min(s[1], x); s[2] = min(s[2], y)
+            s[3] = max(s[3], x); s[4] = max(s[4], y)
+    candidates = []
+    for lab, (area, x0, y0, x1, y1) in stats.items():
+        w, h = x1 - x0 + 1, y1 - y0 + 1
+        fill = area / (w * h)
+        candidates.append((area, w, h, fill, x0, y0, x1, y1))
+    candidates.sort(reverse=True)
+    print("白色连通块 Top 8 (small-coords):")
+    for c in candidates[:8]:
+        print("  area=%d w=%d h=%d fill=%.2f bbox=(%d,%d,%d,%d)" % c)
+    # 标签：面积大、宽>150、高>150、填充率>0.8、横向偏宽
+    label = None
+    for c in candidates:
+        area, w, h, fill, x0, y0, x1, y1 = c
+        if w > 150 and h > 150 and fill > 0.80 and 0.7 < w / h < 2.0:
+            label = c
+            break
+    if label is None:
+        raise RuntimeError("未检测到标签白色区域")
+    _, _, _, _, x0, y0, x1, y1 = label
+    # 映射回原图
+    box = (x0 * scale, y0 * scale, (x1 + 1) * scale, (y1 + 1) * scale)
+    print("检测到标签 bbox (full):", box)
+    return box
+
+
+def fit_font(text, max_w, max_h, start_ratio=1.0):
+    """按高度上限和宽度上限自适应字号，返回 (font, size)"""
+    size = int(max_h * start_ratio)
+    while size > 6:
+        f = ImageFont.truetype(FONT_BOLD, size)
+        tb = f.getbbox(text)
+        w = tb[2] - tb[0]
+        h = tb[3] - tb[1]
+        if w <= max_w and h <= max_h:
+            return f, size, tb
+        size -= 2
+    raise RuntimeError("字号收敛失败: " + text)
+
+
+def draw_text_centered(draw, cx, cy, text, font, tbbox, fill):
+    """以几何中心居中绘制（getbbox 有偏移，需补偿）"""
+    w = tbbox[2] - tbbox[0]
+    h = tbbox[3] - tbbox[1]
+    x = cx - w / 2 - tbbox[0]
+    y = cy - h / 2 - tbbox[1]
+    draw.text((x, y), text, font=font, fill=fill)
+
+
+def main():
+    im = Image.open(SRC).convert("RGBA")
+    print("源图:", im.size)
+    box = detect_label(im)
+    x0, y0, x1, y1 = box
+    bw, bh = x1 - x0, y1 - y0
+
+    # ---- 定位核验预览 ----
+    preview = im.copy()
+    d = ImageDraw.Draw(preview)
+    d.rectangle(box, outline=(255, 0, 0, 255), width=8)
+    preview.resize((512, 512), Image.LANCZOS).save(OUT_PREVIEW)
+
+    # ---- 绘制两行文字 ----
+    canvas = im.copy()
+    draw = ImageDraw.Draw(canvas)
+
+    pad_x = bw * 0.10
+    pad_y = bh * 0.10
+    inner_w = bw - 2 * pad_x
+    inner_h = bh - 2 * pad_y
+    # 下行 DIARY 大、上行 Calendar 小；行距约为内高 8%
+    gap = inner_h * 0.10
+    h_cal = inner_h * 0.32
+    h_diary = inner_h * 0.52
+    f_cal, s_cal, tb_cal = fit_font("Calendar", inner_w * 0.92, h_cal)
+    f_diary, s_diary, tb_diary = fit_font("DIARY", inner_w * 0.95, h_diary)
+    print("字号 Calendar=%d  DIARY=%d" % (s_cal, s_diary))
+
+    cx = (x0 + x1) / 2
+    cy_cal = y0 + pad_y + h_cal / 2
+    cy_diary = y0 + pad_y + h_cal + gap + h_diary / 2
+    draw_text_centered(draw, cx, cy_cal, "Calendar", f_cal, tb_cal, TEXT_COLOR)
+    draw_text_centered(draw, cx, cy_diary, "DIARY", f_diary, tb_diary, TEXT_COLOR)
+
+    canvas.save(OUT_FG)
+    print("已保存:", OUT_FG)
+    # 文字效果预览（512）
+    canvas.resize((512, 512), Image.LANCZOS).save(os.path.join(BASE, "preview_text.png"))
+    print("已保存预览: preview_text.png / preview_label.png")
+
+
+if __name__ == "__main__":
+    main()

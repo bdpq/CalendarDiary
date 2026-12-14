@@ -1,1 +1,143 @@
-aW1wb3J0ICdwYWNrYWdlOmZsdXR0ZXJfc2VjdXJlX3N0b3JhZ2UvZmx1dHRlcl9zZWN1cmVfc3RvcmFnZS5kYXJ0JzsKaW1wb3J0ICdwYWNrYWdlOmxvY2FsX2F1dGgvbG9jYWxfYXV0aC5kYXJ0JzsKaW1wb3J0ICdwYWNrYWdlOnNoYXJlZF9wcmVmZXJlbmNlcy9zaGFyZWRfcHJlZmVyZW5jZXMuZGFydCc7CgovLy8g5bqU55So6ZSB6YWN572u5LiO6Ym05p2D5pyN5Yqh77yIVUkg5bGC6ZSB77yM5LiN5Yqg5a+G5bqV5bGC5pWw5o2u5bqT77yJ44CCCi8vLwovLy8gLSBQSU4g55SxIFtGbHV0dGVyU2VjdXJlU3RvcmFnZV0g5Yqg5a+G5L+d566h77yIQW5kcm9pZCDokL0gS2V5c3RvcmUgLyBpT1Mg6JC9IEtleWNoYWlu77yJ77yMCi8vLyAgIOS4jeS+nei1lumineWklueahOWTiOW4jOS+nei1lu+8m+mqjOivgeaXtuebtOaOpeavlOWvueWNs+WPr+OAggovLy8gLSDlvIDlhbMgLyDmjIfnurnlvIDlhbMgLyDplIHlrprml7bmnLrnrYnphY3nva7lrZggW1NoYXJlZFByZWZlcmVuY2VzXeOAggovLy8gLSDlubPlj7DkuI3mlK/mjIHvvIjlpoLmtYvor5Xlrr/kuLvml6AgS2V5c3RvcmXvvInml7bliJ3lp4vljJblpLHotKXkvJrpmY3nuqfkuLrjgIzkuI3lj6/nlKjjgI3vvIwKLy8vICAg6LCD55So5pa55o2u5q2k5b2T5L2c44CM5pyq5ZCv55So6ZSB44CN5aSE55CG77yM5L+d6K+BIEFwcCDmsLjov5zog73ov5vjgIIKY2xhc3MgQXBwTG9ja1NlcnZpY2UgewogIEFwcExvY2tTZXJ2aWNlLl8oKTsKICBzdGF0aWMgZmluYWwgaW5zdGFuY2UgPSBBcHBMb2NrU2VydmljZS5fKCk7CgogIHN0YXRpYyBjb25zdCBTdHJpbmcgX2tQaW4gPSAnYXBwX2xvY2tfcGluJzsKICBzdGF0aWMgY29uc3QgU3RyaW5nIF9rRW5hYmxlZCA9ICdhcHBfbG9ja19lbmFibGVkJzsKICBzdGF0aWMgY29uc3QgU3RyaW5nIF9rQmlvbWV0cmljID0gJ2FwcF9sb2NrX2Jpb21ldHJpYyc7CiAgc3RhdGljIGNvbnN0IFN0cmluZyBfa0xvY2tNb2RlID0gJ2FwcF9sb2NrX21vZGUnOwoKICBmaW5hbCBGbHV0dGVyU2VjdXJlU3RvcmFnZSBfc2VjdXJlID0gY29uc3QgRmx1dHRlclNlY3VyZVN0b3JhZ2UoKTsKICBmaW5hbCBMb2NhbEF1dGhlbnRpY2F0aW9uIF9hdXRoID0gTG9jYWxBdXRoZW50aWNhdGlvbigpOwogIFNoYXJlZFByZWZlcmVuY2VzPyBfcHJlZnM7CgogIC8vLyDlvZPliY3lubPlj7DmmK/lkKblj6/nlKjvvJvliJ3lp4vljJblpLHotKXliJnkuLogZmFsc2XvvIjnrYnlkIzkuo7mnKrlkK/nlKjplIHvvInjgIIKICBib29sIF9hdmFpbGFibGUgPSB0cnVlOwogIGJvb2wgZ2V0IGF2YWlsYWJsZSA9PiBfYXZhaWxhYmxlOwoKICBGdXR1cmU8dm9pZD4gaW5pdCgpIGFzeW5jIHsKICAgIHRyeSB7CiAgICAgIF9wcmVmcyA9IGF3YWl0IFNoYXJlZFByZWZlcmVuY2VzLmdldEluc3RhbmNlKCk7CiAgICB9IGNhdGNoIChfKSB7CiAgICAgIF9hdmFpbGFibGUgPSBmYWxzZTsKICAgIH0KICB9CgogIGJvb2wgZ2V0IGVuYWJsZWQgPT4gX3ByZWZzPy5nZXRCb29sKF9rRW5hYmxlZCkgPz8gZmFsc2U7CiAgYm9vbCBnZXQgYmlvbWV0cmljRW5hYmxlZCA9PiBfcHJlZnM/LmdldEJvb2woX2tCaW9tZXRyaWMpID8/IGZhbHNlOwoKICBMb2NrTW9kZSBnZXQgbG9ja01vZGUgewogICAgZmluYWwgdiA9IF9wcmVmcz8uZ2V0U3RyaW5nKF9rTG9ja01vZGUpOwogICAgcmV0dXJuIExvY2tNb2RlLnZhbHVlcy5maXJzdFdoZXJlKAogICAgICAoZSkgPT4gZS5uYW1lID09IHYsCiAgICAgIG9yRWxzZTogKCkgPT4gTG9ja01vZGUuYWx3YXlzLAogICAgKTsKICB9CgogIEZ1dHVyZTx2b2lkPiBzZXRFbmFibGVkKGJvb2wgdikgYXN5bmMgPT4gX3ByZWZzPy5zZXRCb29sKF9rRW5hYmxlZCwgdik7CiAgRnV0dXJlPHZvaWQ+IHNldEJpb21ldHJpYyhib29sIHYpIGFzeW5jID0+IF9wcmVmcz8uc2V0Qm9vbChfa0Jpb21ldHJpYywgdik7CiAgRnV0dXJlPHZvaWQ+IHNldExvY2tNb2RlKExvY2tNb2RlIG0pIGFzeW5jID0+IF9wcmVmcz8uc2V0U3RyaW5nKF9rTG9ja01vZGUsIG0ubmFtZSk7CgogIC8vLyDmmK/lkKblt7Lorr7nva7ov4cgUElO77yI6ZW/5bqmID49IDQg6KeG5Li65pyJ5pWI77yJ44CCCiAgRnV0dXJlPGJvb2w+IGhhc1BpbigpIGFzeW5jIHsKICAgIHRyeSB7CiAgICAgIGZpbmFsIHAgPSBhd2FpdCBfc2VjdXJlLnJlYWQoa2V5OiBfa1Bpbik7CiAgICAgIHJldHVybiBwICE9IG51bGwgJiYgcC5sZW5ndGggPj0gNDsKICAgIH0gY2F0Y2ggKF8pIHsKICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogIH0KCiAgc3RhdGljIGNvbnN0IFN0cmluZyBfa1Bpbkxlbmd0aCA9ICdhcHBfbG9ja19waW5fbGVuZ3RoJzsKCiAgLy8vIOW3suiuvue9riBQSU4g55qE55uu5qCH6ZW/5bqm77yINC0277yJ77yM6buY6K6kIDTjgIIKICBpbnQgZ2V0IHBpbkxlbmd0aCA9PiBfcHJlZnM/LmdldEludChfa1Bpbkxlbmd0aCkgPz8gNDsKCiAgRnV0dXJlPHZvaWQ+IHNldFBpbihTdHJpbmcgcGluKSBhc3luYyB7CiAgICB0cnkgewogICAgICBhd2FpdCBfc2VjdXJlLndyaXRlKGtleTogX2tQaW4sIHZhbHVlOiBwaW4pOwogICAgICBfcHJlZnM/LnNldEludChfa1Bpbkxlbmd0aCwgcGluLmxlbmd0aCk7CiAgICB9IGNhdGNoIChfKSB7CiAgICAgIC8vIOWtmOWCqOWksei0pe+8iOWmguW5s+WPsOS4jeaUr+aMge+8ieaXtumdmem7mO+8jOeUseiwg+eUqOaWueaEn+efpSBhdmFpbGFibGUg5Yik5pat44CCCiAgICB9CiAgfQoKICBGdXR1cmU8dm9pZD4gY2xlYXJQaW4oKSBhc3luYyB7CiAgICB0cnkgewogICAgICBhd2FpdCBfc2VjdXJlLmRlbGV0ZShrZXk6IF9rUGluKTsKICAgIH0gY2F0Y2ggKF8pIHt9CiAgfQoKICBGdXR1cmU8Ym9vbD4gdmVyaWZ5UGluKFN0cmluZyBwaW4pIGFzeW5jIHsKICAgIHRyeSB7CiAgICAgIGZpbmFsIHN0b3JlZCA9IGF3YWl0IF9zZWN1cmUucmVhZChrZXk6IF9rUGluKTsKICAgICAgcmV0dXJuIHN0b3JlZCA9PSBwaW47CiAgICB9IGNhdGNoIChfKSB7CiAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KICB9CgogIC8vLyDorr7lpIfmmK/lkKbmlK/mjIHkuJTlt7LlvZXlhaXnlJ/nianor4bliKvvvIjmjIfnurkv6Z2i5a6577yJ44CCCiAgRnV0dXJlPGJvb2w+IGNhblVzZUJpb21ldHJpY3MoKSBhc3luYyB7CiAgICB0cnkgewogICAgICBpZiAoIWF3YWl0IF9hdXRoLmlzRGV2aWNlU3VwcG9ydGVkKCkpIHJldHVybiBmYWxzZTsKICAgICAgZmluYWwgbGlzdCA9IGF3YWl0IF9hdXRoLmdldEF2YWlsYWJsZUJpb21ldHJpY3MoKTsKICAgICAgcmV0dXJuIGxpc3QuaXNOb3RFbXB0eTsKICAgIH0gY2F0Y2ggKF8pIHsKICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogIH0KCiAgLy8vIOWPkei1t+S4gOasoeeUn+eJqeivhuWIq+iupOivge+8m+aIkOWKn+i/lOWbniB0cnVl44CCCiAgLy8vCiAgLy8vIFtzZW5zaXRpdmVUcmFuc2FjdGlvbl0g6K6+IGZhbHNl77ya5Y675o6J6YOo5YiG5py65Z6L5Zyo5oyH57q56K+G5Yir5oiQ5Yqf5ZCO55qE6aKd5aSWCiAgLy8vIOOAjOehruiupOOAjeatpemqpO+8jOWBmuWIsOWIt+S4gOS4i+WNs+i/m+WFpe+8jOmBv+WFjeOAjOino+mUgeWQjui/mOimgeWGjeehruiupC/ovpPlr4bnoIHjgI3nmoTlibLoo4LmhJ/jgIIKICBGdXR1cmU8Ym9vbD4gYXV0aGVudGljYXRlKCkgYXN5bmMgewogICAgdHJ5IHsKICAgICAgcmV0dXJuIGF3YWl0IF9hdXRoLmF1dGhlbnRpY2F0ZSgKICAgICAgICBsb2NhbGl6ZWRSZWFzb246ICfop6PplIHml6Xljobml6XorrAnLAogICAgICAgIGJpb21ldHJpY09ubHk6IHRydWUsCiAgICAgICAgc2Vuc2l0aXZlVHJhbnNhY3Rpb246IGZhbHNlLAogICAgICApOwogICAgfSBjYXRjaCAoXykgewogICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgfQp9CgovLy8g6ZSB5a6a5pe25py677ya55So5oi35Y+v5Zyo6K6+572u5Lit6Ieq6KGM6YCJ5oup44CCCmVudW0gTG9ja01vZGUgewogIC8vLyDmr4/mrKHku47lkI7lj7Dov5Tlm57liY3lj7Dpg73ph43mlrDplIHlrprvvIjmnIDlronlhajvvIzpu5jorqTvvIkKICBhbHdheXMsCiAgLy8vIOS7heWGt+WQr+WKqOmUgeWumuS4gOasoe+8jOS5i+WQjuS4gOebtOWPr+eUqOebtOWIsOWujOWFqOmAgOWHugogIGxhdW5jaCwKICAvLy8g5ZCO5Y+w6LaF6L+HIFtrRGVsYXllZFNlY29uZHNdIOenkuWGjemUgeWumu+8iOefreaXtuWIh+aNouS4jeeDpuS6uu+8iQogIGRlbGF5ZWQsCn0KCi8vLyDlu7bov5/plIHlrprpmIjlgLzvvIjnp5LvvIkKY29uc3Qga0RlbGF5ZWRTZWNvbmRzID0gMTU7CgpleHRlbnNpb24gTG9ja01vZGVMYWJlbCBvbiBMb2NrTW9kZSB7CiAgU3RyaW5nIGdldCBsYWJlbCB7CiAgICBzd2l0Y2ggKHRoaXMpIHsKICAgICAgY2FzZSBMb2NrTW9kZS5hbHdheXM6CiAgICAgICAgcmV0dXJuICfmr4/mrKHlm57liLDliY3lj7AnOwogICAgICBjYXNlIExvY2tNb2RlLmxhdW5jaDoKICAgICAgICByZXR1cm4gJ+S7heWQr+WKqOaXtic7CiAgICAgIGNhc2UgTG9ja01vZGUuZGVsYXllZDoKICAgICAgICByZXR1cm4gJ+WQjuWPsCAxNSDnp5LlkI4nOwogICAgfQogIH0KfQo=
+import 'package:flutter_secure_storage/flutter_secure_storage.dart';
+import 'package:local_auth/local_auth.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+/// 应用锁配置与鉴权服务（UI 层锁，不加密底层数据库）。
+///
+/// - PIN 由 [FlutterSecureStorage] 加密保管（Android 落 Keystore / iOS 落 Keychain），
+///   不依赖额外的哈希依赖；验证时直接比对即可。
+/// - 开关 / 指纹开关 / 锁定时机等配置存 [SharedPreferences]。
+/// - 平台不支持（如测试宿主无 Keystore）时初始化失败会降级为「不可用」，
+///   调用方据此当作「未启用锁」处理，保证 App 永远能进。
+class AppLockService {
+  AppLockService._();
+  static final instance = AppLockService._();
+
+  static const String _kPin = 'app_lock_pin';
+  static const String _kEnabled = 'app_lock_enabled';
+  static const String _kBiometric = 'app_lock_biometric';
+  static const String _kLockMode = 'app_lock_mode';
+
+  final FlutterSecureStorage _secure = const FlutterSecureStorage();
+  final LocalAuthentication _auth = LocalAuthentication();
+  SharedPreferences? _prefs;
+
+  /// 当前平台是否可用；初始化失败则为 false（等同于未启用锁）。
+  bool _available = true;
+  bool get available => _available;
+
+  Future<void> init() async {
+    try {
+      _prefs = await SharedPreferences.getInstance();
+    } catch (_) {
+      _available = false;
+    }
+  }
+
+  bool get enabled => _prefs?.getBool(_kEnabled) ?? false;
+  bool get biometricEnabled => _prefs?.getBool(_kBiometric) ?? false;
+
+  LockMode get lockMode {
+    final v = _prefs?.getString(_kLockMode);
+    return LockMode.values.firstWhere(
+      (e) => e.name == v,
+      orElse: () => LockMode.always,
+    );
+  }
+
+  Future<void> setEnabled(bool v) async => _prefs?.setBool(_kEnabled, v);
+  Future<void> setBiometric(bool v) async => _prefs?.setBool(_kBiometric, v);
+  Future<void> setLockMode(LockMode m) async => _prefs?.setString(_kLockMode, m.name);
+
+  /// 是否已设置过 PIN（长度 >= 4 视为有效）。
+  Future<bool> hasPin() async {
+    try {
+      final p = await _secure.read(key: _kPin);
+      return p != null && p.length >= 4;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  static const String _kPinLength = 'app_lock_pin_length';
+
+  /// 已设置 PIN 的目标长度（4-6），默认 4。
+  int get pinLength => _prefs?.getInt(_kPinLength) ?? 4;
+
+  Future<void> setPin(String pin) async {
+    try {
+      await _secure.write(key: _kPin, value: pin);
+      _prefs?.setInt(_kPinLength, pin.length);
+    } catch (_) {
+      // 存储失败（如平台不支持）时静默，由调用方感知 available 判断。
+    }
+  }
+
+  Future<void> clearPin() async {
+    try {
+      await _secure.delete(key: _kPin);
+    } catch (_) {}
+  }
+
+  Future<bool> verifyPin(String pin) async {
+    try {
+      final stored = await _secure.read(key: _kPin);
+      return stored == pin;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  /// 设备是否支持且已录入生物识别（指纹/面容）。
+  Future<bool> canUseBiometrics() async {
+    try {
+      if (!await _auth.isDeviceSupported()) return false;
+      final list = await _auth.getAvailableBiometrics();
+      return list.isNotEmpty;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  /// 发起一次生物识别认证；成功返回 true。
+  ///
+  /// [sensitiveTransaction] 设 false：去掉部分机型在指纹识别成功后的额外
+  /// 「确认」步骤，做到刷一下即进入，避免「解锁后还要再确认/输密码」的割裂感。
+  Future<bool> authenticate() async {
+    try {
+      return await _auth.authenticate(
+        localizedReason: '解锁日历日记',
+        biometricOnly: true,
+        sensitiveTransaction: false,
+      );
+    } catch (_) {
+      return false;
+    }
+  }
+}
+
+/// 锁定时机：用户可在设置中自行选择。
+enum LockMode {
+  /// 每次从后台返回前台都重新锁定（最安全，默认）
+  always,
+  /// 仅冷启动锁定一次，之后一直可用直到完全退出
+  launch,
+  /// 后台超过 [kDelayedSeconds] 秒再锁定（短时切换不烦人）
+  delayed,
+}
+
+/// 延迟锁定阈值（秒）
+const kDelayedSeconds = 15;
+
+extension LockModeLabel on LockMode {
+  String get label {
+    switch (this) {
+      case LockMode.always:
+        return '每次回到前台';
+      case LockMode.launch:
+        return '仅启动时';
+      case LockMode.delayed:
+        return '后台 15 秒后';
+    }
+  }
+}

@@ -1,1 +1,59 @@
-aW1wb3J0ICdwYWNrYWdlOm1hdGVyaWFsX3VpL21hdGVyaWFsX3VpLmRhcnQnOwoKaW1wb3J0ICcuLi90aGVtZS9hcHBfY29sb3JzLmRhcnQnOwoKLy8vIOWwj+iKguagh+mimO+8muS4u+iJsuerluadoSArIOaWh+WtlwovLy8KLy8vIOWOn+WFiOWcqCBgZGF5X2RldGFpbF93aWRnZXQuZGFydGDvvIhgX1NlY3Rpb25MYWJlbGDvvInkuI4gYGRpYXJ5X2VkaXRvcl9wYWdlLmRhcnRgCi8vLyDvvIhgX1NlY3Rpb25UaXRsZWDvvInlkITlhpnkuobkuIDku73vvIzlj6rmnInnq5bmnaHpq5jluqbvvIgxMy8xMu+8ieOAgemXtOi3ne+8iDYvOO+8ieS4juaWh+Wtl+minOiJsgovLy8g5LiJ5aSE57uG5b6u5beu5byC44CC57uf5LiA5Yiw5pys57uE5Lu277yM5beu5byC55So5Y+C5pWw5L+d55WZIOKAlOKAlCAqKuS4pOWkhOa4suafk+e7k+aenOS4juWOn+WunueOsOS4gOiHtCoq44CCCmNsYXNzIFNlY3Rpb25UaXRsZSBleHRlbmRzIFN0YXRlbGVzc1dpZGdldCB7CiAgY29uc3QgU2VjdGlvblRpdGxlKAogICAgdGhpcy50ZXh0LCB7CiAgICBzdXBlci5rZXksCiAgICB0aGlzLmJhckhlaWdodCA9IDEyLAogICAgdGhpcy5nYXAgPSA4LAogICAgdGhpcy5jb2xvciA9IEFwcENvbG9ycy50ZXh0U2Vjb25kYXJ5QWx0LAogICAgdGhpcy5wYWRkaW5nID0gY29uc3QgRWRnZUluc2V0cy5vbmx5KGJvdHRvbTogMTAsIHRvcDogMiksCiAgfSk7CgogIGZpbmFsIFN0cmluZyB0ZXh0OwoKICAvLy8g56uW5p2h6auY5bqmCiAgZmluYWwgZG91YmxlIGJhckhlaWdodDsKCiAgLy8vIOerluadoeS4juaWh+Wtl+eahOmXtOi3nQogIGZpbmFsIGRvdWJsZSBnYXA7CgogIC8vLyDmloflrZfpopzoibIKICBmaW5hbCBDb2xvciBjb2xvcjsKCiAgLy8vIOWkluWxguWGhei+uei3nQogIGZpbmFsIEVkZ2VJbnNldHNHZW9tZXRyeSBwYWRkaW5nOwoKICBAb3ZlcnJpZGUKICBXaWRnZXQgYnVpbGQoQnVpbGRDb250ZXh0IGNvbnRleHQpID0+IFBhZGRpbmcoCiAgICAgICAgcGFkZGluZzogcGFkZGluZywKICAgICAgICBjaGlsZDogUm93KAogICAgICAgICAgY2hpbGRyZW46IFsKICAgICAgICAgICAgQ29udGFpbmVyKAogICAgICAgICAgICAgIHdpZHRoOiAzLAogICAgICAgICAgICAgIGhlaWdodDogYmFySGVpZ2h0LAogICAgICAgICAgICAgIGRlY29yYXRpb246IEJveERlY29yYXRpb24oCiAgICAgICAgICAgICAgICBjb2xvcjogQXBwQ29sb3JzLnByaW1hcnksCiAgICAgICAgICAgICAgICBib3JkZXJSYWRpdXM6IEJvcmRlclJhZGl1cy5jaXJjdWxhcigyKSwKICAgICAgICAgICAgICApLAogICAgICAgICAgICApLAogICAgICAgICAgICBTaXplZEJveCh3aWR0aDogZ2FwKSwKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICB0ZXh0LAogICAgICAgICAgICAgIHN0eWxlOiBUZXh0U3R5bGUoCiAgICAgICAgICAgICAgICBmb250U2l6ZTogMTMsCiAgICAgICAgICAgICAgICBmb250V2VpZ2h0OiBGb250V2VpZ2h0Lnc2MDAsCiAgICAgICAgICAgICAgICBjb2xvcjogY29sb3IsCiAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgKSwKICAgICAgICAgIF0sCiAgICAgICAgKSwKICAgICAgKTsKfQo=
+import 'package:material_ui/material_ui.dart';
+
+import '../theme/app_colors.dart';
+
+/// 小节标题：主色竖条 + 文字
+///
+/// 原先在 `day_detail_widget.dart`（`_SectionLabel`）与 `diary_editor_page.dart`
+/// （`_SectionTitle`）各写了一份，只有竖条高度（13/12）、间距（6/8）与文字颜色
+/// 三处细微差异。统一到本组件，差异用参数保留 —— **两处渲染结果与原实现一致**。
+class SectionTitle extends StatelessWidget {
+  const SectionTitle(
+    this.text, {
+    super.key,
+    this.barHeight = 12,
+    this.gap = 8,
+    this.color = AppColors.textSecondaryAlt,
+    this.padding = const EdgeInsets.only(bottom: 10, top: 2),
+  });
+
+  final String text;
+
+  /// 竖条高度
+  final double barHeight;
+
+  /// 竖条与文字的间距
+  final double gap;
+
+  /// 文字颜色
+  final Color color;
+
+  /// 外层内边距
+  final EdgeInsetsGeometry padding;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: padding,
+        child: Row(
+          children: [
+            Container(
+              width: 3,
+              height: barHeight,
+              decoration: BoxDecoration(
+                color: AppColors.primary,
+                borderRadius: BorderRadius.circular(2),
+              ),
+            ),
+            SizedBox(width: gap),
+            Text(
+              text,
+              style: TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w600,
+                color: color,
+              ),
+            ),
+          ],
+        ),
+      );
+}

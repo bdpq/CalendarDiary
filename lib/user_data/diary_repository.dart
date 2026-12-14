@@ -1,1 +1,61 @@
-aW1wb3J0ICdkaWFyeV9kYXRhYmFzZS5kYXJ0JzsKaW1wb3J0ICdkaWFyeV90ZXh0LmRhcnQnOwoKLy8vIOaXpeiusOWIl+ihqOeahOi9u+mHj+inhuWbvuaooeWeiwpjbGFzcyBEaWFyeUVudHJ5VmlldyB7CiAgRGlhcnlFbnRyeVZpZXcoewogICAgcmVxdWlyZWQgdGhpcy5pZCwKICAgIHJlcXVpcmVkIHRoaXMuZGF0ZSwKICAgIHJlcXVpcmVkIHRoaXMuY29udGVudCwKICAgIHRoaXMubW9vZCwKICAgIHRoaXMud2VhdGhlciwKICAgIHRoaXMuaW1hZ2VDb3VudCA9IDAsCiAgICB0aGlzLnZpZGVvQ291bnQgPSAwLAogICAgdGhpcy5hdWRpb0NvdW50ID0gMCwKICB9KTsKCiAgZmluYWwgaW50IGlkOwogIGZpbmFsIERhdGVUaW1lIGRhdGU7CiAgZmluYWwgU3RyaW5nIGNvbnRlbnQ7CiAgZmluYWwgU3RyaW5nPyBtb29kOwogIGZpbmFsIFN0cmluZz8gd2VhdGhlcjsKICBmaW5hbCBpbnQgaW1hZ2VDb3VudDsKICBmaW5hbCBpbnQgdmlkZW9Db3VudDsKICBmaW5hbCBpbnQgYXVkaW9Db3VudDsKCiAgLy8vIOaRmOimgeaWh+acrO+8iOWfuuS6jue6r+WHveaVsCBbZGlhcnlQcmV2aWV3VGV4dF3vvIkKICBTdHJpbmcgZ2V0IHByZXZpZXcgPT4gZGlhcnlQcmV2aWV3VGV4dChjb250ZW50KTsKCiAgLy8vIOWqkuS9k+aRmOimge+8jOWmguOAjDPlm74gwrcgMeinhumikeOAje+8iOWfuuS6jue6r+WHveaVsCBbZGlhcnlNZWRpYUxhYmVsXe+8iQogIFN0cmluZyBnZXQgbWVkaWFMYWJlbCA9PiBkaWFyeU1lZGlhTGFiZWwoCiAgICAgICAgaW1hZ2VDb3VudDogaW1hZ2VDb3VudCwKICAgICAgICB2aWRlb0NvdW50OiB2aWRlb0NvdW50LAogICAgICAgIGF1ZGlvQ291bnQ6IGF1ZGlvQ291bnQsCiAgICAgICk7CgogIC8vLyDnlLHmlbDmja7lupPjgIzliJfooajmkZjopoHjgI3mipXlvbHmnoTpgKDvvIjlj6rlkKvliJfooajmiYDpnIDlrZfmrrXkuI7lqpLkvZPorqHmlbDvvIkKICBmYWN0b3J5IERpYXJ5RW50cnlWaWV3LmZyb21TdW1tYXJ5KERpYXJ5U3VtbWFyeSBzKSA9PiBEaWFyeUVudHJ5VmlldygKICAgICAgICBpZDogcy5pZCwKICAgICAgICBkYXRlOiBzLmRhdGUsCiAgICAgICAgY29udGVudDogcy5jb250ZW50LAogICAgICAgIG1vb2Q6IHMubW9vZCwKICAgICAgICB3ZWF0aGVyOiBzLndlYXRoZXIsCiAgICAgICAgaW1hZ2VDb3VudDogcy5pbWFnZUNvdW50LAogICAgICAgIHZpZGVvQ291bnQ6IHMudmlkZW9Db3VudCwKICAgICAgICBhdWRpb0NvdW50OiBzLmF1ZGlvQ291bnQsCiAgICAgICk7Cn0KCi8vLyDml6XorrDmn6Xor6Lpl6jpnaIKY2xhc3MgRGlhcnlSZXBvc2l0b3J5IHsKICBjb25zdCBEaWFyeVJlcG9zaXRvcnkuXygpOwoKICBzdGF0aWMgZmluYWwgX2RiID0gRGlhcnlEYXRhYmFzZS5pbnN0YW5jZTsKCiAgLy8vIOivu+WPluWFqOmDqOaXpeiusOaRmOimge+8iOWAkuW6j++8ieOAguWPquafpeaXpeiusOS4u+ihqCArIOS4ieWIl+WqkuS9k+iuoeaVsOWtkOafpeivou+8jAogIC8vLyDkuI3liqDovb3pmYTku7booYzigJTigJTliJfooajpobnku4XlsZXnpLrmlbDph4/op5LmoIfvvIzml6DpnIDlrozmlbTpmYTku7blr7nosaHjgIIKICBzdGF0aWMgRnV0dXJlPExpc3Q8RGlhcnlFbnRyeVZpZXc+PiBsb2FkQWxsKHtpbnQgbGltaXQgPSAxMDAwfSkgYXN5bmMgewogICAgZmluYWwgc3VtbWFyaWVzID0gYXdhaXQgX2RiLmRpYXJ5U3VtbWFyaWVzKGxpbWl0OiBsaW1pdCk7CiAgICByZXR1cm4gc3VtbWFyaWVzLm1hcChEaWFyeUVudHJ5Vmlldy5mcm9tU3VtbWFyeSkudG9MaXN0KCk7CiAgfQp9Cg==
+import 'diary_database.dart';
+import 'diary_text.dart';
+
+/// 日记列表的轻量视图模型
+class DiaryEntryView {
+  DiaryEntryView({
+    required this.id,
+    required this.date,
+    required this.content,
+    this.mood,
+    this.weather,
+    this.imageCount = 0,
+    this.videoCount = 0,
+    this.audioCount = 0,
+  });
+
+  final int id;
+  final DateTime date;
+  final String content;
+  final String? mood;
+  final String? weather;
+  final int imageCount;
+  final int videoCount;
+  final int audioCount;
+
+  /// 摘要文本（基于纯函数 [diaryPreviewText]）
+  String get preview => diaryPreviewText(content);
+
+  /// 媒体摘要，如「3图 · 1视频」（基于纯函数 [diaryMediaLabel]）
+  String get mediaLabel => diaryMediaLabel(
+        imageCount: imageCount,
+        videoCount: videoCount,
+        audioCount: audioCount,
+      );
+
+  /// 由数据库「列表摘要」投影构造（只含列表所需字段与媒体计数）
+  factory DiaryEntryView.fromSummary(DiarySummary s) => DiaryEntryView(
+        id: s.id,
+        date: s.date,
+        content: s.content,
+        mood: s.mood,
+        weather: s.weather,
+        imageCount: s.imageCount,
+        videoCount: s.videoCount,
+        audioCount: s.audioCount,
+      );
+}
+
+/// 日记查询门面
+class DiaryRepository {
+  const DiaryRepository._();
+
+  static final _db = DiaryDatabase.instance;
+
+  /// 读取全部日记摘要（倒序）。只查日记主表 + 三列媒体计数子查询，
+  /// 不加载附件行——列表项仅展示数量角标，无需完整附件对象。
+  static Future<List<DiaryEntryView>> loadAll({int limit = 1000}) async {
+    final summaries = await _db.diarySummaries(limit: limit);
+    return summaries.map(DiaryEntryView.fromSummary).toList();
+  }
+}

@@ -1,1 +1,27 @@
-bmFtZTogYXVkaW9wbGF5ZXJzX2FuZHJvaWQKZGVzY3JpcHRpb246ICJBbmRyb2lkIGltcGxlbWVudGF0aW9uIG9mIGF1ZGlvcGxheWVycywgYSBGbHV0dGVyIHBsdWdpbiB0byBwbGF5IG11bHRpcGxlIGF1ZGlvIGZpbGVzIHNpbXVsdGFuZW91c2x5IChsb2NhbCBwYXRjaDogcmVwbGFjZXMgZGVwcmVjYXRlZCBBdWRpb01hbmFnZXIuaXNTcGVha2VycGhvbmVPbiB3aXRoIEFQSTMxKyBzZXRDb21tdW5pY2F0aW9uRGV2aWNlKSIKdmVyc2lvbjogNS4zLjArcGF0Y2hlZApob21lcGFnZTogaHR0cHM6Ly9naXRodWIuY29tL2JsdWVmaXJldGVhbS9hdWRpb3BsYXllcnMKcmVwb3NpdG9yeTogaHR0cHM6Ly9naXRodWIuY29tL2JsdWVmaXJldGVhbS9hdWRpb3BsYXllcnMvdHJlZS9tYXN0ZXIvcGFja2FnZXMvYXVkaW9wbGF5ZXJzX2FuZHJvaWQKCmZsdXR0ZXI6CiAgcGx1Z2luOgogICAgaW1wbGVtZW50czogYXVkaW9wbGF5ZXJzCiAgICBwbGF0Zm9ybXM6CiAgICAgIGFuZHJvaWQ6CiAgICAgICAgcGFja2FnZTogeHl6Lmx1YW4uYXVkaW9wbGF5ZXJzCiAgICAgICAgcGx1Z2luQ2xhc3M6IEF1ZGlvcGxheWVyc1BsdWdpbgoKZGVwZW5kZW5jaWVzOgogIGF1ZGlvcGxheWVyc19wbGF0Zm9ybV9pbnRlcmZhY2U6IF43LjEuMQogIGZsdXR0ZXI6CiAgICBzZGs6IGZsdXR0ZXIKCmRldl9kZXBlbmRlbmNpZXM6CiAgZmxhbWVfbGludDogXjEuNC4zCiAgZmx1dHRlcl90ZXN0OgogICAgc2RrOiBmbHV0dGVyCgplbnZpcm9ubWVudDoKICBzZGs6IF4zLjYuMAogIGZsdXR0ZXI6ICI+PTMuNDQuMCIK
+name: audioplayers_android
+description: "Android implementation of audioplayers, a Flutter plugin to play multiple audio files simultaneously (local patch: replaces deprecated AudioManager.isSpeakerphoneOn with API31+ setCommunicationDevice)"
+version: 5.3.0+patched
+homepage: https://github.com/bluefireteam/audioplayers
+repository: https://github.com/bluefireteam/audioplayers/tree/master/packages/audioplayers_android
+
+flutter:
+  plugin:
+    implements: audioplayers
+    platforms:
+      android:
+        package: xyz.luan.audioplayers
+        pluginClass: AudioplayersPlugin
+
+dependencies:
+  audioplayers_platform_interface: ^7.1.1
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flame_lint: ^1.4.3
+  flutter_test:
+    sdk: flutter
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.44.0"

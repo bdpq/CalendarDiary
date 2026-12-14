@@ -1,1 +1,79 @@
-bmFtZTogY2FsZW5kYXJkaWFyeQpkZXNjcmlwdGlvbjogIuaXpeWOhuaXpeiusCDigJTigJQg5L+d55WZ5a6M5pW05pel5Y6G5Yqf6IO977yM6buE5Y6G5Y2H57qn5Li65aSa5aqS5L2T5pel6K6wIgpwdWJsaXNoX3RvOiAnbm9uZScKdmVyc2lvbjogNC4yLjArMQoKZW52aXJvbm1lbnQ6CiAgc2RrOiBeMy45LjIKCmRlcGVuZGVuY2llczoKICBmbHV0dGVyOgogICAgc2RrOiBmbHV0dGVyCiAgIyDkuK3mlofmnKzlnLDljJbvvIjml6XmnJ8v5pe26Ze06YCJ5oup5Zmo562JIE1hdGVyaWFsIOe7hOS7tuaYvuekuuS4reaWh++8iQogIGZsdXR0ZXJfbG9jYWxpemF0aW9uczoKICAgIHNkazogZmx1dHRlcgoKICBjdXBlcnRpbm9faWNvbnM6IF4xLjAuOAoKICAjIOWGnOWOhiAvIOW5suaUryAvIOeUn+iCliAvIOiKguawlCDnrpfms5UKICBsdW5hcjogXjEuNy40CgogICMg5pWw5o2u5bqTCiAgc3FmbGl0ZTogXjIuNC4xCiAgcGF0aDogXjEuOS4wCiAgcGF0aF9wcm92aWRlcjogXjIuMS41CgogICMg5aqS5L2T6YeH6ZuG5LiO5pKt5pS+CiAgaW1hZ2VfcGlja2VyOiBeMS4yLjIKICByZWNvcmQ6IF42LjAuMAogIHZpZGVvX3BsYXllcjogXjIuMTAuMAogIGF1ZGlvcGxheWVyczogXjYuNC4wCgogICMg5pys5Zyw6YCa55+lIC8g6Ze56ZKf5o+Q6YaS77yI5LqL6aG55o+Q6YaS77yJCiAgZmx1dHRlcl9sb2NhbF9ub3RpZmljYXRpb25zOiBeMTcuMi4wCiAgdGltZXpvbmU6IF4wLjkuMgoKICAjIOW3peWFtwogIGludGw6IF4wLjIwLjIKICBwZXJtaXNzaW9uX2hhbmRsZXI6IF4xMS4zLjEKICBsb2NhbF9hdXRoOiBeMy4wLjIKICBmbHV0dGVyX3NlY3VyZV9zdG9yYWdlOiBeMTEuMi4wCiAgc2hhcmVkX3ByZWZlcmVuY2VzOiBeMi41LjYKCiAgIyDov5nkuKTkuKrljIXmm7/ku6MgZmx1dHRlciDlrpjmlrkgbWF0ZXJpYWwvY3VwZXJ0aW5vIOWvvOWFpe+8iOingeWQhOaWh+S7tiBpbXBvcnTvvInjgIIKICAjIOW/hemhu+mUgeWumueyvuehrueJiOacrO+8muS+nei1lua8guenu+S8muebtOaOpeaUueWPmOWFqCBBcHAg55qE5o6n5Lu26KGM5Li677yM5LiU5YW25pys5Zyw5YyWCiAgIyBkZWxlZ2F0ZSDkuI4gZmx1dHRlcl9sb2NhbGl6YXRpb25zIOWtmOWcqOWQjOWQjeWGsueqge+8iG1haW4uZGFydCDph4zmnIkgaGlkZe+8ieOAggogIG1hdGVyaWFsX3VpOiAxLjExLjEKICBjdXBlcnRpbm9fdWk6IDEuMS43CmRldl9kZXBlbmRlbmNpZXM6CiAgZmx1dHRlcl90ZXN0OgogICAgc2RrOiBmbHV0dGVyCiAgZmx1dHRlcl9saW50czogXjUuMC4wCiAgc3FmbGl0ZV9jb21tb25fZmZpOiBeMi40LjQKCiMg5pys5Zyw6KGl5LiB77ya55SoIHNldENvbW11bmljYXRpb25EZXZpY2UoQVBJMzErKSDmm7/mjaIgYXVkaW9wbGF5ZXJzX2FuZHJvaWQg5Lit5bey5bqf5byD55qECiMgQXVkaW9NYW5hZ2VyLmlzU3BlYWtlcnBob25lT27vvIzmtojpmaTkuKTmnaEgZGVwcmVjYXRpb24g57yW6K+R6K2m5ZGK44CCCiMg5LiK5ri45L+u5aSN5ZCO5Y+v56e76Zmk5pys6KaG55uW5bm25Yig6ZmkIHBhdGNoZWRfYXVkaW9wbGF5ZXJzX2FuZHJvaWQg55uu5b2V44CCCmRlcGVuZGVuY3lfb3ZlcnJpZGVzOgogIGF1ZGlvcGxheWVyc19hbmRyb2lkOgogICAgcGF0aDogcGF0Y2hlZF9hdWRpb3BsYXllcnNfYW5kcm9pZAoKIyDmnoTlu7rnjq/looPvvJrmnKznjq/looPml6Dms5Xorr/pl64gZ2l0aHViLmNvbSDkuIvovb0gc3FsaXRlMyDpooTnvJbor5HlupPjgIIKIyBBbmRyb2lkIOeUqOezu+e7n+iHquW4piBsaWJzcWxpdGUzLnNv77yIc3FmbGl0ZSDlip/og73kuI3lj5flvbHlk43vvInvvIzlhbbku5blubPlj7Dkv53mjIHpu5jorqTjgIIKaG9va3M6CiAgdXNlcl9kZWZpbmVzOgogICAgc3FsaXRlMzoKICAgICAgc291cmNlOgogICAgICAgIGFuZHJvaWQ6IHN5c3RlbQogICAgICAgIGRlZmF1bHQ6IHNxbGl0ZTMKCmZsdXR0ZXI6CiAgdXNlcy1tYXRlcmlhbC1kZXNpZ246IHRydWUKCiAgYXNzZXRzOgogICAgIyDjgIzljoblj7LkuIrnmoTku4rlpKnjgI3mlbDmja7vvIjmjIkgTU0tREQg57Si5byV77yM5bey6L2s566A5L2T77yJCiAgICAtIGFzc2V0cy9oaXN0b3J5X2luX3RvZGF5Lmpzb24KICAgICMg6K6+572u6aG144CM5YWz5LqO44CN5Zyo6L+Q6KGM5pe26K+75Y+WIHZlcnNpb24g5a2X5q6177yM5L+d6K+B54mI5pys5Y+35Y+q5pyJ5LiA5Liq5p2l5rqQ44CCCiAgICAjIOS7o+S7t+S7heaYr+aJk+WMhei/meS7vSAyS0Ig5paH5Lu277yIcGFja2FnZV9pbmZvX3BsdXMg5LiOIGZsdXR0ZXJfc2VjdXJlX3N0b3JhZ2UKICAgICMg55qEIHdpbjMyIOS+nei1luebuOS6kuWGsueqge+8jOaXoOazleW8leWFpe+8ieOAggogICAgLSBwdWJzcGVjLnlhbWwK
+name: calendardiary
+description: "日历日记 —— 保留完整日历功能，黄历升级为多媒体日记"
+publish_to: 'none'
+version: 4.2.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 中文本地化（日期/时间选择器等 Material 组件显示中文）
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # 农历 / 干支 / 生肖 / 节气 算法
+  lunar: ^1.7.4
+
+  # 数据库
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  path_provider: ^2.1.5
+
+  # 媒体采集与播放
+  image_picker: ^1.2.2
+  record: ^6.0.0
+  video_player: ^2.10.0
+  audioplayers: ^6.4.0
+
+  # 本地通知 / 闹钟提醒（事项提醒）
+  flutter_local_notifications: ^17.2.0
+  timezone: ^0.9.2
+
+  # 工具
+  intl: ^0.20.2
+  permission_handler: ^11.3.1
+  local_auth: ^3.0.2
+  flutter_secure_storage: ^11.2.0
+  shared_preferences: ^2.5.6
+
+  # 这两个包替代 flutter 官方 material/cupertino 导入（见各文件 import）。
+  # 必须锁定精确版本：依赖漂移会直接改变全 App 的控件行为，且其本地化
+  # delegate 与 flutter_localizations 存在同名冲突（main.dart 里有 hide）。
+  material_ui: 1.11.1
+  cupertino_ui: 1.1.7
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  sqflite_common_ffi: ^2.4.4
+
+# 本地补丁：用 setCommunicationDevice(API31+) 替换 audioplayers_android 中已废弃的
+# AudioManager.isSpeakerphoneOn，消除两条 deprecation 编译警告。
+# 上游修复后可移除本覆盖并删除 patched_audioplayers_android 目录。
+dependency_overrides:
+  audioplayers_android:
+    path: patched_audioplayers_android
+
+# 构建环境：本环境无法访问 github.com 下载 sqlite3 预编译库。
+# Android 用系统自带 libsqlite3.so（sqflite 功能不受影响），其他平台保持默认。
+hooks:
+  user_defines:
+    sqlite3:
+      source:
+        android: system
+        default: sqlite3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # 「历史上的今天」数据（按 MM-DD 索引，已转简体）
+    - assets/history_in_today.json
+    # 设置页「关于」在运行时读取 version 字段，保证版本号只有一个来源。
+    # 代价仅是打包这份 2KB 文件（package_info_plus 与 flutter_secure_storage
+    # 的 win32 依赖相互冲突，无法引入）。
+    - pubspec.yaml

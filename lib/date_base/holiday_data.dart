@@ -1,1 +1,232 @@
-Ly8vIOazleWumuiKguWBh+aXpeS4juiwg+S8keaVsOaNrgovLy8KLy8vIOOAjOS8keOAjT0g5rOV5a6a5YGH5pel5pS+5YGH77yM44CM54+t44CNPSDosIPkvJHkuIrnj63vvIjlkajmnKvkvYbopoHkuIrnj63vvInjgIIKLy8vIOWOn+Wwj+aeo+aXpeWOhumAmui/h+e9kee7nOaOpeWPo+aLieWPlu+8jOi/memHjOWGhee9ruS4gOS7vemdmeaAgeaVsOaNruS9nOS4uuemu+e6v+WFnOW6leOAggpsaWJyYXJ5OwoKLy8vIOafkOS4gOWkqeeahOS8keWBh+eKtuaAgQplbnVtIEhvbGlkYXlUeXBlIHsKICBub25lLAogIHJlc3QsIC8vIOS8kQogIHdvcmssIC8vIOePrQp9CgovLy8g6IqC5YGH5pel5pWw5o2u5rqQCmNsYXNzIEhvbGlkYXlEYXRhIHsKICBjb25zdCBIb2xpZGF5RGF0YS5fKCk7CgogIC8vLyDmn5DlubTmn5DmnIjnmoTlronmjpLvvJprZXkg5Li6IGRhee+8jHZhbHVlIOS4uuS8keWBh+S/oeaBrwogIC8vLyDnu5PmnoTvvJp7IOW5tDogeyDmnIg6IHsg5pelOiBIb2xpZGF5SW5mbyB9IH0gfQogIHN0YXRpYyBmaW5hbCBNYXA8aW50LCBNYXA8aW50LCBNYXA8aW50LCBIb2xpZGF5SW5mbz4+PiBfc2NoZWR1bGUgPSB7CiAgICAvLyA9PT09PSAyMDI3IOW5tO+8iOWbveWKnuWPkeaYjueUteOAlDIwMjbjgJUxMOWPt++8iT09PT09CiAgICAyMDI3OiB7CiAgICAgIC8vIOWFg+aXpu+8mjEvMS0xLzMg5LyR77yI5ZGo5LqU6Iez5ZGo5pel77yM5LiN6LCD5LyR77yJCiAgICAgIDE6IHsKICAgICAgICAxOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5YWD5pemJyksCiAgICAgICAgMjogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+WFg+aXpicpLAogICAgICAgIDM6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflhYPml6YnKSwKICAgICAgICAvLyDmmKXoioLosIPkvJHvvJoxLzMx77yI5ZGo5pel77yJ54+tCiAgICAgICAgMzE6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLndvcmssICfosIPkvJEnKSwKICAgICAgfSwKICAgICAgLy8g5pil6IqC77yaMi81LTIvMTMg5LyR77yI5YWxOeWkqe+8ie+8jDIvMTTvvIjlkajml6XvvInnj60KICAgICAgMjogewogICAgICAgIDU6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfmmKXoioInKSwKICAgICAgICA2OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5pil6IqCJyksCiAgICAgICAgNzogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+aYpeiKgicpLAogICAgICAgIDg6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfmmKXoioInKSwKICAgICAgICA5OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5pil6IqCJyksCiAgICAgICAgMTA6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfmmKXoioInKSwKICAgICAgICAxMTogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+aYpeiKgicpLAogICAgICAgIDEyOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5pil6IqCJyksCiAgICAgICAgMTM6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfmmKXoioInKSwKICAgICAgICAxNDogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUud29yaywgJ+iwg+S8kScpLAogICAgICB9LAogICAgICAvLyDmuIXmmI7vvJo0LzMtNC81IOS8ke+8iOWRqOWFreiHs+WRqOS4gO+8jOS4jeiwg+S8ke+8iQogICAgICA0OiB7CiAgICAgICAgMzogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+a4heaYjicpLAogICAgICAgIDQ6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfmuIXmmI4nKSwKICAgICAgICA1OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5riF5piOJyksCiAgICAgIH0sCiAgICAgIC8vIOWKs+WKqOiKgu+8mjUvMS01LzUg5LyR77yI5YWxNeWkqe+8ie+8jDUvOO+8iOWRqOWFre+8ieePrQogICAgICA1OiB7CiAgICAgICAgMTogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+WKs+WKqOiKgicpLAogICAgICAgIDI6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflirPliqjoioInKSwKICAgICAgICAzOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Yqz5Yqo6IqCJyksCiAgICAgICAgNDogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+WKs+WKqOiKgicpLAogICAgICAgIDU6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflirPliqjoioInKSwKICAgICAgICA4OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS53b3JrLCAn6LCD5LyRJyksCiAgICAgIH0sCiAgICAgIC8vIOerr+WNiO+8mjYvOSDkvJHvvIjkuI3osIPkvJHvvIkKICAgICAgNjogewogICAgICAgIDk6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfnq6/ljYgnKSwKICAgICAgfSwKICAgICAgLy8g5Lit56eL77yaOS8xNSDkvJHvvJvlm73luobosIPkvJEgOS8yNu+8iOWRqOaXpe+8ieePrQogICAgICA5OiB7CiAgICAgICAgMTU6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfkuK3np4snKSwKICAgICAgICAyNjogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUud29yaywgJ+iwg+S8kScpLAogICAgICB9LAogICAgICAvLyDlm73luobvvJoxMC8xLTEwLzcg5LyR77yI5YWxN+Wkqe+8ie+8jDEwLznvvIjlkajlha3vvInnj60KICAgICAgMTA6IHsKICAgICAgICAxOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Zu95bqG6IqCJyksCiAgICAgICAgMjogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+WbveW6huiKgicpLAogICAgICAgIDM6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflm73luoboioInKSwKICAgICAgICA0OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Zu95bqG6IqCJyksCiAgICAgICAgNTogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+WbveW6huiKgicpLAogICAgICAgIDY6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflm73luoboioInKSwKICAgICAgICA3OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Zu95bqG6IqCJyksCiAgICAgICAgOTogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUud29yaywgJ+iwg+S8kScpLAogICAgICB9LAogICAgfSwKCiAgICAvLyA9PT09PSAyMDI2IOW5tO+8iOWbveWKnuWPkeaYjueUteOAlDIwMjXjgJU35Y+377yJPT09PT0KICAgIDIwMjY6IHsKICAgICAgLy8g5YWD5pem77yaMS8xLTEvMyDkvJHvvIwxLzQo5ZGo5pelKSDnj60KICAgICAgMTogewogICAgICAgIDE6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflhYPml6YnKSwKICAgICAgICAyOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5YWD5pemJyksCiAgICAgICAgMzogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+WFg+aXpicpLAogICAgICAgIDQ6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLndvcmssICfosIPkvJEnKSwKICAgICAgfSwKICAgICAgLy8g5pil6IqC77yaMi8xNS0yLzIzIOS8ke+8iOWFsTnlpKnvvInvvIwyLzE044CBMi8yOCDnj60KICAgICAgMjogewogICAgICAgIDE0OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS53b3JrLCAn6LCD5LyRJyksCiAgICAgICAgMTU6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfmmKXoioInKSwKICAgICAgICAxNjogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+aYpeiKgicpLAogICAgICAgIDE3OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5pil6IqCJyksCiAgICAgICAgMTg6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfmmKXoioInKSwKICAgICAgICAxOTogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+aYpeiKgicpLAogICAgICAgIDIwOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5pil6IqCJyksCiAgICAgICAgMjE6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfmmKXoioInKSwKICAgICAgICAyMjogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+aYpeiKgicpLAogICAgICAgIDIzOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5pil6IqCJyksCiAgICAgICAgMjg6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLndvcmssICfosIPkvJEnKSwKICAgICAgfSwKICAgICAgLy8g5riF5piO77yaNC80LTQvNiDkvJEKICAgICAgNDogewogICAgICAgIDQ6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfmuIXmmI4nKSwKICAgICAgICA1OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5riF5piOJyksCiAgICAgICAgNjogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+a4heaYjicpLAogICAgICB9LAogICAgICAvLyDlirPliqjoioLvvJo1LzEtNS81IOS8ke+8jDUvOSDnj60KICAgICAgNTogewogICAgICAgIDE6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflirPliqjoioInKSwKICAgICAgICAyOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Yqz5Yqo6IqCJyksCiAgICAgICAgMzogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+WKs+WKqOiKgicpLAogICAgICAgIDQ6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflirPliqjoioInKSwKICAgICAgICA1OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Yqz5Yqo6IqCJyksCiAgICAgICAgOTogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUud29yaywgJ+iwg+S8kScpLAogICAgICB9LAogICAgICAvLyDnq6/ljYjvvJo2LzE5LTYvMjEg5LyRCiAgICAgIDY6IHsKICAgICAgICAxOTogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+err+WNiCcpLAogICAgICAgIDIwOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn56uv5Y2IJyksCiAgICAgICAgMjE6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfnq6/ljYgnKSwKICAgICAgfSwKICAgICAgLy8g5Lit56eL77yaOS8yNS05LzI3IOS8ke+8m+WbveW6huiwg+S8kSA5LzIwIOePrQogICAgICA5OiB7CiAgICAgICAgMjA6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLndvcmssICfosIPkvJEnKSwKICAgICAgICAyNTogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+S4reeniycpLAogICAgICAgIDI2OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Lit56eLJyksCiAgICAgICAgMjc6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfkuK3np4snKSwKICAgICAgfSwKICAgICAgLy8g5Zu95bqG77yaMTAvMS0xMC83IOS8ke+8jDEwLzEwIOePrQogICAgICAxMDogewogICAgICAgIDE6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflm73luoboioInKSwKICAgICAgICAyOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Zu95bqG6IqCJyksCiAgICAgICAgMzogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+WbveW6huiKgicpLAogICAgICAgIDQ6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflm73luoboioInKSwKICAgICAgICA1OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Zu95bqG6IqCJyksCiAgICAgICAgNjogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+WbveW6huiKgicpLAogICAgICAgIDc6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflm73luoboioInKSwKICAgICAgICAxMDogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUud29yaywgJ+iwg+S8kScpLAogICAgICB9LAogICAgfSwKCiAgICAvLyA9PT09PSAyMDI1IOW5tO+8iOWbveWKnuWPkeaYjueUteOAlDIwMjTjgJUxMuWPt++8iT09PT09CiAgICAyMDI1OiB7CiAgICAgIC8vIOWFg+aXpu+8mjEvMSDkvJHvvIjkuI3osIPkvJHvvIkKICAgICAgMTogewogICAgICAgIDE6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflhYPml6YnKSwKICAgICAgICAvLyDmmKXoioLosIPkvJHvvJoxLzI2IOePrQogICAgICAgIDI2OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS53b3JrLCAn6LCD5LyRJyksCiAgICAgICAgLy8g5pil6IqC77yaMS8yOC0xLzMxIOS8kQogICAgICAgIDI4OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5pil6IqCJyksCiAgICAgICAgMjk6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfmmKXoioInKSwKICAgICAgICAzMDogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+aYpeiKgicpLAogICAgICAgIDMxOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5pil6IqCJyksCiAgICAgIH0sCiAgICAgIDI6IHsKICAgICAgICAvLyDmmKXoioLnu63vvJoyLzEtMi80IOS8ke+8jDIvOCDnj60KICAgICAgICAxOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5pil6IqCJyksCiAgICAgICAgMjogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+aYpeiKgicpLAogICAgICAgIDM6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfmmKXoioInKSwKICAgICAgICA0OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5pil6IqCJyksCiAgICAgICAgODogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUud29yaywgJ+iwg+S8kScpLAogICAgICB9LAogICAgICA0OiB7CiAgICAgICAgLy8g5riF5piO77yaNC80LTQvNiDkvJEKICAgICAgICA0OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5riF5piOJyksCiAgICAgICAgNTogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+a4heaYjicpLAogICAgICAgIDY6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICfmuIXmmI4nKSwKICAgICAgICAvLyDlirPliqjoioLosIPkvJHvvJo0LzI3IOePrQogICAgICAgIDI3OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS53b3JrLCAn6LCD5LyRJyksCiAgICAgIH0sCiAgICAgIDU6IHsKICAgICAgICAvLyDlirPliqjoioLvvJo1LzEtNS81IOS8kQogICAgICAgIDE6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflirPliqjoioInKSwKICAgICAgICAyOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Yqz5Yqo6IqCJyksCiAgICAgICAgMzogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+WKs+WKqOiKgicpLAogICAgICAgIDQ6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflirPliqjoioInKSwKICAgICAgICA1OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Yqz5Yqo6IqCJyksCiAgICAgICAgLy8g56uv5Y2I77yaNS8zMSDkvJEKICAgICAgICAzMTogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+err+WNiCcpLAogICAgICB9LAogICAgICA2OiB7CiAgICAgICAgLy8g56uv5Y2I57ut77yaNi8xLTYvMiDkvJEKICAgICAgICAxOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn56uv5Y2IJyksCiAgICAgICAgMjogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+err+WNiCcpLAogICAgICB9LAogICAgICA5OiB7CiAgICAgICAgLy8g5Zu95bqG6LCD5LyR77yaOS8yOCDnj60KICAgICAgICAyODogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUud29yaywgJ+iwg+S8kScpLAogICAgICB9LAogICAgICAvLyDlm73luoYr5Lit56eL77yaMTAvMS0xMC84IOS8ke+8jDEwLzExIOePrQogICAgICAxMDogewogICAgICAgIDE6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflm73luoboioInKSwKICAgICAgICAyOiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Zu95bqG6IqCJyksCiAgICAgICAgMzogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+WbveW6huiKgicpLAogICAgICAgIDQ6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflm73luoboioInKSwKICAgICAgICA1OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Zu95bqG6IqCJyksCiAgICAgICAgNjogY29uc3QgSG9saWRheUluZm8oSG9saWRheVR5cGUucmVzdCwgJ+WbveW6huiKgicpLAogICAgICAgIDc6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLnJlc3QsICflm73luoboioInKSwKICAgICAgICA4OiBjb25zdCBIb2xpZGF5SW5mbyhIb2xpZGF5VHlwZS5yZXN0LCAn5Lit56eL6IqCJyksCiAgICAgICAgMTE6IGNvbnN0IEhvbGlkYXlJbmZvKEhvbGlkYXlUeXBlLndvcmssICfosIPkvJEnKSwKICAgICAgfSwKICAgIH0sCiAgfTsKCiAgLy8vIOafpeivouafkOWkqeeahOS8keWBh+S/oeaBr++8jOaXoOWImei/lOWbniBudWxsCiAgc3RhdGljIEhvbGlkYXlJbmZvPyBvZihEYXRlVGltZSBkYXRlKSB7CiAgICBmaW5hbCB5ZWFyID0gX3NjaGVkdWxlW2RhdGUueWVhcl07CiAgICBpZiAoeWVhciA9PSBudWxsKSByZXR1cm4gbnVsbDsKICAgIGZpbmFsIG1vbnRoID0geWVhcltkYXRlLm1vbnRoXTsKICAgIGlmIChtb250aCA9PSBudWxsKSByZXR1cm4gbnVsbDsKICAgIHJldHVybiBtb250aFtkYXRlLmRheV07CiAgfQoKICAvLy8g5pSv5oyB55qE5bm05Lu95YiX6KGoCiAgc3RhdGljIExpc3Q8aW50PiBnZXQgc3VwcG9ydGVkWWVhcnMgPT4gX3NjaGVkdWxlLmtleXMudG9MaXN0KCkuLnNvcnQoKTsKfQoKLy8vIOS8keWBh+S/oeaBrwpjbGFzcyBIb2xpZGF5SW5mbyB7CiAgY29uc3QgSG9saWRheUluZm8odGhpcy50eXBlLCB0aGlzLmxhYmVsKTsKCiAgZmluYWwgSG9saWRheVR5cGUgdHlwZTsKCiAgLy8vIOOAjOS8keOAjeaIluOAjOePreOAjeS5i+WklueahOihpeWFheivtOaYju+8jOWmguOAjOWbveW6huiKguOAjQogIGZpbmFsIFN0cmluZyBsYWJlbDsKCiAgYm9vbCBnZXQgaXNSZXN0ID0+IHR5cGUgPT0gSG9saWRheVR5cGUucmVzdDsKICBib29sIGdldCBpc1dvcmsgPT4gdHlwZSA9PSBIb2xpZGF5VHlwZS53b3JrOwp9Cg==
+/// 法定节假日与调休数据
+///
+/// 「休」= 法定假日放假，「班」= 调休上班（周末但要上班）。
+/// 原小枣日历通过网络接口拉取，这里内置一份静态数据作为离线兜底。
+library;
+
+/// 某一天的休假状态
+enum HolidayType {
+  none,
+  rest, // 休
+  work, // 班
+}
+
+/// 节假日数据源
+class HolidayData {
+  const HolidayData._();
+
+  /// 某年某月的安排：key 为 day，value 为休假信息
+  /// 结构：{ 年: { 月: { 日: HolidayInfo } } }
+  static final Map<int, Map<int, Map<int, HolidayInfo>>> _schedule = {
+    // ===== 2027 年（国办发明电〔2026〕10号）=====
+    2027: {
+      // 元旦：1/1-1/3 休（周五至周日，不调休）
+      1: {
+        1: const HolidayInfo(HolidayType.rest, '元旦'),
+        2: const HolidayInfo(HolidayType.rest, '元旦'),
+        3: const HolidayInfo(HolidayType.rest, '元旦'),
+        // 春节调休：1/31（周日）班
+        31: const HolidayInfo(HolidayType.work, '调休'),
+      },
+      // 春节：2/5-2/13 休（共9天），2/14（周日）班
+      2: {
+        5: const HolidayInfo(HolidayType.rest, '春节'),
+        6: const HolidayInfo(HolidayType.rest, '春节'),
+        7: const HolidayInfo(HolidayType.rest, '春节'),
+        8: const HolidayInfo(HolidayType.rest, '春节'),
+        9: const HolidayInfo(HolidayType.rest, '春节'),
+        10: const HolidayInfo(HolidayType.rest, '春节'),
+        11: const HolidayInfo(HolidayType.rest, '春节'),
+        12: const HolidayInfo(HolidayType.rest, '春节'),
+        13: const HolidayInfo(HolidayType.rest, '春节'),
+        14: const HolidayInfo(HolidayType.work, '调休'),
+      },
+      // 清明：4/3-4/5 休（周六至周一，不调休）
+      4: {
+        3: const HolidayInfo(HolidayType.rest, '清明'),
+        4: const HolidayInfo(HolidayType.rest, '清明'),
+        5: const HolidayInfo(HolidayType.rest, '清明'),
+      },
+      // 劳动节：5/1-5/5 休（共5天），5/8（周六）班
+      5: {
+        1: const HolidayInfo(HolidayType.rest, '劳动节'),
+        2: const HolidayInfo(HolidayType.rest, '劳动节'),
+        3: const HolidayInfo(HolidayType.rest, '劳动节'),
+        4: const HolidayInfo(HolidayType.rest, '劳动节'),
+        5: const HolidayInfo(HolidayType.rest, '劳动节'),
+        8: const HolidayInfo(HolidayType.work, '调休'),
+      },
+      // 端午：6/9 休（不调休）
+      6: {
+        9: const HolidayInfo(HolidayType.rest, '端午'),
+      },
+      // 中秋：9/15 休；国庆调休 9/26（周日）班
+      9: {
+        15: const HolidayInfo(HolidayType.rest, '中秋'),
+        26: const HolidayInfo(HolidayType.work, '调休'),
+      },
+      // 国庆：10/1-10/7 休（共7天），10/9（周六）班
+      10: {
+        1: const HolidayInfo(HolidayType.rest, '国庆节'),
+        2: const HolidayInfo(HolidayType.rest, '国庆节'),
+        3: const HolidayInfo(HolidayType.rest, '国庆节'),
+        4: const HolidayInfo(HolidayType.rest, '国庆节'),
+        5: const HolidayInfo(HolidayType.rest, '国庆节'),
+        6: const HolidayInfo(HolidayType.rest, '国庆节'),
+        7: const HolidayInfo(HolidayType.rest, '国庆节'),
+        9: const HolidayInfo(HolidayType.work, '调休'),
+      },
+    },
+
+    // ===== 2026 年（国办发明电〔2025〕7号）=====
+    2026: {
+      // 元旦：1/1-1/3 休，1/4(周日) 班
+      1: {
+        1: const HolidayInfo(HolidayType.rest, '元旦'),
+        2: const HolidayInfo(HolidayType.rest, '元旦'),
+        3: const HolidayInfo(HolidayType.rest, '元旦'),
+        4: const HolidayInfo(HolidayType.work, '调休'),
+      },
+      // 春节：2/15-2/23 休（共9天），2/14、2/28 班
+      2: {
+        14: const HolidayInfo(HolidayType.work, '调休'),
+        15: const HolidayInfo(HolidayType.rest, '春节'),
+        16: const HolidayInfo(HolidayType.rest, '春节'),
+        17: const HolidayInfo(HolidayType.rest, '春节'),
+        18: const HolidayInfo(HolidayType.rest, '春节'),
+        19: const HolidayInfo(HolidayType.rest, '春节'),
+        20: const HolidayInfo(HolidayType.rest, '春节'),
+        21: const HolidayInfo(HolidayType.rest, '春节'),
+        22: const HolidayInfo(HolidayType.rest, '春节'),
+        23: const HolidayInfo(HolidayType.rest, '春节'),
+        28: const HolidayInfo(HolidayType.work, '调休'),
+      },
+      // 清明：4/4-4/6 休
+      4: {
+        4: const HolidayInfo(HolidayType.rest, '清明'),
+        5: const HolidayInfo(HolidayType.rest, '清明'),
+        6: const HolidayInfo(HolidayType.rest, '清明'),
+      },
+      // 劳动节：5/1-5/5 休，5/9 班
+      5: {
+        1: const HolidayInfo(HolidayType.rest, '劳动节'),
+        2: const HolidayInfo(HolidayType.rest, '劳动节'),
+        3: const HolidayInfo(HolidayType.rest, '劳动节'),
+        4: const HolidayInfo(HolidayType.rest, '劳动节'),
+        5: const HolidayInfo(HolidayType.rest, '劳动节'),
+        9: const HolidayInfo(HolidayType.work, '调休'),
+      },
+      // 端午：6/19-6/21 休
+      6: {
+        19: const HolidayInfo(HolidayType.rest, '端午'),
+        20: const HolidayInfo(HolidayType.rest, '端午'),
+        21: const HolidayInfo(HolidayType.rest, '端午'),
+      },
+      // 中秋：9/25-9/27 休；国庆调休 9/20 班
+      9: {
+        20: const HolidayInfo(HolidayType.work, '调休'),
+        25: const HolidayInfo(HolidayType.rest, '中秋'),
+        26: const HolidayInfo(HolidayType.rest, '中秋'),
+        27: const HolidayInfo(HolidayType.rest, '中秋'),
+      },
+      // 国庆：10/1-10/7 休，10/10 班
+      10: {
+        1: const HolidayInfo(HolidayType.rest, '国庆节'),
+        2: const HolidayInfo(HolidayType.rest, '国庆节'),
+        3: const HolidayInfo(HolidayType.rest, '国庆节'),
+        4: const HolidayInfo(HolidayType.rest, '国庆节'),
+        5: const HolidayInfo(HolidayType.rest, '国庆节'),
+        6: const HolidayInfo(HolidayType.rest, '国庆节'),
+        7: const HolidayInfo(HolidayType.rest, '国庆节'),
+        10: const HolidayInfo(HolidayType.work, '调休'),
+      },
+    },
+
+    // ===== 2025 年（国办发明电〔2024〕12号）=====
+    2025: {
+      // 元旦：1/1 休（不调休）
+      1: {
+        1: const HolidayInfo(HolidayType.rest, '元旦'),
+        // 春节调休：1/26 班
+        26: const HolidayInfo(HolidayType.work, '调休'),
+        // 春节：1/28-1/31 休
+        28: const HolidayInfo(HolidayType.rest, '春节'),
+        29: const HolidayInfo(HolidayType.rest, '春节'),
+        30: const HolidayInfo(HolidayType.rest, '春节'),
+        31: const HolidayInfo(HolidayType.rest, '春节'),
+      },
+      2: {
+        // 春节续：2/1-2/4 休，2/8 班
+        1: const HolidayInfo(HolidayType.rest, '春节'),
+        2: const HolidayInfo(HolidayType.rest, '春节'),
+        3: const HolidayInfo(HolidayType.rest, '春节'),
+        4: const HolidayInfo(HolidayType.rest, '春节'),
+        8: const HolidayInfo(HolidayType.work, '调休'),
+      },
+      4: {
+        // 清明：4/4-4/6 休
+        4: const HolidayInfo(HolidayType.rest, '清明'),
+        5: const HolidayInfo(HolidayType.rest, '清明'),
+        6: const HolidayInfo(HolidayType.rest, '清明'),
+        // 劳动节调休：4/27 班
+        27: const HolidayInfo(HolidayType.work, '调休'),
+      },
+      5: {
+        // 劳动节：5/1-5/5 休
+        1: const HolidayInfo(HolidayType.rest, '劳动节'),
+        2: const HolidayInfo(HolidayType.rest, '劳动节'),
+        3: const HolidayInfo(HolidayType.rest, '劳动节'),
+        4: const HolidayInfo(HolidayType.rest, '劳动节'),
+        5: const HolidayInfo(HolidayType.rest, '劳动节'),
+        // 端午：5/31 休
+        31: const HolidayInfo(HolidayType.rest, '端午'),
+      },
+      6: {
+        // 端午续：6/1-6/2 休
+        1: const HolidayInfo(HolidayType.rest, '端午'),
+        2: const HolidayInfo(HolidayType.rest, '端午'),
+      },
+      9: {
+        // 国庆调休：9/28 班
+        28: const HolidayInfo(HolidayType.work, '调休'),
+      },
+      // 国庆+中秋：10/1-10/8 休，10/11 班
+      10: {
+        1: const HolidayInfo(HolidayType.rest, '国庆节'),
+        2: const HolidayInfo(HolidayType.rest, '国庆节'),
+        3: const HolidayInfo(HolidayType.rest, '国庆节'),
+        4: const HolidayInfo(HolidayType.rest, '国庆节'),
+        5: const HolidayInfo(HolidayType.rest, '国庆节'),
+        6: const HolidayInfo(HolidayType.rest, '国庆节'),
+        7: const HolidayInfo(HolidayType.rest, '国庆节'),
+        8: const HolidayInfo(HolidayType.rest, '中秋节'),
+        11: const HolidayInfo(HolidayType.work, '调休'),
+      },
+    },
+  };
+
+  /// 查询某天的休假信息，无则返回 null
+  static HolidayInfo? of(DateTime date) {
+    final year = _schedule[date.year];
+    if (year == null) return null;
+    final month = year[date.month];
+    if (month == null) return null;
+    return month[date.day];
+  }
+
+  /// 支持的年份列表
+  static List<int> get supportedYears => _schedule.keys.toList()..sort();
+}
+
+/// 休假信息
+class HolidayInfo {
+  const HolidayInfo(this.type, this.label);
+
+  final HolidayType type;
+
+  /// 「休」或「班」之外的补充说明，如「国庆节」
+  final String label;
+
+  bool get isRest => type == HolidayType.rest;
+  bool get isWork => type == HolidayType.work;
+}

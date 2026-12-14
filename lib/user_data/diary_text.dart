@@ -1,1 +1,65 @@
-Ly8vIOaXpeiusOS4juWqkuS9k+eahOe6r+aWh+acrOagvOW8j+WMlgovLy8KLy8vIOacrOaWh+S7tioq5Yi75oSP5LiN5a+85YWl5Lu75L2VIEZsdXR0ZXIgLyDlubPlj7Dnm7jlhbPlupMqKu+8iOaXoCBgZGFydDp1aWDjgIHml6Dmj5Lku7bvvInvvIwKLy8vIOWboOatpOi/meS6m+WHveaVsOWPr+S7peiEseemuyBVSSDnjq/looPnm7TmjqXljZXlhYPmtYvor5Ug4oCU4oCUIOi/meaYr+aKiuWug+S7rOS7jgovLy8gYGRpYXJ5X2RhdGFiYXNlLmRhcnRg77yI5L6d6LWWIHNxZmxpdGUgLyBwYXRoX3Byb3ZpZGVy77yJ6YeM5oq95Ye65p2l55qE5Y6f5Zug44CCCmxpYnJhcnk7CgovLy8g5YiX6KGo6aG15pGY6KaB5paH5pys77ya5o2i6KGM5ZCI5bm25Li656m65qC877yM6LaF6L+HIDYwIOWtl+aIquaWrQovLy8KLy8vIGBEaWFyeUVudHJ5YO+8iOivpuaDheaVsOaNru+8ieS4jiBgRGlhcnlFbnRyeVZpZXdg77yI5YiX6KGo6L276YeP6KeG5Zu+77yJ5YWx55So5q2k5a6e546w44CCClN0cmluZyBkaWFyeVByZXZpZXdUZXh0KFN0cmluZyBjb250ZW50KSB7CiAgZmluYWwgdGV4dCA9IGNvbnRlbnQudHJpbSgpLnJlcGxhY2VBbGwoJ1xuJywgJyAnKTsKICBpZiAodGV4dC5pc0VtcHR5KSByZXR1cm4gJyc7CiAgcmV0dXJuIHRleHQubGVuZ3RoIDw9IDYwID8gdGV4dCA6ICcke3RleHQuc3Vic3RyaW5nKDAsIDYwKX3igKYnOwp9CgovLy8g5aqS5L2T5pGY6KaB5paH5pys77yM5aaC44CMM+WbviDCtyAx6KeG6aKR44CNCi8vLwovLy8g5LiJ57G75pWw6YeP5Z2H5Li6IDAg5pe26L+U5Zue56m65Liy77yI6LCD55So5pa55o2u5q2k5Yaz5a6a5piv5ZCm5bGV56S66KeS5qCH77yJ44CCClN0cmluZyBkaWFyeU1lZGlhTGFiZWwoewogIHJlcXVpcmVkIGludCBpbWFnZUNvdW50LAogIHJlcXVpcmVkIGludCB2aWRlb0NvdW50LAogIHJlcXVpcmVkIGludCBhdWRpb0NvdW50LAp9KSB7CiAgZmluYWwgcGFydHMgPSA8U3RyaW5nPltdOwogIGlmIChpbWFnZUNvdW50ID4gMCkgcGFydHMuYWRkKCckaW1hZ2VDb3VudOWbvicpOwogIGlmICh2aWRlb0NvdW50ID4gMCkgcGFydHMuYWRkKCckdmlkZW9Db3VudOinhumikScpOwogIGlmIChhdWRpb0NvdW50ID4gMCkgcGFydHMuYWRkKCckYXVkaW9Db3VudOivremfsycpOwogIHJldHVybiBwYXJ0cy5qb2luKCcgwrcgJyk7Cn0KCi8vLyDml7bplb/nmoTlj4vlpb3mlofmnKzvvIzlpoLjgIwx5YiGMjPnp5LjgI3jgIw356eS44CNCi8vLwovLy8g6Z2e5q2j5YC877yI5pyq6YeH6ZuG5Yiw5pe26ZW/77yJ6L+U5Zue56m65Liy77yM6LCD55So5pa55o2u5q2k6ZqQ6JeP6K+l5a2X5q6144CCCi8vLyDkuI3otrMgMSDnp5LkvJrooqvmiKrmlq3kuLogMCDnp5LvvIzlsZ7kuo7pooTmnJ/ooYzkuLrjgIIKU3RyaW5nIG1lZGlhRHVyYXRpb25UZXh0KGludCBkdXJhdGlvbk1zKSB7CiAgaWYgKGR1cmF0aW9uTXMgPD0gMCkgcmV0dXJuICcnOwogIGZpbmFsIHMgPSBkdXJhdGlvbk1zIH4vIDEwMDA7CiAgZmluYWwgbSA9IHMgfi8gNjA7CiAgZmluYWwgcmVzdCA9IHMgJSA2MDsKICBpZiAobSA+IDApIHJldHVybiAnJG3liIYkcmVzdOenkic7CiAgcmV0dXJuICckcmVzdOenkic7Cn0KCi8vLyDkvZPnp6/nmoTlj4vlpb3mlofmnKzvvIzlpoLjgIw5ODAgQuOAjeOAjDEyIEtC44CN44CMMy40IE1C44CNCi8vLwovLy8g6Z2e5q2j5YC86L+U5Zue56m65Liy44CCS0Ig5Y+W5pW044CBTUIg5L+d55WZ5LiA5L2N5bCP5pWw44CCClN0cmluZyBtZWRpYVNpemVUZXh0KGludCBzaXplQnl0ZXMpIHsKICBpZiAoc2l6ZUJ5dGVzIDw9IDApIHJldHVybiAnJzsKICBpZiAoc2l6ZUJ5dGVzIDwgMTAyNCkgcmV0dXJuICckc2l6ZUJ5dGVzIEInOwogIGlmIChzaXplQnl0ZXMgPCAxMDI0ICogMTAyNCkgewogICAgcmV0dXJuICckeyhzaXplQnl0ZXMgLyAxMDI0KS50b1N0cmluZ0FzRml4ZWQoMCl9IEtCJzsKICB9CiAgcmV0dXJuICckeyhzaXplQnl0ZXMgLyAxMDI0IC8gMTAyNCkudG9TdHJpbmdBc0ZpeGVkKDEpfSBNQic7Cn0KCi8vLyBtbTpzcyDorqHml7bmlofmnKzvvIzlpoIgMDE6MjPvvIjnlKjkuo7lvZXpn7PmnaHkuI7or63pn7Pmkq3mlL7ov5vluqbvvIkKLy8vCi8vLyDkuI3otrMgMSDlsI/ml7blj6rmmL7npLrliIY656eS77yb6LaF6L+HIDEg5bCP5pe25YiG6ZKf5pWw5Lya5Zue57uV77yI5LiO5Y6f5aeL5a6e546w5LiA6Ie077yMCi8vLyDor63pn7Mv5b2V6Z+z5Zy65pmv5pe26ZW/5pyJ6ZmQ77yM5peg6ZyA5bCP5pe25L2N77yJ44CCClN0cmluZyBmb3JtYXRDbG9jayhEdXJhdGlvbiBkKSB7CiAgZmluYWwgbSA9IGQuaW5NaW51dGVzLnJlbWFpbmRlcig2MCkudG9TdHJpbmcoKS5wYWRMZWZ0KDIsICcwJyk7CiAgZmluYWwgcyA9IGQuaW5TZWNvbmRzLnJlbWFpbmRlcig2MCkudG9TdHJpbmcoKS5wYWRMZWZ0KDIsICcwJyk7CiAgcmV0dXJuICckbTokcyc7Cn0K
+/// 日记与媒体的纯文本格式化
+///
+/// 本文件**刻意不导入任何 Flutter / 平台相关库**（无 `dart:ui`、无插件），
+/// 因此这些函数可以脱离 UI 环境直接单元测试 —— 这是把它们从
+/// `diary_database.dart`（依赖 sqflite / path_provider）里抽出来的原因。
+library;
+
+/// 列表页摘要文本：换行合并为空格，超过 60 字截断
+///
+/// `DiaryEntry`（详情数据）与 `DiaryEntryView`（列表轻量视图）共用此实现。
+String diaryPreviewText(String content) {
+  final text = content.trim().replaceAll('\n', ' ');
+  if (text.isEmpty) return '';
+  return text.length <= 60 ? text : '${text.substring(0, 60)}…';
+}
+
+/// 媒体摘要文本，如「3图 · 1视频」
+///
+/// 三类数量均为 0 时返回空串（调用方据此决定是否展示角标）。
+String diaryMediaLabel({
+  required int imageCount,
+  required int videoCount,
+  required int audioCount,
+}) {
+  final parts = <String>[];
+  if (imageCount > 0) parts.add('$imageCount图');
+  if (videoCount > 0) parts.add('$videoCount视频');
+  if (audioCount > 0) parts.add('$audioCount语音');
+  return parts.join(' · ');
+}
+
+/// 时长的友好文本，如「1分23秒」「7秒」
+///
+/// 非正值（未采集到时长）返回空串，调用方据此隐藏该字段。
+/// 不足 1 秒会被截断为 0 秒，属于预期行为。
+String mediaDurationText(int durationMs) {
+  if (durationMs <= 0) return '';
+  final s = durationMs ~/ 1000;
+  final m = s ~/ 60;
+  final rest = s % 60;
+  if (m > 0) return '$m分$rest秒';
+  return '$rest秒';
+}
+
+/// 体积的友好文本，如「980 B」「12 KB」「3.4 MB」
+///
+/// 非正值返回空串。KB 取整、MB 保留一位小数。
+String mediaSizeText(int sizeBytes) {
+  if (sizeBytes <= 0) return '';
+  if (sizeBytes < 1024) return '$sizeBytes B';
+  if (sizeBytes < 1024 * 1024) {
+    return '${(sizeBytes / 1024).toStringAsFixed(0)} KB';
+  }
+  return '${(sizeBytes / 1024 / 1024).toStringAsFixed(1)} MB';
+}
+
+/// mm:ss 计时文本，如 01:23（用于录音条与语音播放进度）
+///
+/// 不足 1 小时只显示分:秒；超过 1 小时分钟数会回绕（与原始实现一致，
+/// 语音/录音场景时长有限，无需小时位）。
+String formatClock(Duration d) {
+  final m = d.inMinutes.remainder(60).toString().padLeft(2, '0');
+  final s = d.inSeconds.remainder(60).toString().padLeft(2, '0');
+  return '$m:$s';
+}

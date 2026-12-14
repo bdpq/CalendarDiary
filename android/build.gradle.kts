@@ -1,1 +1,26 @@
-YWxscHJvamVjdHMgewogICAgcmVwb3NpdG9yaWVzIHsKICAgICAgICBtYXZlbiB7IHVybCA9IHVyaSgiaHR0cHM6Ly9tYXZlbi5hbGl5dW4uY29tL3JlcG9zaXRvcnkvZ29vZ2xlIikgfQogICAgICAgIG1hdmVuIHsgdXJsID0gdXJpKCJodHRwczovL21hdmVuLmFsaXl1bi5jb20vcmVwb3NpdG9yeS9wdWJsaWMiKSB9CiAgICAgICAgZ29vZ2xlKCkKICAgICAgICBtYXZlbkNlbnRyYWwoKQogICAgfQp9Cgp2YWwgbmV3QnVpbGREaXI6IERpcmVjdG9yeSA9CiAgICByb290UHJvamVjdC5sYXlvdXQuYnVpbGREaXJlY3RvcnkKICAgICAgICAuZGlyKCIuLi8uLi9idWlsZCIpCiAgICAgICAgLmdldCgpCnJvb3RQcm9qZWN0LmxheW91dC5idWlsZERpcmVjdG9yeS52YWx1ZShuZXdCdWlsZERpcikKCnN1YnByb2plY3RzIHsKICAgIHZhbCBuZXdTdWJwcm9qZWN0QnVpbGREaXI6IERpcmVjdG9yeSA9IG5ld0J1aWxkRGlyLmRpcihwcm9qZWN0Lm5hbWUpCiAgICBwcm9qZWN0LmxheW91dC5idWlsZERpcmVjdG9yeS52YWx1ZShuZXdTdWJwcm9qZWN0QnVpbGREaXIpCn0Kc3VicHJvamVjdHMgewogICAgcHJvamVjdC5ldmFsdWF0aW9uRGVwZW5kc09uKCI6YXBwIikKfQoKdGFza3MucmVnaXN0ZXI8RGVsZXRlPigiY2xlYW4iKSB7CiAgICBkZWxldGUocm9vdFByb2plY3QubGF5b3V0LmJ1aWxkRGlyZWN0b3J5KQp9Cg==
+allprojects {
+    repositories {
+        maven { url = uri("https://maven.aliyun.com/repository/google") }
+        maven { url = uri("https://maven.aliyun.com/repository/public") }
+        google()
+        mavenCentral()
+    }
+}
+
+val newBuildDir: Directory =
+    rootProject.layout.buildDirectory
+        .dir("../../build")
+        .get()
+rootProject.layout.buildDirectory.value(newBuildDir)
+
+subprojects {
+    val newSubprojectBuildDir: Directory = newBuildDir.dir(project.name)
+    project.layout.buildDirectory.value(newSubprojectBuildDir)
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+tasks.register<Delete>("clean") {
+    delete(rootProject.layout.buildDirectory)
+}

@@ -1,1 +1,53 @@
-cGFja2FnZSB4eXoubHVhbi5hdWRpb3BsYXllcnMuc291cmNlCgppbXBvcnQgYW5kcm9pZC5tZWRpYS5NZWRpYVBsYXllcgppbXBvcnQgeHl6Lmx1YW4uYXVkaW9wbGF5ZXJzLnBsYXllci5Tb3VuZFBvb2xQbGF5ZXIKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5T3V0cHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbQppbXBvcnQgamF2YS5uZXQuVVJJCmltcG9ydCBqYXZhLm5ldC5VUkwKCmRhdGEgY2xhc3MgVXJsU291cmNlKAogICAgdmFsIHVybDogU3RyaW5nLAogICAgdmFsIGlzTG9jYWw6IEJvb2xlYW4sCikgOiBTb3VyY2UgewogICAgb3ZlcnJpZGUgZnVuIHNldEZvck1lZGlhUGxheWVyKG1lZGlhUGxheWVyOiBNZWRpYVBsYXllcikgewogICAgICAgIG1lZGlhUGxheWVyLnNldERhdGFTb3VyY2UodXJsKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRGb3JTb3VuZFBvb2woc291bmRQb29sUGxheWVyOiBTb3VuZFBvb2xQbGF5ZXIpIHsKICAgICAgICBzb3VuZFBvb2xQbGF5ZXIucmVsZWFzZSgpCiAgICAgICAgc291bmRQb29sUGxheWVyLnVybFNvdXJjZSA9IHRoaXMKICAgIH0KCiAgICBmdW4gZ2V0QXVkaW9QYXRoRm9yU291bmRQb29sKCk6IFN0cmluZyB7CiAgICAgICAgaWYgKGlzTG9jYWwpIHsKICAgICAgICAgICAgcmV0dXJuIHVybC5yZW1vdmVQcmVmaXgoImZpbGU6Ly8iKQogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIGxvYWRUZW1wRmlsZUZyb21OZXR3b3JrKCkuYWJzb2x1dGVQYXRoCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbG9hZFRlbXBGaWxlRnJvbU5ldHdvcmsoKTogRmlsZSB7CiAgICAgICAgdmFsIGJ5dGVzID0gZG93bmxvYWRVcmwoVVJJLmNyZWF0ZSh1cmwpLnRvVVJMKCkpCiAgICAgICAgdmFsIHRlbXBGaWxlID0gRmlsZS5jcmVhdGVUZW1wRmlsZSgic291bmQiLCAiIikKICAgICAgICBGaWxlT3V0cHV0U3RyZWFtKHRlbXBGaWxlKS51c2UgewogICAgICAgICAgICBpdC53cml0ZShieXRlcykKICAgICAgICAgICAgdGVtcEZpbGUuZGVsZXRlT25FeGl0KCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRlbXBGaWxlCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZG93bmxvYWRVcmwodXJsOiBVUkwpOiBCeXRlQXJyYXkgewogICAgICAgIHZhbCBvdXRwdXRTdHJlYW0gPSBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKQogICAgICAgIHVybC5vcGVuU3RyZWFtKCkudXNlIHsgc3RyZWFtIC0+CiAgICAgICAgICAgIHZhbCBjaHVuayA9IEJ5dGVBcnJheSg0MDk2KQogICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgdmFsIGJ5dGVzUmVhZCA9IHN0cmVhbS5yZWFkKGNodW5rKS50YWtlSWYgeyBpdCA+IDAgfSA/OiBicmVhawogICAgICAgICAgICAgICAgb3V0cHV0U3RyZWFtLndyaXRlKGNodW5rLCAwLCBieXRlc1JlYWQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG91dHB1dFN0cmVhbS50b0J5dGVBcnJheSgpCiAgICB9Cn0K
+package xyz.luan.audioplayers.source
+
+import android.media.MediaPlayer
+import xyz.luan.audioplayers.player.SoundPoolPlayer
+import java.io.ByteArrayOutputStream
+import java.io.File
+import java.io.FileOutputStream
+import java.net.URI
+import java.net.URL
+
+data class UrlSource(
+    val url: String,
+    val isLocal: Boolean,
+) : Source {
+    override fun setForMediaPlayer(mediaPlayer: MediaPlayer) {
+        mediaPlayer.setDataSource(url)
+    }
+
+    override fun setForSoundPool(soundPoolPlayer: SoundPoolPlayer) {
+        soundPoolPlayer.release()
+        soundPoolPlayer.urlSource = this
+    }
+
+    fun getAudioPathForSoundPool(): String {
+        if (isLocal) {
+            return url.removePrefix("file://")
+        }
+
+        return loadTempFileFromNetwork().absolutePath
+    }
+
+    private fun loadTempFileFromNetwork(): File {
+        val bytes = downloadUrl(URI.create(url).toURL())
+        val tempFile = File.createTempFile("sound", "")
+        FileOutputStream(tempFile).use {
+            it.write(bytes)
+            tempFile.deleteOnExit()
+        }
+        return tempFile
+    }
+
+    private fun downloadUrl(url: URL): ByteArray {
+        val outputStream = ByteArrayOutputStream()
+        url.openStream().use { stream ->
+            val chunk = ByteArray(4096)
+            while (true) {
+                val bytesRead = stream.read(chunk).takeIf { it > 0 } ?: break
+                outputStream.write(chunk, 0, bytesRead)
+            }
+        }
+        return outputStream.toByteArray()
+    }
+}

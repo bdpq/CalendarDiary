@@ -1,1 +1,21 @@
-cGFja2FnZSB4eXoubHVhbi5hdWRpb3BsYXllcnMuc291cmNlCgppbXBvcnQgYW5kcm9pZC5tZWRpYS5NZWRpYVBsYXllcgppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5SZXF1aXJlc0FwaQppbXBvcnQgeHl6Lmx1YW4uYXVkaW9wbGF5ZXJzLnBsYXllci5Tb3VuZFBvb2xQbGF5ZXIKCkBSZXF1aXJlc0FwaShCdWlsZC5WRVJTSU9OX0NPREVTLk0pCmRhdGEgY2xhc3MgQnl0ZXNTb3VyY2UoCiAgICB2YWwgZGF0YVNvdXJjZTogQnl0ZURhdGFTb3VyY2UsCikgOiBTb3VyY2UgewogICAgY29uc3RydWN0b3IoYnl0ZXM6IEJ5dGVBcnJheSkgOiB0aGlzKEJ5dGVEYXRhU291cmNlKGJ5dGVzKSkKCiAgICBvdmVycmlkZSBmdW4gc2V0Rm9yTWVkaWFQbGF5ZXIobWVkaWFQbGF5ZXI6IE1lZGlhUGxheWVyKSB7CiAgICAgICAgbWVkaWFQbGF5ZXIuc2V0RGF0YVNvdXJjZShkYXRhU291cmNlKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRGb3JTb3VuZFBvb2woc291bmRQb29sUGxheWVyOiBTb3VuZFBvb2xQbGF5ZXIpIHsKICAgICAgICBlcnJvcigiQnl0ZXMgc291cmNlcyBhcmUgbm90IHN1cHBvcnRlZCBvbiBMT1dfTEFURU5DWSBtb2RlIHlldC4iKQogICAgfQp9Cg==
+package xyz.luan.audioplayers.source
+
+import android.media.MediaPlayer
+import android.os.Build
+import androidx.annotation.RequiresApi
+import xyz.luan.audioplayers.player.SoundPoolPlayer
+
+@RequiresApi(Build.VERSION_CODES.M)
+data class BytesSource(
+    val dataSource: ByteDataSource,
+) : Source {
+    constructor(bytes: ByteArray) : this(ByteDataSource(bytes))
+
+    override fun setForMediaPlayer(mediaPlayer: MediaPlayer) {
+        mediaPlayer.setDataSource(dataSource)
+    }
+
+    override fun setForSoundPool(soundPoolPlayer: SoundPoolPlayer) {
+        error("Bytes sources are not supported on LOW_LATENCY mode yet.")
+    }
+}

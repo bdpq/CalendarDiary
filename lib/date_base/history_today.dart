@@ -1,1 +1,52 @@
-aW1wb3J0ICdkYXJ0OmNvbnZlcnQnOwoKaW1wb3J0ICdwYWNrYWdlOmZsdXR0ZXIvc2VydmljZXMuZGFydCc7CgppbXBvcnQgJy4uL2RhdGVfYmFzZS9kYXRlX2ZtdC5kYXJ0JzsKCi8vLyDjgIzljoblj7LkuIrnmoTku4rlpKnjgI3mlbDmja7mnI3liqEKLy8vCi8vLyDmlbDmja7mlofku7bvvJpgYXNzZXRzL2hpc3RvcnlfaW5fdG9kYXkuanNvbmAKLy8vIOe7k+aehO+8mmB7ICJNTS1ERCI6IHsgImV2ZW50cyI6IFsi5YmNNDcxM+W5tO+8muKApiIsIOKApl0gfSB9YAovLy8KLy8vIOmHh+eUqOaDsOaAp+WKoOi9vSArIOi/m+eoi+WGhee8k+WtmO+8muaVtOS4quaWh+S7tuS7heino+aekOS4gOasoe+8jOS5i+WQjuaMieaXpeacnyBPKDEpIOWRveS4reOAggpjbGFzcyBIaXN0b3J5VG9kYXkgewogIEhpc3RvcnlUb2RheS5fKCk7CgogIHN0YXRpYyBmaW5hbCBIaXN0b3J5VG9kYXkgaW5zdGFuY2UgPSBIaXN0b3J5VG9kYXkuXygpOwoKICBzdGF0aWMgY29uc3QgU3RyaW5nIF9hc3NldFBhdGggPSAnYXNzZXRzL2hpc3RvcnlfaW5fdG9kYXkuanNvbic7CgogIE1hcDxTdHJpbmcsIExpc3Q8U3RyaW5nPj4/IF9kYXRhOwogIEZ1dHVyZTx2b2lkPj8gX2xvYWRpbmc7CgogIGJvb2wgZ2V0IGlzTG9hZGVkID0+IF9kYXRhICE9IG51bGw7CgogIC8vLyDkv53or4HmlbDmja7lt7Lovb3lhaXvvIjlubblj5HosIPnlKjlj6rop6PmnpDkuIDmrKHvvInjgIIKICBGdXR1cmU8dm9pZD4gZW5zdXJlTG9hZGVkKCkgewogICAgaWYgKF9kYXRhICE9IG51bGwpIHJldHVybiBGdXR1cmUudmFsdWUoKTsKICAgIHJldHVybiBfbG9hZGluZyA/Pz0gX2xvYWQoKTsKICB9CgogIEZ1dHVyZTx2b2lkPiBfbG9hZCgpIGFzeW5jIHsKICAgIGZpbmFsIHJhdyA9IGF3YWl0IHJvb3RCdW5kbGUubG9hZFN0cmluZyhfYXNzZXRQYXRoKTsKICAgIGZpbmFsIGRlY29kZWQgPSBqc29uLmRlY29kZShyYXcpOwogICAgZmluYWwgcmVzdWx0ID0gPFN0cmluZywgTGlzdDxTdHJpbmc+Pnt9OwogICAgaWYgKGRlY29kZWQgaXMgTWFwKSB7CiAgICAgIGRlY29kZWQuZm9yRWFjaCgoa2V5LCB2YWx1ZSkgewogICAgICAgIGZpbmFsIGxpc3QgPSB2YWx1ZSBpcyBNYXAgPyB2YWx1ZVsnZXZlbnRzJ10gOiB2YWx1ZTsKICAgICAgICBpZiAobGlzdCBpcyBMaXN0KSB7CiAgICAgICAgICByZXN1bHRbJyRrZXknXSA9CiAgICAgICAgICAgICAgbGlzdC5tYXAoKGUpID0+ICckZScpLnRvTGlzdChncm93YWJsZTogZmFsc2UpOwogICAgICAgIH0KICAgICAgfSk7CiAgICB9CiAgICBfZGF0YSA9IHJlc3VsdDsKICB9CgogIC8vLyDlj5bmn5Dml6XnmoTljoblj7Lkuovku7bvvIjmnKrliqDovb3ml7bov5Tlm57nqbrliJfooajvvIzosIPnlKjmlrnlupTlhYggYXdhaXQgW2Vuc3VyZUxvYWRlZF3vvInjgIIKICAvLy8KICAvLy8g5pWw5o2u6ZSuIGBNTS1ERGAg55SxIFtEYXRlRm10Lm1vbnRoRGF5S2V5XSDnu5/kuIDnlJ/miJDvvIzkuI3lho3lnKjmnKznsbvlhoXph43lpI3mi7zoo4XjgIIKICBMaXN0PFN0cmluZz4gZXZlbnRzT2YoRGF0ZVRpbWUgZGF0ZSkgPT4KICAgICAgX2RhdGE/W0RhdGVGbXQubW9udGhEYXlLZXkoZGF0ZSldID8/IGNvbnN0IFtdOwp9Cg==
+import 'dart:convert';
+
+import 'package:flutter/services.dart';
+
+import '../date_base/date_fmt.dart';
+
+/// 「历史上的今天」数据服务
+///
+/// 数据文件：`assets/history_in_today.json`
+/// 结构：`{ "MM-DD": { "events": ["前4713年：…", …] } }`
+///
+/// 采用惰性加载 + 进程内缓存：整个文件仅解析一次，之后按日期 O(1) 命中。
+class HistoryToday {
+  HistoryToday._();
+
+  static final HistoryToday instance = HistoryToday._();
+
+  static const String _assetPath = 'assets/history_in_today.json';
+
+  Map<String, List<String>>? _data;
+  Future<void>? _loading;
+
+  bool get isLoaded => _data != null;
+
+  /// 保证数据已载入（并发调用只解析一次）。
+  Future<void> ensureLoaded() {
+    if (_data != null) return Future.value();
+    return _loading ??= _load();
+  }
+
+  Future<void> _load() async {
+    final raw = await rootBundle.loadString(_assetPath);
+    final decoded = json.decode(raw);
+    final result = <String, List<String>>{};
+    if (decoded is Map) {
+      decoded.forEach((key, value) {
+        final list = value is Map ? value['events'] : value;
+        if (list is List) {
+          result['$key'] =
+              list.map((e) => '$e').toList(growable: false);
+        }
+      });
+    }
+    _data = result;
+  }
+
+  /// 取某日的历史事件（未加载时返回空列表，调用方应先 await [ensureLoaded]）。
+  ///
+  /// 数据键 `MM-DD` 由 [DateFmt.monthDayKey] 统一生成，不再在本类内重复拼装。
+  List<String> eventsOf(DateTime date) =>
+      _data?[DateFmt.monthDayKey(date)] ?? const [];
+}

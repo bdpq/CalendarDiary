@@ -1,1 +1,5 @@
-cGFja2FnZSB4eXoubHVhbi5hdWRpb3BsYXllcnMKCmVudW0gY2xhc3MgUGxheWVyTW9kZSB7CiAgICBNRURJQV9QTEFZRVIsIExPV19MQVRFTkNZCn0K
+package xyz.luan.audioplayers
+
+enum class PlayerMode {
+    MEDIA_PLAYER, LOW_LATENCY
+}

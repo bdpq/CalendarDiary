@@ -1,1 +1,93 @@
-IyDml6Xljobml6XorrAgQ2FsZW5kYXJEaWFyeQoK5LiA5Liq5L+d55WZ5a6M5pW05pel5Y6G5Yqf6IO944CB5Lul5aSa5aqS5L2T5pel6K6w5Li65qC45b+D55qEIEZsdXR0ZXIg5bqU55So77ya5pel5Y6GIC8g5pel6K6wIC8g6K6+572u5LiJ5LiqIFRhYu+8jOaUr+aMgeWGnOWOhum7hOWOhuOAgeWbvuaWh+mfs+inhumikeaXpeiusOOAgeaYn+agh+S6i+mhueS4jueyvuehrumXuemSn+aPkOmGku+8jOaVsOaNruWFqOmDqOacrOWcsOWtmOWCqOOAgeemu+e6v+WPr+eUqOOAggoKIyMg5Yqf6IO954m55oCnCgoqKuaXpeWOhioqCi0g5Y+v5peg6ZmQ5LiK5LiL5ruR5Yqo55qE5aSa5pyI5Lu95pel5Y6G77yIMTkwMCDlubTotbfvvIzmu5rliqjov5HlupXpg6joh6rliqjmianlsZXvvIkKLSDlhpzljoYgLyDlubLmlK8gLyDnlJ/ogpYgLyDoioLmsJQgLyDlhrLnhZ4gLyDllpznpZ4gLyDotKLnpZ7vvIjln7rkuo4gW2x1bmFyXShodHRwczovL3B1Yi5kZXYvcGFja2FnZXMvbHVuYXIpIOW6k+Wwgeijhe+8iQotIOWbveWKoemZouWKnuWFrOWOheaUvuWBh+WuieaOkuWGhee9ruaVsOaNru+8iOazleWumuWBh+aXpSAvIOiwg+S8keS4iuePre+8jOemu+e6v+WPr+eUqO+8iQotIOOAjOWOhuWPsuS4iueahOS7iuWkqeOAjeaMiSBNTS1ERCDntKLlvJUKLSDml6XmnJ/ot7PovazvvIjlj4zova7lubTmnIjpgInmi6nlmajvvInjgIHlm57ku4rlpKnjgIHmnInml6XorrDml6XmnJ/nuqLngrnmoIforrAKCioq5pel6K6wKioKLSDlm77mlocgLyDop4bpopEgLyDor63pn7PlpJrlqpLkvZPml6XorrDvvIzlqpLkvZPmlofku7blr7zlhaXlupTnlKjnp4HmnInnm67lvZUKLSDlv4Pmg4UgLyDlpKnmsJTmoIfnrb7vvIzmraPmlofmkZjopoHoh6rliqjmiKrmlq0KLSDml6XorrDliJfooajmjInlqpLkvZPmlbDph4/op5LmoIflsZXnpLoKCioq5LqL6aG55LiO5o+Q6YaSKioKLSDlvZPml6XkuovpobnvvIjlrozmiJAgLyDmmJ/moIcgLyDliKDpmaTvvIkKLSDkuovpobnmj5DphpLln7rkuo7nsr7noa7pl7npkp/vvIhgZmx1dHRlcl9sb2NhbF9ub3RpZmljYXRpb25zYCArIOaXtuWMuu+8ie+8jEFuZHJvaWQgMTQrIOacquaOiOadg+aXtuiHquWKqOmZjee6p+S4uui/keS8vOaPkOmGkgoKIyMg5oqA5pyv5qCICgp8IOmihuWfnyB8IOmAieWeiyB8CnwgLS0tIHwgLS0tIHwKfCDmoYbmnrYgfCBGbHV0dGVyIDMuNDcgLyBEYXJ0IDMuMTMgfAp8IOaVsOaNruW6kyB8IHNxZmxpdGXvvIhkaWFyeSAvIGF0dGFjaG1lbnQgLyB0YXNrIOS4ieihqO+8iSB8Cnwg5Yac5Y6G566X5rOVIHwgbHVuYXIgfAp8IOWqkuS9kyB8IGltYWdlX3BpY2tlcu+8iOWbvueJh++8ieOAgXJlY29yZO+8iOW9lemfs++8ieOAgXZpZGVvX3BsYXllciArIGF1ZGlvcGxheWVyc++8iOaSreaUvu+8iSB8Cnwg6YCa55+l5o+Q6YaSIHwgZmx1dHRlcl9sb2NhbF9ub3RpZmljYXRpb25zICsgdGltZXpvbmUgfAp8IOWFtuS7liB8IHBhdGhfcHJvdmlkZXLjgIFwZXJtaXNzaW9uX2hhbmRsZXLjgIFpbnRs44CBZmx1dHRlcl9sb2NhbGl6YXRpb25zIHwKCiMjIOebruW9lee7k+aehAoKYGBgCmxpYi8K4pSc4pSA4pSAIG1haW4uZGFydCAgICAgICAgICAgICAgICAgICAgIyDlhaXlj6MK4pSc4pSA4pSAIGhvbWUvICAgICAgICAgICAgICAgICAgICAgICAgIyDkuLvnlYzpnaLkuIkgVGFiCuKUgiAgIOKUnOKUgOKUgCBob21lcGFnZS5kYXJ0ICAgICAgICAgICAgIyAgIOaXpeWOhuS4u+mhte+8iOaXoOmZkOa7muWKqOaciOS7veWIl+ihqCArIOW6lemDqOS7iuaXpemdouadv++8iQrilIIgICDilJzilIDilIAgZGF5X2RldGFpbF93aWRnZXQuZGFydCAgICMgICDlvZPml6XkuovpobkgLyDku4rml6XpnaLmnb8K4pSCICAg4pSc4pSA4pSAIGRpYXJ5X2VkaXRvcl9wYWdlLmRhcnQgICAjICAg5pel6K6w57yW6L6R5ZmoCuKUgiAgIOKUnOKUgOKUgCBkaWFyeV9kZXRhaWxfcGFnZS5kYXJ0ICAgIyAgIOaXpeiusOivpuaDhQrilIIgICDilJzilIDilIAgc2V0dGluZ3NfcGFnZS5kYXJ0ICAgICAgICMgICDorr7nva4gLyDnu5/orqEgLyDmj5DphpLkvZPmo4AgLyDlhbPkuo4K4pSCICAg4pSc4pSA4pSAIGFwcF9sb2NrX2dhdGUuZGFydCAgICAgICAjICAg5bqU55So6ZSB5YWl5Y+j5oum5oiq77yI5Ya35ZCv5YqoIC8g5Zue5YmN5Y+w6ZSB5a6a77yJCuKUgiAgIOKUnOKUgOKUgCBsb2NrX3NjcmVlbi5kYXJ0ICAgICAgICAgIyAgIOmUgeWxj+eVjOmdouS4juaVsOWtl+mUruebmArilIIgICDilJzilIDilIAgY2FsZW5kYXJfbGlzdC8gICAgICAgICAgICMgICDmnIjku73ml6Xljobnu4Tku7YK4pSCICAg4pSU4pSA4pSAIHdpZGdldHMvbWVkaWFfd2lkZ2V0cy5kYXJ0CuKUnOKUgOKUgCB1c2VyX2RhdGEvICAgICAgICAgICAgICAgICAgICMg5pWw5o2u5bGCCuKUgiAgIOKUnOKUgOKUgCBkaWFyeV9kYXRhYmFzZS5kYXJ0ICAgICAgIyAgIFNRTGl0ZSDlu7rooaggLyDov4Hnp7sgLyDmn6Xor6IgLyDlqpLkvZPmlofku7bnlJ/lkb3lkajmnJ8K4pSCICAg4pSc4pSA4pSAIGRpYXJ5X3JlcG9zaXRvcnkuZGFydCAgICAjICAg5p+l6K+i6Zeo6Z2iICsgRGlhcnlFbnRyeVZpZXcK4pSCICAg4pSc4pSA4pSAIGRpYXJ5X3RleHQuZGFydCAgICAgICAgICAjICAg57qv5Ye95pWw77ya5pGY6KaBIC8g5aqS5L2T6KeS5qCHIC8g5pe26ZW/5qC85byP5YyWCuKUgiAgIOKUnOKUgOKUgCBkaWFyeV9saXN0X3BhZ2UuZGFydCAgICAgIyAgIOaXpeiusOWIl+ihqO+8iOWGheWuuSArIOaXpeacn+aQnOe0ou+8iQrilIIgICDilJzilIDilIAgbWVkaWFfY2FwdHVyZV9zZXJ2aWNlLmRhcnQK4pSCICAg4pSc4pSA4pSAIHRhc2tfcmVtaW5kZXIuZGFydCAgICAgICAjICAg6YCa55+l5LiO6Ze56ZKf6LCD5bqmCuKUgiAgIOKUlOKUgOKUgCBhcHBfbG9jay5kYXJ0ICAgICAgICAgICAgIyAgIOW6lOeUqOmUgemFjee9ruS4jiBQSU4gLyDmjIfnurnpibTmnYMK4pSc4pSA4pSAIGRhdGVfYmFzZS8gICAgICAgICAgICAgICAgICAgIyDml6XmnJ/kuI7pnZnmgIHmlbDmja4K4pSCICAg4pSc4pSA4pSAIGFsbWFuYWMuZGFydCAgICAgICAgICAgICAjICAg5Yac5Y6GIC8g5bmy5pSvIC8g6IqC5rCU5bCB6KOFCuKUgiAgIOKUnOKUgOKUgCBkYXRlX2ZtdC5kYXJ0ICAgICAgICAgICAgIyAgIOaXpeacn+agvOW8j+WMlgrilIIgICDilJzilIDilIAgaG9saWRheV9kYXRhLmRhcnQgICAgICAgICMgICDoioLlgYfml6XlronmjpLvvIgyMDI14oCTMjAyN++8iQrilIIgICDilJTilIDilIAgaGlzdG9yeV90b2RheS5kYXJ0ICAgICAgICMgICDljoblj7LkuIrnmoTku4rlpKkK4pSc4pSA4pSAIHRoZW1lL2FwcF9jb2xvcnMuZGFydArilJTilIDilIAgd2lkZ2V0cy8gICAgICAgICAgICAgICAgICAgICAjIFNlY3Rpb25UaXRsZSAvIEVtcHR5U3RhdGUg562J5YWx55So57uE5Lu2CmBgYAoKIyMg5b+r6YCf5byA5aeLCgpgYGBiYXNoCmZsdXR0ZXIgcHViIGdldApmbHV0dGVyIHJ1biAgICAgICAgICAjIOi/nuaOpeiuvuWkh+WQjui/kOihjApmbHV0dGVyIGJ1aWxkIGFwayAgICAjIOWHuuWTgQpgYGAKCuWMheWQjSBgbWUuaXdlZWsuQ2FsZW5kYXJEaWFyeWDvvIzmlbDmja7lupMgYGNhbGVuZGFyZGlhcnkuZGJg77yI5YaF572u6Ieq5pen54mIIGB3YW5uaWFuZGlhcnkuZGJgIOeahOS4gOasoeaAp+i/geenu++8ieOAggoKIyMg5byA5Y+R5aSH5rOoCgotICoq5Y+R5biD562+5ZCNKirvvJpgYW5kcm9pZC9rZXkucHJvcGVydGllc2Ag5a2Y5Zyo5pe25L2/55So5YW25Lit55qEIGBzdG9yZUZpbGVgIC8gYHN0b3JlUGFzc3dvcmRgIC8KICBga2V5QWxpYXNgIC8gYGtleVBhc3N3b3JkYCDlgZogcmVsZWFzZSDnrb7lkI3vvJvmlofku7bnvLrlpLHliJnlm57pgIAgZGVidWcg562+5ZCN77yI5LuF5pys5py66Ieq5rWL77yJ44CCCiAga2V5c3RvcmUg5LiOIGBrZXkucHJvcGVydGllc2Ag5bey5ZyoIGAuZ2l0aWdub3JlYCDkuK3mjpLpmaTjgIIKLSAqKuacrOWcsOihpeS4gSoq77yaYHBhdGNoZWRfYXVkaW9wbGF5ZXJzX2FuZHJvaWQvYCDmmK/lr7kgYGF1ZGlvcGxheWVyc19hbmRyb2lkIDUuMy4wYCDnmoTmnKzlnLDopobnm5bvvIhgZGVwZW5kZW5jeV9vdmVycmlkZXNg77yJ77yM55SoIGBzZXRDb21tdW5pY2F0aW9uRGV2aWNlYO+8iEFQSSAzMSvvvInmm7/mjaLlt7Llup/lvIPnmoQgYEF1ZGlvTWFuYWdlci5pc1NwZWFrZXJwaG9uZU9uYO+8jOa2iOmZpOS4pOadoee8luivkeitpuWRiuOAguS4iua4uOS/ruWkjeWQjuWPr+enu+mZpOimhuebluW5tuWIoOmZpOivpeebruW9leOAggotICoq5L6d6LWW6ZSB5a6aKirvvJpgbWF0ZXJpYWxfdWlgIC8gYGN1cGVydGlub191aWAg5pu/5Luj5LqG5a6Y5pa5IG1hdGVyaWFsL2N1cGVydGlubyDlr7zlhaXvvIwKICDlv4Xpobvkv53mjIHnsr7noa7niYjmnKzvvIjkuI3lhpkgYGFueWDvvInvvIzlkKbliJnmjqfku7booYzkuLrkvJrpmo/kvp3otZbmvILnp7vjgIIKLSAqKueJiOacrOWPtyoq77ya6K6+572u6aG144CM5YWz5LqO44CN5Zyo6L+Q6KGM5pe26Kej5p6Q6ZqP5YyF5YiG5Y+R55qEIGBwdWJzcGVjLnlhbWxg77yM5LiN56Gs57yW56CB44CCCi0gKirlt6Xlhbfpk74qKu+8mkdyYWRsZSA4LjE0LjEgLyBBR1AgOC4xMy4wIC8gS290bGluIDIuMi4yMOOAggotICoq6Z2Z5oCB5qOA5p+lKirvvJpgZmx1dHRlciBhbmFseXplYCDpm7blkYrorabjgIIKLSAqKua1i+ivlSoq77yaYGZsdXR0ZXIgdGVzdGDvvIjml6XmnJ/moLzlvI/jgIHmlofmnKzmkZjopoHjgIHml6XljobluIPlsYDjgIHliJfooajmkJzntKLljZXmtYvvvInjgIIKICDmtYvor5Xkvp3otZYgYHNxZmxpdGVfY29tbW9uX2ZmaWAg55qEIHNxbGl0ZTMg5Y6f55Sf5bqT77yb5Zyo5peg5rOV6K6/6ZeuIGdpdGh1Yi5jb20g55qE546v5aKD5LiLCiAg6ZyA6KaB6aKE5YWI5YeG5aSH5pys5ZywIHNxbGl0ZTPvvIzlkKbliJnkvJrlnKggYnVpbGQgaG9vayDpmLbmrrXlpLHotKXjgIIKCiMjIOaVsOaNruS4jumakOengQoK5omA5pyJ5pel6K6w44CB5aqS5L2T5paH5Lu25LiO5o+Q6YaS5Z2H5a2Y5YKo5LqO5pys5py65bqU55So5rKZ566x77yM5LiN6K6/6Zeu572R57uc44CB5peg6LSm5Y+35L2T57O744CCCg==
+# 日历日记 CalendarDiary
+
+一个保留完整日历功能、以多媒体日记为核心的 Flutter 应用：日历 / 日记 / 设置三个 Tab，支持农历黄历、图文音视频日记、星标事项与精确闹钟提醒，数据全部本地存储、离线可用。
+
+## 功能特性
+
+**日历**
+- 可无限上下滑动的多月份日历（1900 年起，滚动近底部自动扩展）
+- 农历 / 干支 / 生肖 / 节气 / 冲煞 / 喜神 / 财神（基于 [lunar](https://pub.dev/packages/lunar) 库封装）
+- 国务院办公厅放假安排内置数据（法定假日 / 调休上班，离线可用）
+- 「历史上的今天」按 MM-DD 索引
+- 日期跳转（双轮年月选择器）、回今天、有日记日期红点标记
+
+**日记**
+- 图文 / 视频 / 语音多媒体日记，媒体文件导入应用私有目录
+- 心情 / 天气标签，正文摘要自动截断
+- 日记列表按媒体数量角标展示
+
+**事项与提醒**
+- 当日事项（完成 / 星标 / 删除）
+- 事项提醒基于精确闹钟（`flutter_local_notifications` + 时区），Android 14+ 未授权时自动降级为近似提醒
+
+## 技术栈
+
+| 领域 | 选型 |
+| --- | --- |
+| 框架 | Flutter 3.47 / Dart 3.13 |
+| 数据库 | sqflite（diary / attachment / task 三表） |
+| 农历算法 | lunar |
+| 媒体 | image_picker（图片）、record（录音）、video_player + audioplayers（播放） |
+| 通知提醒 | flutter_local_notifications + timezone |
+| 其他 | path_provider、permission_handler、intl、flutter_localizations |
+
+## 目录结构
+
+```
+lib/
+├── main.dart                    # 入口
+├── home/                        # 主界面三 Tab
+│   ├── homepage.dart            #   日历主页（无限滚动月份列表 + 底部今日面板）
+│   ├── day_detail_widget.dart   #   当日事项 / 今日面板
+│   ├── diary_editor_page.dart   #   日记编辑器
+│   ├── diary_detail_page.dart   #   日记详情
+│   ├── settings_page.dart       #   设置 / 统计 / 提醒体检 / 关于
+│   ├── app_lock_gate.dart       #   应用锁入口拦截（冷启动 / 回前台锁定）
+│   ├── lock_screen.dart         #   锁屏界面与数字键盘
+│   ├── calendar_list/           #   月份日历组件
+│   └── widgets/media_widgets.dart
+├── user_data/                   # 数据层
+│   ├── diary_database.dart      #   SQLite 建表 / 迁移 / 查询 / 媒体文件生命周期
+│   ├── diary_repository.dart    #   查询门面 + DiaryEntryView
+│   ├── diary_text.dart          #   纯函数：摘要 / 媒体角标 / 时长格式化
+│   ├── diary_list_page.dart     #   日记列表（内容 + 日期搜索）
+│   ├── media_capture_service.dart
+│   ├── task_reminder.dart       #   通知与闹钟调度
+│   └── app_lock.dart            #   应用锁配置与 PIN / 指纹鉴权
+├── date_base/                   # 日期与静态数据
+│   ├── almanac.dart             #   农历 / 干支 / 节气封装
+│   ├── date_fmt.dart            #   日期格式化
+│   ├── holiday_data.dart        #   节假日安排（2025–2027）
+│   └── history_today.dart       #   历史上的今天
+├── theme/app_colors.dart
+└── widgets/                     # SectionTitle / EmptyState 等共用组件
+```
+
+## 快速开始
+
+```bash
+flutter pub get
+flutter run          # 连接设备后运行
+flutter build apk    # 出品
+```
+
+包名 `me.iweek.CalendarDiary`，数据库 `calendardiary.db`（内置自旧版 `wanniandiary.db` 的一次性迁移）。
+
+## 开发备注
+
+- **发布签名**：`android/key.properties` 存在时使用其中的 `storeFile` / `storePassword` /
+  `keyAlias` / `keyPassword` 做 release 签名；文件缺失则回退 debug 签名（仅本机自测）。
+  keystore 与 `key.properties` 已在 `.gitignore` 中排除。
+- **本地补丁**：`patched_audioplayers_android/` 是对 `audioplayers_android 5.3.0` 的本地覆盖（`dependency_overrides`），用 `setCommunicationDevice`（API 31+）替换已废弃的 `AudioManager.isSpeakerphoneOn`，消除两条编译警告。上游修复后可移除覆盖并删除该目录。
+- **依赖锁定**：`material_ui` / `cupertino_ui` 替代了官方 material/cupertino 导入，
+  必须保持精确版本（不写 `any`），否则控件行为会随依赖漂移。
+- **版本号**：设置页「关于」在运行时解析随包分发的 `pubspec.yaml`，不硬编码。
+- **工具链**：Gradle 8.14.1 / AGP 8.13.0 / Kotlin 2.2.20。
+- **静态检查**：`flutter analyze` 零告警。
+- **测试**：`flutter test`（日期格式、文本摘要、日历布局、列表搜索单测）。
+  测试依赖 `sqflite_common_ffi` 的 sqlite3 原生库；在无法访问 github.com 的环境下
+  需要预先准备本地 sqlite3，否则会在 build hook 阶段失败。
+
+## 数据与隐私
+
+所有日记、媒体文件与提醒均存储于本机应用沙箱，不访问网络、无账号体系。

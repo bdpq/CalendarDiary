@@ -1,1 +1,155 @@
-cGFja2FnZSBtZS5pd2Vlay5DYWxlbmRhckRpYXJ5CgppbXBvcnQgYW5kcm9pZC5hcHAuTm90aWZpY2F0aW9uCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25DaGFubmVsCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25NYW5hZ2VyCmltcG9ydCBhbmRyb2lkLmFwcC5QZW5kaW5nSW50ZW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQnJvYWRjYXN0UmVjZWl2ZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm1lZGlhLkF1ZGlvQXR0cmlidXRlcwppbXBvcnQgYW5kcm9pZC5tZWRpYS5SaW5ndG9uZU1hbmFnZXIKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5wcm92aWRlci5TZXR0aW5ncwoKLyoqCiAqIOS6i+mhuemXuemSn+aOpeaUtuWZqOOAggogKgogKiDkuLrku4DkuYjkuI3nm7TmjqXnlKggZmx1dHRlcl9sb2NhbF9ub3RpZmljYXRpb25zIOiHquW4pueahAogKiBgU2NoZWR1bGVkTm90aWZpY2F0aW9uUmVjZWl2ZXJg77ya6YKj5p2h6ZO+6Lev6KaB5oqK5pW05Lu96YCa55+l6K+m5oOF55SoIEdzb24g5LuOCiAqIEludGVudCBleHRyYXMg5Y+N5bqP5YiX5YyW5ZCO5YaN6YeN5bu66YCa55+l77yM5a6e5rWL5Zyo6YOo5YiG5Zu95LqnIFJPTSDkuIrkvJrpnZnpu5jlpLHotKXigJTigJQKICog6Ze56ZKf6KKr5q2j5bi45ZSk6LW377yM5L2G6YCa55+l5LuO5pyq6L+b5YWl5oqV6YCS5rWB56iL77yIYG51bUVucXVldWVkQnlBcHBgIOS4jeWinumVv++8ie+8jAogKiDnlKjmiLfooajnjrDkuLrjgIzliLDngrnlrozlhajmsqHlj43lupTjgI3vvIzkuJTmsqHmnInku7vkvZXmiqXplJnlj6/kvpvlrprkvY3jgIIKICoKICog6L+Z6YeM5pS55Li677yaKirosIPluqbml7blsLHmiormoIfpopgv5q2j5paH5YaZ6L+bIEludGVudCBleHRyYXMqKu+8jOaUtuWIsOW5v+aSreWQjuebtOaOpeeUqAogKiBOb3RpZmljYXRpb25NYW5hZ2VyIOWPkemAmuefpe+8jOS4jeWBmuWPjeW6j+WIl+WMlu+8jOmTvui3r+acgOefreOAgeihjOS4uuWPr+mihOacn+OAggogKi8KY2xhc3MgVGFza0FsYXJtUmVjZWl2ZXIgOiBCcm9hZGNhc3RSZWNlaXZlcigpIHsKCiAgICBvdmVycmlkZSBmdW4gb25SZWNlaXZlKGNvbnRleHQ6IENvbnRleHQsIGludGVudDogSW50ZW50KSB7CiAgICAgICAgdmFsIGlkID0gaW50ZW50LmdldEludEV4dHJhKEVYVFJBX0lELCAwKQogICAgICAgIGlmIChpZCA9PSBudWxsIHx8IGlkID09IDApIHJldHVybgogICAgICAgIHZhbCB0aXRsZSA9IGludGVudC5nZXRTdHJpbmdFeHRyYShFWFRSQV9USVRMRSkgPzogIuS6i+mhueaPkOmGkiIKICAgICAgICB2YWwgYm9keSA9IGludGVudC5nZXRTdHJpbmdFeHRyYShFWFRSQV9CT0RZKSA/OiAiIgoKICAgICAgICAvLyDor6XmnLrlnosgbG9nY2F0IOWFqOepuu+8jOaXoOazleeUqCBsb2djYXQg5o6S5p+l77yM5pS55Li65YaZ5paH5Lu25pel5b+X77yIcnVuLWFzIOWPr+ivu++8iQogICAgICAgIGRlYnVnKGNvbnRleHQsICJvblJlY2VpdmUgaWQ9JGlkIGJvZHk9JGJvZHkiKQoKICAgICAgICB2YWwgbWFuYWdlciA9CiAgICAgICAgICAgIGNvbnRleHQuZ2V0U3lzdGVtU2VydmljZShDb250ZXh0Lk5PVElGSUNBVElPTl9TRVJWSUNFKSBhcyBOb3RpZmljYXRpb25NYW5hZ2VyCgogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5PKSB7CiAgICAgICAgICAgIC8vIOWPquWcqOa4oOmBkyoq5LiN5a2Y5ZyoKirml7bliJvlu7rjgIIKICAgICAgICAgICAgLy8KICAgICAgICAgICAgLy8g5q2k5YmN5piv44CM5YWI5Yig5ZCO5bu644CN77yM5pys5oSP5piv57uV5byA6YOo5YiG5Zu95LqnIFJPTSDlr7nmuKDpgZPlsZ7mgKfnmoTlm7rljJbvvIwKICAgICAgICAgICAgLy8g5L2G5a6D5Lya6L+e5bim6YeN572u55So5oi35omL5Yqo6LCD5pW06L+H55qE44CM6YCa55+l6YeN6KaB5bqm44CN4oCU4oCU6K6+572u6aG16Iqx5LqG5pW05q61CiAgICAgICAgICAgIC8vIFVJIOW8leWvvOeUqOaIt+aKiua4oOmBk+iwg+WbnuOAjOmHjeimgeOAje+8jOS4i+S4gOasoeWTjemTg+WPiOiiq+WIoOaOiemHjeW7uu+8jOW8leWvvOetieS6jueZveWBmuOAggogICAgICAgICAgICAvLyDmuKDpgZPlsZ7mgKflj6rlnKjpppbmrKHliJvlu7rml7bnlJ/mlYjvvIzov5nkuZ/mmK8gQW5kcm9pZCDnmoTml6Llrpror63kuYnvvIzkv53mjIHkuI3liqjljbPlj6/jgIIKICAgICAgICAgICAgaWYgKG1hbmFnZXIuZ2V0Tm90aWZpY2F0aW9uQ2hhbm5lbChDSEFOTkVMX0lEKSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICB2YWwgYWxhcm1Tb3VuZDogVXJpID0gU2V0dGluZ3MuU3lzdGVtLkRFRkFVTFRfTk9USUZJQ0FUSU9OX1VSSQogICAgICAgICAgICAgICAgICAgID86IFJpbmd0b25lTWFuYWdlci5nZXREZWZhdWx0VXJpKFJpbmd0b25lTWFuYWdlci5UWVBFX05PVElGSUNBVElPTikKICAgICAgICAgICAgICAgICAgICA/OiBSaW5ndG9uZU1hbmFnZXIuZ2V0RGVmYXVsdFVyaShSaW5ndG9uZU1hbmFnZXIuVFlQRV9BTEFSTSkhIQoKICAgICAgICAgICAgICAgIHZhbCBjaGFubmVsID0KICAgICAgICAgICAgICAgICAgICBOb3RpZmljYXRpb25DaGFubmVsKENIQU5ORUxfSUQsICLkuovpobnmj5DphpIiLCBOb3RpZmljYXRpb25NYW5hZ2VyLklNUE9SVEFOQ0VfSElHSCkKICAgICAgICAgICAgICAgICAgICAgICAgLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9uID0gIuaXpeWOhuS6i+mhuemXuemSn+aPkOmGkiIKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNldFNvdW5kKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFsYXJtU291bmQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQXVkaW9BdHRyaWJ1dGVzLkJ1aWxkZXIoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuc2V0VXNhZ2UoQXVkaW9BdHRyaWJ1dGVzLlVTQUdFX0FMQVJNKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuc2V0Q29udGVudFR5cGUoQXVkaW9BdHRyaWJ1dGVzLkNPTlRFTlRfVFlQRV9TT05JRklDQVRJT04pCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyDmjInpnIDmsYLkuI3pnIfliqjvvJrmmL7lvI/lhbPpl63muKDpgZPmjK/liqgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVuYWJsZVZpYnJhdGlvbihmYWxzZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNldFNob3dCYWRnZSh0cnVlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgbG9ja3NjcmVlblZpc2liaWxpdHkgPSBOb3RpZmljYXRpb24uVklTSUJJTElUWV9QVUJMSUMKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgbWFuYWdlci5jcmVhdGVOb3RpZmljYXRpb25DaGFubmVsKGNoYW5uZWwpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGN1ciA9IG1hbmFnZXIuZ2V0Tm90aWZpY2F0aW9uQ2hhbm5lbChDSEFOTkVMX0lEKQogICAgICAgICAgICBkZWJ1ZygKICAgICAgICAgICAgICAgIGNvbnRleHQsCiAgICAgICAgICAgICAgICAiY2hhbm5lbCBhZnRlciBjcmVhdGU6IGltcG9ydGFuY2U9JHtjdXI/LmltcG9ydGFuY2V9ICIgKwogICAgICAgICAgICAgICAgICAgICJ2aWJyYXRpb249JHtjdXI/LnZpYnJhdGlvblBhdHRlcm4/LmNvbnRlbnRUb1N0cmluZygpfSAiICsKICAgICAgICAgICAgICAgICAgICAiYXR0cnM9JHtjdXI/LmF1ZGlvQXR0cmlidXRlcz8udXNhZ2V9IgogICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICB2YWwgbGF1bmNoID0gY29udGV4dC5wYWNrYWdlTWFuYWdlci5nZXRMYXVuY2hJbnRlbnRGb3JQYWNrYWdlKGNvbnRleHQucGFja2FnZU5hbWUpCiAgICAgICAgdmFsIGNvbnRlbnRJbnRlbnQgPSBQZW5kaW5nSW50ZW50LmdldEFjdGl2aXR5KAogICAgICAgICAgICBjb250ZXh0LCBpZCwgbGF1bmNoLAogICAgICAgICAgICBQZW5kaW5nSW50ZW50LkZMQUdfVVBEQVRFX0NVUlJFTlQgb3IgUGVuZGluZ0ludGVudC5GTEFHX0lNTVVUQUJMRQogICAgICAgICkKCiAgICAgICAgQFN1cHByZXNzKCJERVBSRUNBVElPTiIpCiAgICAgICAgdmFsIGJ1aWxkZXIgPSBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTykgewogICAgICAgICAgICBOb3RpZmljYXRpb24uQnVpbGRlcihjb250ZXh0LCBDSEFOTkVMX0lEKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIE5vdGlmaWNhdGlvbi5CdWlsZGVyKGNvbnRleHQpCiAgICAgICAgfQogICAgICAgIGJ1aWxkZXIuc2V0U21hbGxJY29uKFIuZHJhd2FibGUuaWNfbm90aWZpY2F0aW9uKQogICAgICAgICAgICAuc2V0Q29udGVudFRpdGxlKHRpdGxlKQogICAgICAgICAgICAuc2V0Q29udGVudFRleHQoYm9keSkKICAgICAgICAgICAgLnNldFN0eWxlKE5vdGlmaWNhdGlvbi5CaWdUZXh0U3R5bGUoKS5iaWdUZXh0KGJvZHkpKQogICAgICAgICAgICAuc2V0V2hlbihTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSkKICAgICAgICAgICAgLnNldFNob3dXaGVuKHRydWUpCiAgICAgICAgICAgIC5zZXRBdXRvQ2FuY2VsKHRydWUpCiAgICAgICAgICAgIC5zZXRDb250ZW50SW50ZW50KGNvbnRlbnRJbnRlbnQpCiAgICAgICAgICAgIC8vIOmUgeWxj+S5n+WPr+ingSArIOW9kuexu+S4uumXuemSn++8jOaPkOWNh+S8mOWFiOe6pwogICAgICAgICAgICAuc2V0VmlzaWJpbGl0eShOb3RpZmljYXRpb24uVklTSUJJTElUWV9QVUJMSUMpCiAgICAgICAgICAgIC5zZXRDYXRlZ29yeShOb3RpZmljYXRpb24uQ0FURUdPUllfQUxBUk0pCiAgICAgICAgICAgIC5zZXRQcmlvcml0eShOb3RpZmljYXRpb24uUFJJT1JJVFlfTUFYKQogICAgICAgICAgICAuc2V0RGVmYXVsdHMoTm90aWZpY2F0aW9uLkRFRkFVTFRfQUxMKQoKICAgICAgICB0cnkgewogICAgICAgICAgICBtYW5hZ2VyLm5vdGlmeShpZCwgYnVpbGRlci5idWlsZCgpKQogICAgICAgICAgICBkZWJ1Zyhjb250ZXh0LCAibm90aWZ5IG9rIGlkPSRpZCIpCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGRlYnVnKGNvbnRleHQsICJub3RpZnkgRkFJTEVEIGlkPSRpZCBlcnI9JGUiKQogICAgICAgICAgICBhbmRyb2lkLnV0aWwuTG9nLmUoVEFHLCAi5Y+R6YCB6YCa55+l5aSx6LSlOiAkZSIpCiAgICAgICAgfQoKICAgICAgICAvLyDlkI7lj7Dnm7TmjqXmkq3mlL7lnKjlm73kuqcgUk9NIOS4iuS8muiiq+OAjOWQjuWPsOmfs+mikeOAjeetlueVpeWOi+WItu+8jOW/hemhu+i1sOWJjeWPsOacjeWKoeOAggogICAgICAgIHN0YXJ0QWxhcm1TZXJ2aWNlKGNvbnRleHQsIGlkLCB0aXRsZSwgYm9keSkKICAgIH0KCiAgICAvKiog5YaZ5paH5Lu25pel5b+X77ya6K+l5py65Z6LIGxvZ2NhdCDkuI3lj6/nlKjvvIzmjpLmn6Xlj6rog73pnaDov5nkuKrvvIhhZGIgZXhlYy1vdXQgcnVuLWFzIOivu+WPlu+8ieOAgiAqLwogICAgcHJpdmF0ZSBmdW4gZGVidWcoY29udGV4dDogQ29udGV4dCwgbXNnOiBTdHJpbmcpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgZiA9IGphdmEuaW8uRmlsZShjb250ZXh0LmZpbGVzRGlyLCAiYWxhcm1fZGVidWcubG9nIikKICAgICAgICAgICAgdmFsIHRpbWUgPSBqYXZhLnRleHQuU2ltcGxlRGF0ZUZvcm1hdCgiSEg6bW06c3MuU1NTIiwgamF2YS51dGlsLkxvY2FsZS5nZXREZWZhdWx0KCkpCiAgICAgICAgICAgIGYuYXBwZW5kVGV4dCgiJHt0aW1lLmZvcm1hdChqYXZhLnV0aWwuRGF0ZSgpKX0gJG1zZ1xuIikKICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICB9CiAgICB9CgogICAgLyoqIOaLiei1t+WJjeWPsOacjeWKoeWTjemTg+OAguWQjuWPsOaSreaUvuiiqyBST00g5Y6L5Yi25pe277yM6L+Z5piv5ZSv5LiA5Y+v6Z2g55qE5Ye65aOw5pa55byP44CCICovCiAgICBwcml2YXRlIGZ1biBzdGFydEFsYXJtU2VydmljZShjb250ZXh0OiBDb250ZXh0LCBpZDogSW50LCB0aXRsZTogU3RyaW5nLCBib2R5OiBTdHJpbmcpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KGNvbnRleHQsIEFsYXJtU2VydmljZTo6Y2xhc3MuamF2YSkuYXBwbHkgewogICAgICAgICAgICAgICAgcHV0RXh0cmEoQWxhcm1TZXJ2aWNlLkVYVFJBX0lELCBpZCkKICAgICAgICAgICAgICAgIHB1dEV4dHJhKEFsYXJtU2VydmljZS5FWFRSQV9USVRMRSwgdGl0bGUpCiAgICAgICAgICAgICAgICBwdXRFeHRyYShBbGFybVNlcnZpY2UuRVhUUkFfQk9EWSwgYm9keSkKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTykgewogICAgICAgICAgICAgICAgY29udGV4dC5zdGFydEZvcmVncm91bmRTZXJ2aWNlKGludGVudCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGNvbnRleHQuc3RhcnRTZXJ2aWNlKGludGVudCkKICAgICAgICAgICAgfQogICAgICAgICAgICBkZWJ1Zyhjb250ZXh0LCAic3RhcnRBbGFybVNlcnZpY2Ugb2sgaWQ9JGlkIikKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgZGVidWcoY29udGV4dCwgInN0YXJ0QWxhcm1TZXJ2aWNlIEZBSUxFRCBpZD0kaWQgZXJyPSRlIikKICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFRBRyA9ICJUYXNrQWxhcm1SZWNlaXZlciIKICAgICAgICBjb25zdCB2YWwgQ0hBTk5FTF9JRCA9ICJ0YXNrX3JlbWluZGVyIgogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9JRCA9ICJ0YXNrX2lkIgogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9USVRMRSA9ICJ0YXNrX3RpdGxlIgogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9CT0RZID0gInRhc2tfYm9keSIKICAgIH0KfQ==
+package me.iweek.CalendarDiary
+
+import android.app.Notification
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.PendingIntent
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.media.AudioAttributes
+import android.media.RingtoneManager
+import android.net.Uri
+import android.os.Build
+import android.provider.Settings
+
+/**
+ * 事项闹钟接收器。
+ *
+ * 为什么不直接用 flutter_local_notifications 自带的
+ * `ScheduledNotificationReceiver`：那条链路要把整份通知详情用 Gson 从
+ * Intent extras 反序列化后再重建通知，实测在部分国产 ROM 上会静默失败——
+ * 闹钟被正常唤起，但通知从未进入投递流程（`numEnqueuedByApp` 不增长），
+ * 用户表现为「到点完全没反应」，且没有任何报错可供定位。
+ *
+ * 这里改为：**调度时就把标题/正文写进 Intent extras**，收到广播后直接用
+ * NotificationManager 发通知，不做反序列化，链路最短、行为可预期。
+ */
+class TaskAlarmReceiver : BroadcastReceiver() {
+
+    override fun onReceive(context: Context, intent: Intent) {
+        val id = intent.getIntExtra(EXTRA_ID, 0)
+        if (id == null || id == 0) return
+        val title = intent.getStringExtra(EXTRA_TITLE) ?: "事项提醒"
+        val body = intent.getStringExtra(EXTRA_BODY) ?: ""
+
+        // 该机型 logcat 全空，无法用 logcat 排查，改为写文件日志（run-as 可读）
+        debug(context, "onReceive id=$id body=$body")
+
+        val manager =
+            context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            // 只在渠道**不存在**时创建。
+            //
+            // 此前是「先删后建」，本意是绕开部分国产 ROM 对渠道属性的固化，
+            // 但它会连带重置用户手动调整过的「通知重要度」——设置页花了整段
+            // UI 引导用户把渠道调回「重要」，下一次响铃又被删掉重建，引导等于白做。
+            // 渠道属性只在首次创建时生效，这也是 Android 的既定语义，保持不动即可。
+            if (manager.getNotificationChannel(CHANNEL_ID) == null) {
+                val alarmSound: Uri = Settings.System.DEFAULT_NOTIFICATION_URI
+                    ?: RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION)
+                    ?: RingtoneManager.getDefaultUri(RingtoneManager.TYPE_ALARM)!!
+
+                val channel =
+                    NotificationChannel(CHANNEL_ID, "事项提醒", NotificationManager.IMPORTANCE_HIGH)
+                        .apply {
+                            description = "日历事项闹钟提醒"
+                            setSound(
+                                alarmSound,
+                                AudioAttributes.Builder()
+                                    .setUsage(AudioAttributes.USAGE_ALARM)
+                                    .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+                                    .build()
+                            )
+                            // 按需求不震动：显式关闭渠道振动
+                            enableVibration(false)
+                            setShowBadge(true)
+                            lockscreenVisibility = Notification.VISIBILITY_PUBLIC
+                        }
+                manager.createNotificationChannel(channel)
+            }
+            val cur = manager.getNotificationChannel(CHANNEL_ID)
+            debug(
+                context,
+                "channel after create: importance=${cur?.importance} " +
+                    "vibration=${cur?.vibrationPattern?.contentToString()} " +
+                    "attrs=${cur?.audioAttributes?.usage}"
+            )
+        }
+
+        val launch = context.packageManager.getLaunchIntentForPackage(context.packageName)
+        val contentIntent = PendingIntent.getActivity(
+            context, id, launch,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+
+        @Suppress("DEPRECATION")
+        val builder = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            Notification.Builder(context, CHANNEL_ID)
+        } else {
+            Notification.Builder(context)
+        }
+        builder.setSmallIcon(R.drawable.ic_notification)
+            .setContentTitle(title)
+            .setContentText(body)
+            .setStyle(Notification.BigTextStyle().bigText(body))
+            .setWhen(System.currentTimeMillis())
+            .setShowWhen(true)
+            .setAutoCancel(true)
+            .setContentIntent(contentIntent)
+            // 锁屏也可见 + 归类为闹钟，提升优先级
+            .setVisibility(Notification.VISIBILITY_PUBLIC)
+            .setCategory(Notification.CATEGORY_ALARM)
+            .setPriority(Notification.PRIORITY_MAX)
+            .setDefaults(Notification.DEFAULT_ALL)
+
+        try {
+            manager.notify(id, builder.build())
+            debug(context, "notify ok id=$id")
+        } catch (e: Exception) {
+            debug(context, "notify FAILED id=$id err=$e")
+            android.util.Log.e(TAG, "发送通知失败: $e")
+        }
+
+        // 后台直接播放在国产 ROM 上会被「后台音频」策略压制，必须走前台服务。
+        startAlarmService(context, id, title, body)
+    }
+
+    /** 写文件日志：该机型 logcat 不可用，排查只能靠这个（adb exec-out run-as 读取）。 */
+    private fun debug(context: Context, msg: String) {
+        try {
+            val f = java.io.File(context.filesDir, "alarm_debug.log")
+            val time = java.text.SimpleDateFormat("HH:mm:ss.SSS", java.util.Locale.getDefault())
+            f.appendText("${time.format(java.util.Date())} $msg\n")
+        } catch (_: Exception) {
+        }
+    }
+
+    /** 拉起前台服务响铃。后台播放被 ROM 压制时，这是唯一可靠的出声方式。 */
+    private fun startAlarmService(context: Context, id: Int, title: String, body: String) {
+        try {
+            val intent = Intent(context, AlarmService::class.java).apply {
+                putExtra(AlarmService.EXTRA_ID, id)
+                putExtra(AlarmService.EXTRA_TITLE, title)
+                putExtra(AlarmService.EXTRA_BODY, body)
+            }
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                context.startForegroundService(intent)
+            } else {
+                context.startService(intent)
+            }
+            debug(context, "startAlarmService ok id=$id")
+        } catch (e: Exception) {
+            debug(context, "startAlarmService FAILED id=$id err=$e")
+        }
+    }
+
+    companion object {
+        const val TAG = "TaskAlarmReceiver"
+        const val CHANNEL_ID = "task_reminder"
+        const val EXTRA_ID = "task_id"
+        const val EXTRA_TITLE = "task_title"
+        const val EXTRA_BODY = "task_body"
+    }
+}

@@ -1,1 +1,175 @@
-cGFja2FnZSBtZS5pd2Vlay5DYWxlbmRhckRpYXJ5CgppbXBvcnQgYW5kcm9pZC5hcHAuTm90aWZpY2F0aW9uCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25DaGFubmVsCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25NYW5hZ2VyCmltcG9ydCBhbmRyb2lkLmFwcC5QZW5kaW5nSW50ZW50CmltcG9ydCBhbmRyb2lkLmFwcC5TZXJ2aWNlCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5tZWRpYS5BdWRpb0F0dHJpYnV0ZXMKaW1wb3J0IGFuZHJvaWQubWVkaWEuQXVkaW9Gb2N1c1JlcXVlc3QKaW1wb3J0IGFuZHJvaWQubWVkaWEuQXVkaW9NYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm1lZGlhLk1lZGlhUGxheWVyCmltcG9ydCBhbmRyb2lkLm1lZGlhLlJpbmd0b25lTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5vcy5IYW5kbGVyCmltcG9ydCBhbmRyb2lkLm9zLklCaW5kZXIKaW1wb3J0IGFuZHJvaWQub3MuTG9vcGVyCmltcG9ydCBhbmRyb2lkLnByb3ZpZGVyLlNldHRpbmdzCgovKioKICog5o+Q6YaS5ZON6ZOD5YmN5Y+w5pyN5Yqh44CCCiAqCiAqIOS4uuS7gOS5iOW/hemhu+eUqOWJjeWPsOacjeWKoe+8muebtOaOpeeUqCBNZWRpYVBsYXllciDlnKjlub/mkq3mjqXmlLblmajph4zmkq3mlL7vvIzlkI7lj7Dov5vnqIvnmoQKICog6Z+z6aKR5Lya6KKr6L+Z57G75Zu95LqnIFJPTSDnmoTjgIzlkI7lj7Dpn7PpopHjgI3nrZbnlaXljovliLbigJTigJTlrp7mtYvmkq3mlL7osIPnlKjlhajpg6jmiJDlip8KICog77yIcHJlcGFyZS9zdGFydCDpg73miafooYzkuobvvInvvIzkvYbnlKjmiLflkKzkuI3liLDku7vkvZXlo7Dpn7PjgIIKICog5aOw5piO5Li6IGBmb3JlZ3JvdW5kU2VydmljZVR5cGU9Im1lZGlhUGxheWJhY2siYCDnmoTliY3lj7DmnI3liqHlkI7vvIzns7vnu5/kvJrmiorlroMKICog5b2T5L2c44CM5q2j5Zyo5pKt5pS+5aqS5L2T44CN77yM5ZCO5Y+w5Ye65aOw5omN56iz5a6a77yI6Ze56ZKfL+aXtumSn+exu+W6lOeUqOeahOagh+WHhuWBmuazle+8ieOAggogKgogKiDlj6blpJbkvJrnlLPor7cqKumfs+mikeeEpueCuSoq77yI6Ze56ZKf57qn77yJ77yM6K6p5YW25LuWIGFwcCDmmoLml7bpnZnpn7PvvIznoa7kv53mj5DphpLlkKzlvpfop4HjgIIKICovCmNsYXNzIEFsYXJtU2VydmljZSA6IFNlcnZpY2UoKSB7CgogICAgcHJpdmF0ZSB2YXIgcGxheWVyOiBNZWRpYVBsYXllcj8gPSBudWxsCiAgICBwcml2YXRlIHZhciBmb2N1c1JlcXVlc3Q6IEF1ZGlvRm9jdXNSZXF1ZXN0PyA9IG51bGwKICAgIHByaXZhdGUgdmFsIHN0b3BUaW1lciA9IEhhbmRsZXIoTG9vcGVyLmdldE1haW5Mb29wZXIoKSkKICAgIHByaXZhdGUgdmFsIGF1dG9TdG9wID0gUnVubmFibGUgeyBzdG9wU2VsZigpIH0KCiAgICAvKiog5LiOIFtUYXNrQWxhcm1SZWNlaXZlcl0g5YWx55So5ZCM5LiA5Liq6LCD6K+V5pel5b+X5paH5Lu277yI6K+l5py65Z6LIGxvZ2NhdCDkuI3lj6/nlKjvvInjgIIgKi8KICAgIHByaXZhdGUgZnVuIGRlYnVnKG1zZzogU3RyaW5nKSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIGYgPSBqYXZhLmlvLkZpbGUoZmlsZXNEaXIsICJhbGFybV9kZWJ1Zy5sb2ciKQogICAgICAgICAgICB2YWwgdGltZSA9IGphdmEudGV4dC5TaW1wbGVEYXRlRm9ybWF0KCJISDptbTpzcy5TU1MiLCBqYXZhLnV0aWwuTG9jYWxlLmdldERlZmF1bHQoKSkKICAgICAgICAgICAgZi5hcHBlbmRUZXh0KCIke3RpbWUuZm9ybWF0KGphdmEudXRpbC5EYXRlKCkpfSBbU1ZDXSAkbXNnXG4iKQogICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25CaW5kKGludGVudDogSW50ZW50Pyk6IElCaW5kZXI/ID0gbnVsbAoKICAgIG92ZXJyaWRlIGZ1biBvblN0YXJ0Q29tbWFuZChpbnRlbnQ6IEludGVudD8sIGZsYWdzOiBJbnQsIHN0YXJ0SWQ6IEludCk6IEludCB7CiAgICAgICAgdmFsIHRpdGxlID0gaW50ZW50Py5nZXRTdHJpbmdFeHRyYShFWFRSQV9USVRMRSkgPzogIuS6i+mhueaPkOmGkiIKICAgICAgICB2YWwgYm9keSA9IGludGVudD8uZ2V0U3RyaW5nRXh0cmEoRVhUUkFfQk9EWSkgPzogIiIKCiAgICAgICAgLy8g5b+F6aG75ZyoIDUg56eS5YaF6LCD55SoIHN0YXJ0Rm9yZWdyb3VuZAogICAgICAgIHN0YXJ0Rm9yZWdyb3VuZChGR1NfTk9USUZJQ0FUSU9OX0lELCBidWlsZEZvcmVncm91bmROb3RpZmljYXRpb24odGl0bGUsIGJvZHkpKQoKICAgICAgICBkZWJ1Zygic2VydmljZSBzdGFydCB0aXRsZT0kdGl0bGUgYm9keT0kYm9keSIpCiAgICAgICAgcmVxdWVzdEF1ZGlvRm9jdXMoKQogICAgICAgIHN0YXJ0UmluZ2luZygpCgogICAgICAgIHN0b3BUaW1lci5yZW1vdmVDYWxsYmFja3MoYXV0b1N0b3ApCiAgICAgICAgc3RvcFRpbWVyLnBvc3REZWxheWVkKGF1dG9TdG9wLCBSSU5HX1RPVEFMX01JTExJUykKICAgICAgICByZXR1cm4gU1RBUlRfTk9UX1NUSUNLWQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3koKSB7CiAgICAgICAgZGVidWcoInNlcnZpY2UgZGVzdHJveSIpCiAgICAgICAgc3RvcFRpbWVyLnJlbW92ZUNhbGxiYWNrcyhhdXRvU3RvcCkKICAgICAgICBzdG9wUmluZ2luZygpCiAgICAgICAgYWJhbmRvbkF1ZGlvRm9jdXMoKQogICAgICAgIHN1cGVyLm9uRGVzdHJveSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYnVpbGRGb3JlZ3JvdW5kTm90aWZpY2F0aW9uKHRpdGxlOiBTdHJpbmcsIGJvZHk6IFN0cmluZyk6IE5vdGlmaWNhdGlvbiB7CiAgICAgICAgdmFsIG1hbmFnZXIgPQogICAgICAgICAgICBnZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuTk9USUZJQ0FUSU9OX1NFUlZJQ0UpIGFzIE5vdGlmaWNhdGlvbk1hbmFnZXIKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTykgewogICAgICAgICAgICAvLyDliY3lj7DmnI3liqHkuJPnlKjmuKDpgZPvvJrlj6rotJ/otKPorqnmnI3liqHlrZjmtLvvvIzkuI3ph43lpI3lj5Hlo7AKICAgICAgICAgICAgbWFuYWdlci5jcmVhdGVOb3RpZmljYXRpb25DaGFubmVsKAogICAgICAgICAgICAgICAgTm90aWZpY2F0aW9uQ2hhbm5lbCgKICAgICAgICAgICAgICAgICAgICBGR1NfQ0hBTk5FTF9JRCwgIuaPkOmGkuacjeWKoSIsIE5vdGlmaWNhdGlvbk1hbmFnZXIuSU1QT1JUQU5DRV9MT1cKICAgICAgICAgICAgICAgICkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9uID0gIueUqOS6juWcqOWQjuWPsOaSreaUvuaPkOmGkumTg+WjsCIKICAgICAgICAgICAgICAgICAgICBzZXRTaG93QmFkZ2UoZmFsc2UpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgdmFsIGxhdW5jaCA9IHBhY2thZ2VNYW5hZ2VyLmdldExhdW5jaEludGVudEZvclBhY2thZ2UocGFja2FnZU5hbWUpCiAgICAgICAgdmFsIHBpID0gUGVuZGluZ0ludGVudC5nZXRBY3Rpdml0eSgKICAgICAgICAgICAgdGhpcywgMCwgbGF1bmNoLAogICAgICAgICAgICBQZW5kaW5nSW50ZW50LkZMQUdfVVBEQVRFX0NVUlJFTlQgb3IgUGVuZGluZ0ludGVudC5GTEFHX0lNTVVUQUJMRQogICAgICAgICkKICAgICAgICB2YWwgYnVpbGRlciA9IGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5PKSB7CiAgICAgICAgICAgIE5vdGlmaWNhdGlvbi5CdWlsZGVyKHRoaXMsIEZHU19DSEFOTkVMX0lEKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgICAgICBOb3RpZmljYXRpb24uQnVpbGRlcih0aGlzKQogICAgICAgIH0KICAgICAgICByZXR1cm4gYnVpbGRlci5zZXRTbWFsbEljb24oUi5kcmF3YWJsZS5pY19ub3RpZmljYXRpb24pCiAgICAgICAgICAgIC5zZXRDb250ZW50VGl0bGUodGl0bGUpCiAgICAgICAgICAgIC5zZXRDb250ZW50VGV4dChib2R5KQogICAgICAgICAgICAuc2V0T25nb2luZyh0cnVlKQogICAgICAgICAgICAuc2V0U291bmQobnVsbCBhcyBhbmRyb2lkLm5ldC5Vcmk/KQogICAgICAgICAgICAuc2V0Q29udGVudEludGVudChwaSkKICAgICAgICAgICAgLmJ1aWxkKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXF1ZXN0QXVkaW9Gb2N1cygpIHsKICAgICAgICB2YWwgYW0gPSBnZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuQVVESU9fU0VSVklDRSkgYXMgQXVkaW9NYW5hZ2VyCiAgICAgICAgdmFsIGF0dHJzID0gQXVkaW9BdHRyaWJ1dGVzLkJ1aWxkZXIoKQogICAgICAgICAgICAuc2V0VXNhZ2UoQXVkaW9BdHRyaWJ1dGVzLlVTQUdFX0FMQVJNKQogICAgICAgICAgICAuc2V0Q29udGVudFR5cGUoQXVkaW9BdHRyaWJ1dGVzLkNPTlRFTlRfVFlQRV9TT05JRklDQVRJT04pCiAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgdmFsIHJlcSA9IEF1ZGlvRm9jdXNSZXF1ZXN0LkJ1aWxkZXIoQXVkaW9NYW5hZ2VyLkFVRElPRk9DVVNfR0FJTl9UUkFOU0lFTlQpCiAgICAgICAgICAgIC5zZXRBdWRpb0F0dHJpYnV0ZXMoYXR0cnMpCiAgICAgICAgICAgIC5zZXRPbkF1ZGlvRm9jdXNDaGFuZ2VMaXN0ZW5lciB7IH0KICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICBmb2N1c1JlcXVlc3QgPSByZXEKICAgICAgICB2YWwgcmVzID0gYW0ucmVxdWVzdEF1ZGlvRm9jdXMocmVxKQogICAgICAgIGRlYnVnKCJhdWRpb0ZvY3VzIHJlc3VsdD0kcmVzIikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhYmFuZG9uQXVkaW9Gb2N1cygpIHsKICAgICAgICB2YWwgYW0gPSBnZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuQVVESU9fU0VSVklDRSkgYXMgQXVkaW9NYW5hZ2VyCiAgICAgICAgZm9jdXNSZXF1ZXN0Py5sZXQgeyBhbS5hYmFuZG9uQXVkaW9Gb2N1c1JlcXVlc3QoaXQpIH0KICAgICAgICBmb2N1c1JlcXVlc3QgPSBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RhcnRSaW5naW5nKCkgewogICAgICAgIHZhbCB1cmkgPSBSaW5ndG9uZU1hbmFnZXIuZ2V0QWN0dWFsRGVmYXVsdFJpbmd0b25lVXJpKAogICAgICAgICAgICB0aGlzLCBSaW5ndG9uZU1hbmFnZXIuVFlQRV9OT1RJRklDQVRJT04KICAgICAgICApID86IFJpbmd0b25lTWFuYWdlci5nZXREZWZhdWx0VXJpKFJpbmd0b25lTWFuYWdlci5UWVBFX0FMQVJNKQogICAgICAgID86IFNldHRpbmdzLlN5c3RlbS5ERUZBVUxUX05PVElGSUNBVElPTl9VUkkgPzogcmV0dXJuCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgcGxheWVyID0gTWVkaWFQbGF5ZXIoKS5hcHBseSB7CiAgICAgICAgICAgICAgICBzZXRBdWRpb0F0dHJpYnV0ZXMoCiAgICAgICAgICAgICAgICAgICAgQXVkaW9BdHRyaWJ1dGVzLkJ1aWxkZXIoKQogICAgICAgICAgICAgICAgICAgICAgICAuc2V0VXNhZ2UoQXVkaW9BdHRyaWJ1dGVzLlVTQUdFX0FMQVJNKQogICAgICAgICAgICAgICAgICAgICAgICAuc2V0Q29udGVudFR5cGUoQXVkaW9BdHRyaWJ1dGVzLkNPTlRFTlRfVFlQRV9TT05JRklDQVRJT04pCiAgICAgICAgICAgICAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBzZXREYXRhU291cmNlKHRoaXNAQWxhcm1TZXJ2aWNlLCB1cmkpCiAgICAgICAgICAgICAgICBpc0xvb3BpbmcgPSB0cnVlCiAgICAgICAgICAgICAgICBwcmVwYXJlKCkKICAgICAgICAgICAgICAgIGRlYnVnKCJwbGF5ZXIgcHJlcGFyZWQgdXJpPSR1cmkiKQogICAgICAgICAgICAgICAgc3RhcnQoKQogICAgICAgICAgICAgICAgZGVidWcoInBsYXllciBzdGFydGVkIGlzUGxheWluZz0ke2lzUGxheWluZ30iKQogICAgICAgICAgICB9CiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGRlYnVnKCJyaW5nIEZBSUxFRCBlcnI9JGUiKQogICAgICAgICAgICBwbGF5ZXIgPSBudWxsCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHN0b3BSaW5naW5nKCkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHBsYXllcj8uYXBwbHkgewogICAgICAgICAgICAgICAgaWYgKGlzUGxheWluZykgc3RvcCgpCiAgICAgICAgICAgICAgICByZWxlYXNlKCkKICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgIH0KICAgICAgICBwbGF5ZXIgPSBudWxsCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgRkdTX0NIQU5ORUxfSUQgPSAidGFza19yZW1pbmRlcl9mZ3MiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgRkdTX05PVElGSUNBVElPTl9JRCA9IDk5MDAwMQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFJJTkdfVE9UQUxfTUlMTElTID0gMjBfMDAwTAogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9JRCA9ICJ0YXNrX2lkIgogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9USVRMRSA9ICJ0YXNrX3RpdGxlIgogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9CT0RZID0gInRhc2tfYm9keSIKICAgIH0KfQ==
+package me.iweek.CalendarDiary
+
+import android.app.Notification
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.PendingIntent
+import android.app.Service
+import android.content.Context
+import android.content.Intent
+import android.media.AudioAttributes
+import android.media.AudioFocusRequest
+import android.media.AudioManager
+import android.media.MediaPlayer
+import android.media.RingtoneManager
+import android.os.Build
+import android.os.Handler
+import android.os.IBinder
+import android.os.Looper
+import android.provider.Settings
+
+/**
+ * 提醒响铃前台服务。
+ *
+ * 为什么必须用前台服务：直接用 MediaPlayer 在广播接收器里播放，后台进程的
+ * 音频会被这类国产 ROM 的「后台音频」策略压制——实测播放调用全部成功
+ * （prepare/start 都执行了），但用户听不到任何声音。
+ * 声明为 `foregroundServiceType="mediaPlayback"` 的前台服务后，系统会把它
+ * 当作「正在播放媒体」，后台出声才稳定（闹钟/时钟类应用的标准做法）。
+ *
+ * 另外会申请**音频焦点**（闹钟级），让其他 app 暂时静音，确保提醒听得见。
+ */
+class AlarmService : Service() {
+
+    private var player: MediaPlayer? = null
+    private var focusRequest: AudioFocusRequest? = null
+    private val stopTimer = Handler(Looper.getMainLooper())
+    private val autoStop = Runnable { stopSelf() }
+
+    /** 与 [TaskAlarmReceiver] 共用同一个调试日志文件（该机型 logcat 不可用）。 */
+    private fun debug(msg: String) {
+        try {
+            val f = java.io.File(filesDir, "alarm_debug.log")
+            val time = java.text.SimpleDateFormat("HH:mm:ss.SSS", java.util.Locale.getDefault())
+            f.appendText("${time.format(java.util.Date())} [SVC] $msg\n")
+        } catch (_: Exception) {
+        }
+    }
+
+    override fun onBind(intent: Intent?): IBinder? = null
+
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        val title = intent?.getStringExtra(EXTRA_TITLE) ?: "事项提醒"
+        val body = intent?.getStringExtra(EXTRA_BODY) ?: ""
+
+        // 必须在 5 秒内调用 startForeground
+        startForeground(FGS_NOTIFICATION_ID, buildForegroundNotification(title, body))
+
+        debug("service start title=$title body=$body")
+        requestAudioFocus()
+        startRinging()
+
+        stopTimer.removeCallbacks(autoStop)
+        stopTimer.postDelayed(autoStop, RING_TOTAL_MILLIS)
+        return START_NOT_STICKY
+    }
+
+    override fun onDestroy() {
+        debug("service destroy")
+        stopTimer.removeCallbacks(autoStop)
+        stopRinging()
+        abandonAudioFocus()
+        super.onDestroy()
+    }
+
+    private fun buildForegroundNotification(title: String, body: String): Notification {
+        val manager =
+            getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            // 前台服务专用渠道：只负责让服务存活，不重复发声
+            manager.createNotificationChannel(
+                NotificationChannel(
+                    FGS_CHANNEL_ID, "提醒服务", NotificationManager.IMPORTANCE_LOW
+                ).apply {
+                    description = "用于在后台播放提醒铃声"
+                    setShowBadge(false)
+                }
+            )
+        }
+        val launch = packageManager.getLaunchIntentForPackage(packageName)
+        val pi = PendingIntent.getActivity(
+            this, 0, launch,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+        val builder = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            Notification.Builder(this, FGS_CHANNEL_ID)
+        } else {
+            @Suppress("DEPRECATION")
+            Notification.Builder(this)
+        }
+        return builder.setSmallIcon(R.drawable.ic_notification)
+            .setContentTitle(title)
+            .setContentText(body)
+            .setOngoing(true)
+            .setSound(null as android.net.Uri?)
+            .setContentIntent(pi)
+            .build()
+    }
+
+    private fun requestAudioFocus() {
+        val am = getSystemService(Context.AUDIO_SERVICE) as AudioManager
+        val attrs = AudioAttributes.Builder()
+            .setUsage(AudioAttributes.USAGE_ALARM)
+            .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+            .build()
+        val req = AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT)
+            .setAudioAttributes(attrs)
+            .setOnAudioFocusChangeListener { }
+            .build()
+        focusRequest = req
+        val res = am.requestAudioFocus(req)
+        debug("audioFocus result=$res")
+    }
+
+    private fun abandonAudioFocus() {
+        val am = getSystemService(Context.AUDIO_SERVICE) as AudioManager
+        focusRequest?.let { am.abandonAudioFocusRequest(it) }
+        focusRequest = null
+    }
+
+    private fun startRinging() {
+        val uri = RingtoneManager.getActualDefaultRingtoneUri(
+            this, RingtoneManager.TYPE_NOTIFICATION
+        ) ?: RingtoneManager.getDefaultUri(RingtoneManager.TYPE_ALARM)
+        ?: Settings.System.DEFAULT_NOTIFICATION_URI ?: return
+        try {
+            player = MediaPlayer().apply {
+                setAudioAttributes(
+                    AudioAttributes.Builder()
+                        .setUsage(AudioAttributes.USAGE_ALARM)
+                        .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+                        .build()
+                )
+                setDataSource(this@AlarmService, uri)
+                isLooping = true
+                prepare()
+                debug("player prepared uri=$uri")
+                start()
+                debug("player started isPlaying=${isPlaying}")
+            }
+        } catch (e: Exception) {
+            debug("ring FAILED err=$e")
+            player = null
+        }
+    }
+
+    private fun stopRinging() {
+        try {
+            player?.apply {
+                if (isPlaying) stop()
+                release()
+            }
+        } catch (_: Exception) {
+        }
+        player = null
+    }
+
+    companion object {
+        private const val FGS_CHANNEL_ID = "task_reminder_fgs"
+        private const val FGS_NOTIFICATION_ID = 990001
+        private const val RING_TOTAL_MILLIS = 20_000L
+        const val EXTRA_ID = "task_id"
+        const val EXTRA_TITLE = "task_title"
+        const val EXTRA_BODY = "task_body"
+    }
+}

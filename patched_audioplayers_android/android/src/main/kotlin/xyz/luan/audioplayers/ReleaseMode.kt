@@ -1,1 +1,5 @@
-cGFja2FnZSB4eXoubHVhbi5hdWRpb3BsYXllcnMKCmVudW0gY2xhc3MgUmVsZWFzZU1vZGUgewogICAgUkVMRUFTRSwgTE9PUCwgU1RPUAp9Cg==
+package xyz.luan.audioplayers
+
+enum class ReleaseMode {
+    RELEASE, LOOP, STOP
+}

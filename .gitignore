@@ -1,1 +1,78 @@
-IyBNaXNjZWxsYW5lb3VzCiouY2xhc3MKKi5sb2cKKi5weWMKKi5zd3AKLkRTX1N0b3JlCi5hdG9tLwouYnVpbGQvCi5idWlsZGxvZy8KLmhpc3RvcnkKLnN2bi8KLnN3aWZ0cG0vCm1pZ3JhdGVfd29ya2luZ19kaXIvCgojIOacrOWcsOiwg+ivleaui+eVme+8iOaIquWbviAvIOa1i+ivleaVsOaNruW6kyAvIOiEmuacrOi+k+WHuu+8jOWRveWQjeS7peS4i+WIkue6v+W8gOWktO+8iQovXyoKCiMgSW50ZWxsaUogcmVsYXRlZAoqLmltbAoqLmlwcgoqLml3cwouaWRlYS8KCiMgVGhlIC52c2NvZGUgZm9sZGVyIGNvbnRhaW5zIGxhdW5jaCBjb25maWd1cmF0aW9uIGFuZCB0YXNrcyB5b3UgY29uZmlndXJlIGluCiMgVlMgQ29kZSB3aGljaCB5b3UgbWF5IHdpc2ggdG8gYmUgaW5jbHVkZWQgaW4gdmVyc2lvbiBjb250cm9sLCBzbyB0aGlzIGxpbmUKIyBpcyBjb21tZW50ZWQgb3V0IGJ5IGRlZmF1bHQuCiMudnNjb2RlLwoKIyBGbHV0dGVyL0RhcnQvUHViIHJlbGF0ZWQKKiovZG9jL2FwaS8KKiovaW9zL0ZsdXR0ZXIvLmxhc3RfYnVpbGRfaWQKLmRhcnRfdG9vbC8KLmZsdXR0ZXItcGx1Z2lucy1kZXBlbmRlbmNpZXMKLnB1Yi1jYWNoZS8KLnB1Yi8KL2J1aWxkLwovY292ZXJhZ2UvCgojIFN5bWJvbGljYXRpb24gcmVsYXRlZAphcHAuKi5zeW1ib2xzCgojIE9iZnVzY2F0aW9uIHJlbGF0ZWQKYXBwLioubWFwLmpzb24KCiMgQW5kcm9pZCBTdHVkaW8gd2lsbCBwbGFjZSBidWlsZCBhcnRpZmFjdHMgaGVyZQovYW5kcm9pZC9hcHAvZGVidWcKL2FuZHJvaWQvYXBwL3Byb2ZpbGUKL2FuZHJvaWQvYXBwL3JlbGVhc2UKCiMgV29ya0J1ZGR5IGFnZW50IOaVsOaNru+8iOmhueebruiusOW/hiAvIOmqjOivgeaIquWbvu+8ie+8jOS4jee6s+WFpeeJiOacrOW6kwovLndvcmtidWRkeS8KCiMg5Zu+5qCH55Sf5oiQ5bel5YW377yIdG9vbC9sYXVuY2hlcl9pY29u77yJ55qE5pys5Zyw5Lit6Ze05Lqn54mp5LiO5aSH5Lu977yM5LiN5YWl5bqTCmFuZHJvaWQvYXBwL3NyYy9tYWluL3Jlc19pY29uX2JhY2t1cF8yMDI2MTAxNy8KdG9vbC9sYXVuY2hlcl9pY29uL2RldmljZV9hcHBfcnVubmluZy5wbmcKdG9vbC9sYXVuY2hlcl9pY29uL2RldmljZV9pY29uX3ZlcmlmeS5wbmcKdG9vbC9sYXVuY2hlcl9pY29uL3ByZXZpZXdfKi5wbmcKdG9vbC9sYXVuY2hlcl9pY29uL2ZvcmVncm91bmRfY3V0LnBuZwp0b29sL2xhdW5jaGVyX2ljb24vZm9yZWdyb3VuZF90ZXh0LnBuZwp0b29sL2xhdW5jaGVyX2ljb24vb3V0LwoKIyBBbmRyb2lkIOWOn+eUn+aehOW7uuS6p+eJqe+8iOWQq+acrOWcsOihpeS4geWMheWGheeahCBncmFkbGUg6L6T5Ye677yJCi9hbmRyb2lkL2J1aWxkLwovcGF0Y2hlZF9hdWRpb3BsYXllcnNfYW5kcm9pZC9hbmRyb2lkL2J1aWxkLwovcGF0Y2hlZF9hdWRpb3BsYXllcnNfYW5kcm9pZC9hbmRyb2lkLy5ncmFkbGUvCiMg6KGl5LiB5YyF5L6d6LWW6Kej5p6Q5Lqn54mp77yIcHViIGdldCDnlJ/miJDvvIzpnZ7mupDnoIHvvIkKL3BhdGNoZWRfYXVkaW9wbGF5ZXJzX2FuZHJvaWQvcHVic3BlYy5sb2NrCgojIOWPkeW4g+etvuWQje+8mmtleXN0b3JlIOS4juWvhueggeaWh+S7tuS4gOW+i+S4jeWFpeW6kwovYW5kcm9pZC9rZXkucHJvcGVydGllcwoqLmprcwoqLmtleXN0b3JlCgojIOacrOWcsOS4tOaXtuW3peS9nOebruW9le+8iOaWh+aho+aPkOWPliAvIOaIquWbvuiEmuacrOS6p+eJqe+8iQovc2VhbF93b3JrLwoKIyDnvJbovpHlmajmnKzlnLDphY3nva4KLy52c2NvZGUvCg==
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# 本地调试残留（截图 / 测试数据库 / 脚本输出，命名以下划线开头）
+/_*
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# WorkBuddy agent 数据（项目记忆 / 验证截图），不纳入版本库
+/.workbuddy/
+
+# 图标生成工具（tool/launcher_icon）的本地中间产物与备份，不入库
+android/app/src/main/res_icon_backup_20261017/
+tool/launcher_icon/device_app_running.png
+tool/launcher_icon/device_icon_verify.png
+tool/launcher_icon/preview_*.png
+tool/launcher_icon/foreground_cut.png
+tool/launcher_icon/foreground_text.png
+tool/launcher_icon/out/
+
+# Android 原生构建产物（含本地补丁包内的 gradle 输出）
+/android/build/
+/patched_audioplayers_android/android/build/
+/patched_audioplayers_android/android/.gradle/
+# 补丁包依赖解析产物（pub get 生成，非源码）
+/patched_audioplayers_android/pubspec.lock
+
+# 发布签名：keystore 与密码文件一律不入库
+/android/key.properties
+*.jks
+*.keystore
+
+# 本地临时工作目录（文档提取 / 截图脚本产物）
+/seal_work/
+
+# 编辑器本地配置
+/.vscode/

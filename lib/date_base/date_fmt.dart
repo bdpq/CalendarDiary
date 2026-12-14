@@ -1,1 +1,28 @@
-Ly8vIOe7n+S4gOaXpeacnyAvIOaXtumXtOagvOW8j+WMluW3peWFtwovLy8KLy8vIOatpOWJjSBgeXl5eS1NTS1kZGAg55qE5ou86KOF6YC76L6R5ZyoIGBkaWFyeV9kYXRhYmFzZWDjgIFgZGF5X2RldGFpbF93aWRnZXRgIOS4reWQhOWGmeS6huS4gOS7ve+8jAovLy8gYE1NLUREYCDlnKggYGhpc3RvcnlfdG9kYXlgIOmHjOWPpuWGmeS4gOS7ve+8jGBN5pyIROaXpSBISDptbWAg5Y+I5ZyoIGBkYXlfZGV0YWlsX3dpZGdldGAg6YeM5YaZ5LiA5Lu944CCCi8vLyDov5nph4zpm4bkuK3lrp7njrDvvIzpgb/lhY3lkITlpIQgYHBhZExlZnRgIOihpembtuinhOWImeWHuueOsOWIhuatp+OAggpjbGFzcyBEYXRlRm10IHsKICBEYXRlRm10Ll8oKTsKCiAgLy8vIHl5eXktTU0tZGQg4oCU4oCUIOS7u+WKoeW9kuWxnuaXpeS4juaVsOaNruW6k+aXpeacn+mUrgogIHN0YXRpYyBTdHJpbmcgZGF5S2V5KERhdGVUaW1lIGQpID0+CiAgICAgICcke2QueWVhci50b1N0cmluZygpLnBhZExlZnQoNCwgJzAnKX0tJwogICAgICAnJHtkLm1vbnRoLnRvU3RyaW5nKCkucGFkTGVmdCgyLCAnMCcpfS0nCiAgICAgICcke2QuZGF5LnRvU3RyaW5nKCkucGFkTGVmdCgyLCAnMCcpfSc7CgogIC8vLyB5eXl5LU1N77yI55Sx5bm044CB5pyI5Lik5Liq5pW05pWw5ou85o6l77yM5L6b5pegIERhdGVUaW1lIOWvueixoeeahOWcuuaZr+S9v+eUqO+8iQogIHN0YXRpYyBTdHJpbmcgeWVhck1vbnRoKGludCB5ZWFyLCBpbnQgbW9udGgpID0+CiAgICAgICcke3llYXIudG9TdHJpbmcoKS5wYWRMZWZ0KDQsICcwJyl9LSR7bW9udGgudG9TdHJpbmcoKS5wYWRMZWZ0KDIsICcwJyl9JzsKCiAgLy8vIE1NLUREIOKAlOKAlCDjgIzljoblj7LkuIrnmoTku4rlpKnjgI3mlbDmja7plK4KICBzdGF0aWMgU3RyaW5nIG1vbnRoRGF5S2V5KERhdGVUaW1lIGQpID0+CiAgICAgICcke2QubW9udGgudG9TdHJpbmcoKS5wYWRMZWZ0KDIsICcwJyl9LSR7ZC5kYXkudG9TdHJpbmcoKS5wYWRMZWZ0KDIsICcwJyl9JzsKCiAgLy8vIOaPkOmGkuaXtumXtOWPi+WlveaWh+acrO+8mk3mnIhE5pelIEhIOm1tCiAgc3RhdGljIFN0cmluZyByZW1pbmRUZXh0KERhdGVUaW1lIGQpID0+CiAgICAgICcke2QubW9udGh95pyIJHtkLmRheX3ml6UgJwogICAgICAnJHtkLmhvdXIudG9TdHJpbmcoKS5wYWRMZWZ0KDIsICcwJyl9OicKICAgICAgJyR7ZC5taW51dGUudG9TdHJpbmcoKS5wYWRMZWZ0KDIsICcwJyl9JzsKfQo=
+/// 统一日期 / 时间格式化工具
+///
+/// 此前 `yyyy-MM-dd` 的拼装逻辑在 `diary_database`、`day_detail_widget` 中各写了一份，
+/// `MM-DD` 在 `history_today` 里另写一份，`M月D日 HH:mm` 又在 `day_detail_widget` 里写一份。
+/// 这里集中实现，避免各处 `padLeft` 补零规则出现分歧。
+class DateFmt {
+  DateFmt._();
+
+  /// yyyy-MM-dd —— 任务归属日与数据库日期键
+  static String dayKey(DateTime d) =>
+      '${d.year.toString().padLeft(4, '0')}-'
+      '${d.month.toString().padLeft(2, '0')}-'
+      '${d.day.toString().padLeft(2, '0')}';
+
+  /// yyyy-MM（由年、月两个整数拼接，供无 DateTime 对象的场景使用）
+  static String yearMonth(int year, int month) =>
+      '${year.toString().padLeft(4, '0')}-${month.toString().padLeft(2, '0')}';
+
+  /// MM-DD —— 「历史上的今天」数据键
+  static String monthDayKey(DateTime d) =>
+      '${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
+
+  /// 提醒时间友好文本：M月D日 HH:mm
+  static String remindText(DateTime d) =>
+      '${d.month}月${d.day}日 '
+      '${d.hour.toString().padLeft(2, '0')}:'
+      '${d.minute.toString().padLeft(2, '0')}';
+}

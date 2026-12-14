@@ -1,1 +1,280 @@
-aW1wb3J0ICdkYXJ0OmlvJzsKCmltcG9ydCAncGFja2FnZTpmbHV0dGVyL2ZvdW5kYXRpb24uZGFydCc7CmltcG9ydCAncGFja2FnZTpmbHV0dGVyL3NlcnZpY2VzLmRhcnQnOwppbXBvcnQgJ3BhY2thZ2U6Zmx1dHRlcl9sb2NhbF9ub3RpZmljYXRpb25zL2ZsdXR0ZXJfbG9jYWxfbm90aWZpY2F0aW9ucy5kYXJ0JzsKCmltcG9ydCAnZGlhcnlfZGF0YWJhc2UuZGFydCc7CgovLy8g5LqL6aG56Ze56ZKf5o+Q6YaSCi8vLwovLy8g6LCD5bqm5LiO6YCa55+l5LiL5Y+R6LWwKiroh6rlu7rpk77ot68qKu+8iOingSBgTWFpbkFjdGl2aXR5YCDnmoQgTWV0aG9kQ2hhbm5lbCDkuI4KLy8vIGBUYXNrQWxhcm1SZWNlaXZlcmDvvInvvIzmj5Lku7blj6rkv53nlZnkuKTku7bkuovvvJrliJ3lp4vljJYgKyDlj5HmtYvor5XpgJrnn6XjgIIKLy8vCi8vLyDmjaLmjonmj5Lku7bpl7npkp/pk77ot6/nmoTljp/lm6DvvIjlrp7mtYvkuo7mnKzmnLpBbmRyb2lkIDE2IOiuvuWkh++8ie+8mgovLy8g5o+S5Lu255qE6Ze56ZKf6Jm954S26IO96KKr57O757uf5q2j5bi45ZSk6LW377yM5L2G5o6l5pS25Zmo5YaF6YOo6KaB5oqK5pW05Lu96YCa55+l6K+m5oOF55SoIEdzb24KLy8vIOS7jiBJbnRlbnQgZXh0cmFzIOWPjeW6j+WIl+WMluWQjuWGjemHjeW7uumAmuefpe+8jOi/meS4gOatpeS8mumdmem7mOWksei0peKAlOKAlOmAmuefpeS7juacqui/m+WFpQovLy8g5oqV6YCS5rWB56iL77yIYGR1bXBzeXMgbm90aWZpY2F0aW9uYCDnmoQgYG51bUVucXVldWVkQnlBcHBgIOWni+e7iOS4uiAw77yJ77yMCi8vLyDnlKjmiLfooajnjrDkuLrjgIzliLDngrnlrozlhajmsqHlj43lupTjgI3vvIzkuJTmsqHmnInku7vkvZXmiqXplJnlj6/mn6XjgIIKLy8vCi8vLyDlj6blpJbkuKTkuKrlv4XpobvlpITnkIbnmoTngrnvvJoKLy8vIDEuICoq57K+56Gu6Ze56ZKf5p2D6ZmQKirvvJpBbmRyb2lkIDE077yIQVBJIDM077yJ6LW377yMdGFyZ2V0U2RrIOKJpSAzNCDnmoTlupTnlKgKLy8vICAgICoq6buY6K6k5LiN5o6I5LqIKiogYFNDSEVEVUxFX0VYQUNUX0FMQVJNYOOAguWOn+eUn+S+p+ajgOa1i+S4jeWIsOadg+mZkOaXtuS8muiHquWKqOmZjee6p+S4ugovLy8gICAgYHNldFdpbmRvd2Ag6L+R5Ly86Ze56ZKf77yI5LuN5Lya5ZON77yM5Y+v6IO95bu26L+f5Yeg5YiG6ZKf77yJ77yM5bm25Zue5oql57uZIERhcnQg5o+Q56S655So5oi344CCCi8vLyAyLiAqKumAmuefpea4oOmBkyoq77yaQW5kcm9pZCA4KyDlkJHkuI3lrZjlnKjnmoTmuKDpgZPlj5HpgJrnn6XkvJrooqvns7vnu58qKumdmem7mOS4ouW8gyoq77yMCi8vLyAgICDlm6DmraQgW2luaXRdIOS4juaOpeaUtuWZqOmDveS8muehruS/nea4oOmBk+WtmOWcqOOAggovLy8KLy8vIOW6lOeUqOWQr+WKqOaXtiBbaW5pdF0g5Lya6YeN5o6S5omA5pyJ5pyq5Yiw5pyf55qE5o+Q6YaS44CCCmNsYXNzIFRhc2tSZW1pbmRlclNlcnZpY2UgewogIFRhc2tSZW1pbmRlclNlcnZpY2UuXygpOwoKICBzdGF0aWMgZmluYWwgVGFza1JlbWluZGVyU2VydmljZSBpbnN0YW5jZSA9IFRhc2tSZW1pbmRlclNlcnZpY2UuXygpOwoKICBzdGF0aWMgY29uc3QgU3RyaW5nIF9jaGFubmVsSWQgPSAndGFza19yZW1pbmRlcic7CiAgc3RhdGljIGNvbnN0IFN0cmluZyBfY2hhbm5lbE5hbWUgPSAn5LqL6aG55o+Q6YaSJzsKCiAgLy8vIOiHquW7uumXuemSn+mAmumBk++8iE1haW5BY3Rpdml0eSDph4znmoQgTWV0aG9kQ2hhbm5lbO+8ie+8jOebtOaOpeeUqOezu+e7nyBBbGFybU1hbmFnZXIg5o6S56iLCiAgc3RhdGljIGNvbnN0IE1ldGhvZENoYW5uZWwgX2FsYXJtID0gTWV0aG9kQ2hhbm5lbCgnbWUuaXdlZWsuQ2FsZW5kYXJEaWFyeS9hbGFybScpOwoKICBmaW5hbCBGbHV0dGVyTG9jYWxOb3RpZmljYXRpb25zUGx1Z2luIF9wbHVnaW4gPQogICAgICBGbHV0dGVyTG9jYWxOb3RpZmljYXRpb25zUGx1Z2luKCk7CgogIGJvb2wgX2luaXRpYWxpemVkID0gZmFsc2U7CgogIC8vLyDmnIDov5HkuIDmrKHosIPluqbnmoTnu5Pmnpzor7TmmI7vvJoKICAvLy8gLSBgbnVsbGDvvJrnsr7noa7osIPluqbmiJDlip8KICAvLy8gLSBgJ2luZXhhY3QnYO+8muW3sumZjee6p+S4uuS4jeeyvuehruaPkOmGku+8iOaXoOeyvuehrumXuemSn+adg+mZkO+8iQogIC8vLyAtIOWFtuS7luWtl+espuS4su+8muWksei0peWOn+WboO+8iOS+myBVSSDlsZXnpLrvvIkKICBTdHJpbmc/IGxhc3RFcnJvcjsKCiAgRnV0dXJlPHZvaWQ+IGluaXQoKSBhc3luYyB7CiAgICBpZiAoX2luaXRpYWxpemVkKSByZXR1cm47CiAgICBfaW5pdGlhbGl6ZWQgPSB0cnVlOwogICAgLy8g6YCa55+l5bCP5Zu+5qCH5b+F6aG75pivIGRyYXdhYmxlIOexu+Wei++8muaPkuS7tueUqAogICAgLy8gZ2V0SWRlbnRpZmllcihuYW1lLCAiZHJhd2FibGUiLCBwa2cpIOino+aekO+8jOS8oCBAbWlwbWFwL3h4eCDkvJrov5Tlm54gMO+8jAogICAgLy8g57O757uf5Lya5Lul44CM5peg5pyJ5pWI5bCP5Zu+5qCH44CN6Z2Z6buY5Lii5byD6YCa55+l44CC5Zu+5qCH6KeBIHJlcy9kcmF3YWJsZS9pY19ub3RpZmljYXRpb24ueG1sCiAgICBjb25zdCBzZXR0aW5ncyA9IEluaXRpYWxpemF0aW9uU2V0dGluZ3MoCiAgICAgIGFuZHJvaWQ6IEFuZHJvaWRJbml0aWFsaXphdGlvblNldHRpbmdzKCdpY19ub3RpZmljYXRpb24nKSwKICAgICk7CiAgICBhd2FpdCBfcGx1Z2luLmluaXRpYWxpemUoCiAgICAgIHNldHRpbmdzLAogICAgICBvbkRpZFJlY2VpdmVOb3RpZmljYXRpb25SZXNwb25zZTogX29uVGFwLAogICAgKTsKICAgIGF3YWl0IF9jcmVhdGVDaGFubmVsKCk7CiAgICAvLyDlkK/liqjlkI7ph43mjpLmiYDmnInmnKrliLDmnJ/mj5DphpIKICAgIGF3YWl0IHJlc2NoZWR1bGVBbGwoKTsKICB9CgogIHZvaWQgX29uVGFwKE5vdGlmaWNhdGlvblJlc3BvbnNlIHJlc3BvbnNlKSB7CiAgICAvLyDngrnlh7vpgJrnn6XmmoLml6DpnIDnibnmrorot7PovawKICB9CgogIC8vLyDmmL7lvI/liJvlu7rpgJrnn6XmuKDpgZPvvIjluYLnrYnvvJvmuKDpgZPlt7LlrZjlnKjml7bkv53nlZnnlKjmiLflt7LosIPmlbTnmoTorr7nva7vvIkKICBGdXR1cmU8dm9pZD4gX2NyZWF0ZUNoYW5uZWwoKSBhc3luYyB7CiAgICBpZiAoIVBsYXRmb3JtLmlzQW5kcm9pZCkgcmV0dXJuOwogICAgdHJ5IHsKICAgICAgY29uc3QgY2hhbm5lbCA9IEFuZHJvaWROb3RpZmljYXRpb25DaGFubmVsKAogICAgICAgIF9jaGFubmVsSWQsCiAgICAgICAgX2NoYW5uZWxOYW1lLAogICAgICAgIGRlc2NyaXB0aW9uOiAn5pel5Y6G5LqL6aG56Ze56ZKf5o+Q6YaSJywKICAgICAgICBpbXBvcnRhbmNlOiBJbXBvcnRhbmNlLm1heCwKICAgICAgKTsKICAgICAgZmluYWwgYW5kcm9pZCA9IF9wbHVnaW4ucmVzb2x2ZVBsYXRmb3JtU3BlY2lmaWNJbXBsZW1lbnRhdGlvbjwKICAgICAgICAgIEFuZHJvaWRGbHV0dGVyTG9jYWxOb3RpZmljYXRpb25zUGx1Z2luPigpOwogICAgICBhd2FpdCBhbmRyb2lkPy5jcmVhdGVOb3RpZmljYXRpb25DaGFubmVsKGNoYW5uZWwpOwogICAgfSBjYXRjaCAoZSkgewogICAgICBkZWJ1Z1ByaW50KCdbVGFza1JlbWluZGVyXSDliJvlu7rpgJrnn6XmuKDpgZPlpLHotKU6ICRlJyk7CiAgICB9CiAgfQoKICAvLy8g55Sz6K+3IEFuZHJvaWQgMTMrIOmAmuefpeadg+mZkO+8jOi/lOWbnuaYr+WQpuiiq+aOiOS6iOOAggogIEZ1dHVyZTxib29sPiBlbnN1cmVQZXJtaXNzaW9uKCkgYXN5bmMgewogICAgaWYgKCFQbGF0Zm9ybS5pc0FuZHJvaWQpIHJldHVybiB0cnVlOwogICAgdHJ5IHsKICAgICAgZmluYWwgYW5kcm9pZCA9IF9wbHVnaW4ucmVzb2x2ZVBsYXRmb3JtU3BlY2lmaWNJbXBsZW1lbnRhdGlvbjwKICAgICAgICAgIEFuZHJvaWRGbHV0dGVyTG9jYWxOb3RpZmljYXRpb25zUGx1Z2luPigpOwogICAgICBmaW5hbCByZXN1bHQgPSBhd2FpdCBhbmRyb2lkPy5yZXF1ZXN0Tm90aWZpY2F0aW9uc1Blcm1pc3Npb24oKTsKICAgICAgcmV0dXJuIHJlc3VsdCA/PyB0cnVlOwogICAgfSBjYXRjaCAoXykgewogICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgfQoKICAvLy8g5piv5ZCm5oul5pyJ57K+56Gu6Ze56ZKf5p2D6ZmQ44CCCiAgLy8vCiAgLy8vIEFuZHJvaWQgMTQrIOS4lCB0YXJnZXRTZGsg4omlIDM0IOaXtioq6buY6K6k5ouS57udKirvvIzpnIDnlKjmiLflnKgKICAvLy8g44CM6K6+572uIOKGkiDlupTnlKgg4oaSIOeJueauiuW6lOeUqOadg+mZkCDihpIg6Ze56ZKf5ZKM5o+Q6YaS44CN5Lit5byA5ZCv44CCCiAgRnV0dXJlPGJvb2w+IGNhblNjaGVkdWxlRXhhY3QoKSBhc3luYyB7CiAgICBpZiAoIVBsYXRmb3JtLmlzQW5kcm9pZCkgcmV0dXJuIHRydWU7CiAgICB0cnkgewogICAgICBmaW5hbCBhbmRyb2lkID0gX3BsdWdpbi5yZXNvbHZlUGxhdGZvcm1TcGVjaWZpY0ltcGxlbWVudGF0aW9uPAogICAgICAgICAgQW5kcm9pZEZsdXR0ZXJMb2NhbE5vdGlmaWNhdGlvbnNQbHVnaW4+KCk7CiAgICAgIGZpbmFsIGNhbiA9IGF3YWl0IGFuZHJvaWQ/LmNhblNjaGVkdWxlRXhhY3ROb3RpZmljYXRpb25zKCk7CiAgICAgIHJldHVybiBjYW4gPz8gZmFsc2U7CiAgICB9IGNhdGNoIChlKSB7CiAgICAgIGRlYnVnUHJpbnQoJ1tUYXNrUmVtaW5kZXJdIOafpeivoueyvuehrumXuemSn+adg+mZkOWksei0pTogJGUnKTsKICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogIH0KCiAgLy8vIOaJk+W8gOezu+e7n+OAjOeyvuehrumXuemSn+OAjeaOiOadg+mhte+8jOi/lOWbnueUqOaIt+aYr+WQpuaOiOS6iOOAggogIEZ1dHVyZTxib29sPiBvcGVuRXhhY3RBbGFybVNldHRpbmdzKCkgYXN5bmMgewogICAgaWYgKCFQbGF0Zm9ybS5pc0FuZHJvaWQpIHJldHVybiB0cnVlOwogICAgdHJ5IHsKICAgICAgZmluYWwgYW5kcm9pZCA9IF9wbHVnaW4ucmVzb2x2ZVBsYXRmb3JtU3BlY2lmaWNJbXBsZW1lbnRhdGlvbjwKICAgICAgICAgIEFuZHJvaWRGbHV0dGVyTG9jYWxOb3RpZmljYXRpb25zUGx1Z2luPigpOwogICAgICBmaW5hbCBncmFudGVkID0gYXdhaXQgYW5kcm9pZD8ucmVxdWVzdEV4YWN0QWxhcm1zUGVybWlzc2lvbigpOwogICAgICByZXR1cm4gZ3JhbnRlZCA/PyBmYWxzZTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgZGVidWdQcmludCgnW1Rhc2tSZW1pbmRlcl0g6K+35rGC57K+56Gu6Ze56ZKf5p2D6ZmQ5aSx6LSlOiAkZScpOwogICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgfQoKICAvLy8g5Li65Y2V5Liq5LqL6aG55a6J5o6S5o+Q6YaS77yIaWQgPSB0YXNrLmlk77yJ44CC5pe26Ze06L+H5pyf5oiW5Y+C5pWw57y65aSx5YiZ6Lez6L+H44CCCiAgLy8vCiAgLy8vIOi1sOiHquW7uueahCBNZXRob2RDaGFubmVs77yITWFpbkFjdGl2aXR5IOeUqOezu+e7nyBBbGFybU1hbmFnZXIg5o6S56iLICsg6Ieq5bex55qECiAgLy8vIOW5v+aSreaOpeaUtuWZqOWPkemAmuefpe+8ieOAgui/lOWbniBmYWxzZSDooajnpLoqKuayoeaciSoq5rOo5YaM5oiQ5Yqf77yM5Y6f5Zug6KeBIFtsYXN0RXJyb3Jd44CCCiAgRnV0dXJlPGJvb2w+IHNjaGVkdWxlKFRhc2tJdGVtIHRhc2spIGFzeW5jIHsKICAgIGxhc3RFcnJvciA9IG51bGw7CiAgICBpZiAodGFzay5pZCA9PSBudWxsIHx8IHRhc2sucmVtaW5kZXIgPT0gbnVsbCkgewogICAgICBsYXN0RXJyb3IgPSAn5LqL6aG55pyq5L+d5a2Y5oiW5pyq6K6+572u5o+Q6YaS5pe26Ze0JzsKICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogICAgaWYgKHRhc2sucmVtaW5kZXIhLmlzQmVmb3JlKERhdGVUaW1lLm5vdygpKSkgewogICAgICBsYXN0RXJyb3IgPSAn5o+Q6YaS5pe26Ze05bey6L+HJzsKICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogICAgdHJ5IHsKICAgICAgZmluYWwgZXhhY3QgPSBhd2FpdCBfYWxhcm0uaW52b2tlTWV0aG9kPGJvb2w+KCdzY2hlZHVsZScsIHsKICAgICAgICAnaWQnOiB0YXNrLmlkLAogICAgICAgICdlcG9jaCc6IHRhc2sucmVtaW5kZXIhLm1pbGxpc2Vjb25kc1NpbmNlRXBvY2gsCiAgICAgICAgJ3RpdGxlJzogX2NoYW5uZWxOYW1lLAogICAgICAgICdib2R5JzogdGFzay5jb250ZW50LAogICAgICB9KTsKICAgICAgaWYgKGV4YWN0ID09IHRydWUpIHJldHVybiB0cnVlOwogICAgICAvLyDml6Dnsr7noa7pl7npkp/mnYPpmZDvvJrljp/nlJ/kvqflt7LpmY3nuqfkuLrov5HkvLzpl7npkp/vvIzku43kvJrlk43kvYblj6/og73lu7bov58KICAgICAgbGFzdEVycm9yID0gJ2luZXhhY3QnOwogICAgICByZXR1cm4gdHJ1ZTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgbGFzdEVycm9yID0gJ+iwg+W6puWksei0pTogJGUnOwogICAgICBkZWJ1Z1ByaW50KCdbVGFza1JlbWluZGVyXSAkbGFzdEVycm9yJyk7CiAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KICB9CgogIC8vLyDnq4vljbPlj5HkuIDmnaHmtYvor5XpgJrnn6XvvIjnu5Xov4fpl7npkp/vvIznm7TmjqXpqozor4HjgIzpgJrnn6Xpk77ot6/jgI3mmK/lkKbmraPluLjvvInjgIIKICAvLy8KICAvLy8g6L+U5ZueIHRydWUgPSDns7vnu5/mjqXlj5fkuobov5nmrKHmipXpgJLjgILnlKjkuo7mjpLmn6XjgIzpl7npkp/liLDngrnmsqHlj43lupTjgI3liLDlupXmmK8KICAvLy8g6Ze56ZKf6Kem5Y+R55qE6Zeu6aKY6L+Y5piv6YCa55+l5pys6Lqr5Y+R5LiN5Ye65Y6755qE6Zeu6aKY44CCCiAgRnV0dXJlPGJvb2w+IHNob3dUZXN0Tm90aWZpY2F0aW9uKCkgYXN5bmMgewogICAgaWYgKCFQbGF0Zm9ybS5pc0FuZHJvaWQpIHJldHVybiBmYWxzZTsKICAgIGF3YWl0IF9jcmVhdGVDaGFubmVsKCk7CiAgICB0cnkgewogICAgICBhd2FpdCBfcGx1Z2luLnNob3coCiAgICAgICAgOTk5OTk5LAogICAgICAgICfkuovpobnmj5DphpInLAogICAgICAgICfmtYvor5XpgJrnn6XvvJrlpoLmnpzkvaDnnIvliLDov5nmnaHvvIzor7TmmI7pgJrnn6Xpk77ot6/mraPluLgnLAogICAgICAgIGNvbnN0IE5vdGlmaWNhdGlvbkRldGFpbHMoCiAgICAgICAgICBhbmRyb2lkOiBBbmRyb2lkTm90aWZpY2F0aW9uRGV0YWlscygKICAgICAgICAgICAgX2NoYW5uZWxJZCwKICAgICAgICAgICAgX2NoYW5uZWxOYW1lLAogICAgICAgICAgICBjaGFubmVsRGVzY3JpcHRpb246ICfml6Xljobkuovpobnpl7npkp/mj5DphpInLAogICAgICAgICAgICBpbXBvcnRhbmNlOiBJbXBvcnRhbmNlLm1heCwKICAgICAgICAgICAgcHJpb3JpdHk6IFByaW9yaXR5LmhpZ2gsCiAgICAgICAgICAgIGljb246ICdpY19ub3RpZmljYXRpb24nLAogICAgICAgICAgKSwKICAgICAgICApLAogICAgICApOwogICAgICByZXR1cm4gdHJ1ZTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgZGVidWdQcmludCgnW1Rhc2tSZW1pbmRlcl0g5rWL6K+V6YCa55+l5aSx6LSlOiAkZScpOwogICAgICBsYXN0RXJyb3IgPSAn5rWL6K+V6YCa55+l5aSx6LSlOiAkZSc7CiAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KICB9CgogIC8vLyDlj5bmtojmn5DkuovpobnnmoTmj5DphpIKICBGdXR1cmU8dm9pZD4gY2FuY2VsKGludCB0YXNrSWQpIGFzeW5jIHsKICAgIHRyeSB7CiAgICAgIGF3YWl0IF9hbGFybS5pbnZva2VNZXRob2Q8Ym9vbD4oJ2NhbmNlbCcsIHsnaWQnOiB0YXNrSWR9KTsKICAgICAgLy8g5ZCM5q2l5riF5o6J5o+S5Lu25L6n5Y+v6IO95q6L55WZ55qE5pen6LCD5bqm77yI5Y2H57qn5YmN5o6S55qE77yJCiAgICAgIGF3YWl0IF9wbHVnaW4uY2FuY2VsKHRhc2tJZCk7CiAgICB9IGNhdGNoIChlKSB7CiAgICAgIGRlYnVnUHJpbnQoJ1tUYXNrUmVtaW5kZXJdIOWPlua2iOaPkOmGkuWksei0pTogJGUnKTsKICAgIH0KICB9CgogIC8vLyDph43mjpLmiYDmnInmnKrliLDmnJ/mj5DphpLvvIjlhrflkK/liqggLyDlvIDmnLrlub/mkq0gLyDliIflm57liY3lj7Dml7bosIPnlKjvvIkKICBGdXR1cmU8dm9pZD4gcmVzY2hlZHVsZUFsbCgpIGFzeW5jIHsKICAgIHRyeSB7CiAgICAgIGZpbmFsIGxpc3QgPSBhd2FpdCBEaWFyeURhdGFiYXNlLmluc3RhbmNlLnBlbmRpbmdSZW1pbmRlcnMoKTsKICAgICAgdmFyIG9rID0gMDsKICAgICAgZm9yIChmaW5hbCB0IGluIGxpc3QpIHsKICAgICAgICBpZiAoYXdhaXQgc2NoZWR1bGUodCkpIG9rKys7CiAgICAgIH0KICAgICAgaWYgKGxhc3RFcnJvciAhPSBudWxsKSB7CiAgICAgICAgZGVidWdQcmludCgnW1Rhc2tSZW1pbmRlcl0g6YeN5o6S5a6M5oiQICRvay8ke2xpc3QubGVuZ3Rofe+8jCRsYXN0RXJyb3InKTsKICAgICAgfQogICAgfSBjYXRjaCAoZSkgewogICAgICAvLyDph43mjpLlpLHotKXkuI3lvbHlk43kuLvmtYHnqIsKICAgICAgZGVidWdQcmludCgnW1Rhc2tSZW1pbmRlcl0g6YeN5o6S5byC5bi4OiAkZScpOwogICAgfQogIH0KCiAgLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAIOaPkOmGkuWPr+mdoOaAp++8mua4oOmBk+mHjeimgeaApyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCiAgLy8vIOOAjOS6i+mhueaPkOmGkuOAjea4oOmBk+W9k+WJjeeahCoq5a6e6ZmFKirph43opoHmgKfvvJtgbnVsbGAg6KGo56S65rig6YGT5bCa5pyq5Yib5bu644CCCiAgLy8vCiAgLy8vIOa4oOmBk+S4gOaXpuWIm+W7uu+8jGltcG9ydGFuY2Ug5Lya6KKr57O757uf5oiW55So5oi35Zu65YyWIOKAlOKAlCDmlLnku6PnoIHph4znmoQgYEltcG9ydGFuY2UubWF4YAogIC8vLyDmmK/ml6DmlYjnmoTjgILlrp7mtYvlj5HnjrDpg6jliIYgUk9NIOS8muaKikhJR0gg6Z2Z6buY6ZmN57qn5Li6IERFRkFVTFTvvIhgbVVzZXJMb2NrZWRGaWVsZHM9MGAKICAvLy8g6K+05piO5bm26Z2e55So5oi35pON5L2c77yJ77yM6KGo546w5Li65Yiw54K56YCa55+l5LiN5by55qiq5bmF44CB6ZSB5bGP5LiN5pi+5YaF5a6577yM55So5oi36K+v5Lul5Li65rKh5ZON44CCCiAgLy8vIOWboOatpOW/hemhu+WcqOi/kOihjOaXtuivu+ecn+WunuWAvO+8jOWGjeW8leWvvOeUqOaIt+aJi+WKqOiwg+WbnuOAjOmHjeimgeOAjeOAggogIEZ1dHVyZTxpbnQ/PiBjaGFubmVsSW1wb3J0YW5jZSgpIGFzeW5jIHsKICAgIGlmICghUGxhdGZvcm0uaXNBbmRyb2lkKSByZXR1cm4gbnVsbDsKICAgIHRyeSB7CiAgICAgIHJldHVybiBhd2FpdCBfYWxhcm0uaW52b2tlTWV0aG9kPGludD4oJ2NoYW5uZWxJbXBvcnRhbmNlJyk7CiAgICB9IGNhdGNoIChlKSB7CiAgICAgIGRlYnVnUHJpbnQoJ1tUYXNrUmVtaW5kZXJdIOivu+WPlua4oOmBk+mHjeimgeaAp+Wksei0pTogJGUnKTsKICAgICAgcmV0dXJuIG51bGw7CiAgICB9CiAgfQoKICAvLy8g6Lez6L2s5Yiw5pys5bqU55So55qE57O757uf44CM6YCa55+l44CN6K6+572u6aG177yM5L6b55So5oi35oqK5rig6YGT6YeN6KaB5bqm6LCD5Zue44CM6YeN6KaB44CN44CCCiAgRnV0dXJlPGJvb2w+IG9wZW5Ob3RpZmljYXRpb25TZXR0aW5ncygpIGFzeW5jIHsKICAgIGlmICghUGxhdGZvcm0uaXNBbmRyb2lkKSByZXR1cm4gZmFsc2U7CiAgICB0cnkgewogICAgICByZXR1cm4gYXdhaXQgX2FsYXJtLmludm9rZU1ldGhvZDxib29sPignb3Blbk5vdGlmaWNhdGlvblNldHRpbmdzJykgPz8gZmFsc2U7CiAgICB9IGNhdGNoIChlKSB7CiAgICAgIGRlYnVnUHJpbnQoJ1tUYXNrUmVtaW5kZXJdIOaJk+W8gOmAmuefpeiuvue9ruWksei0pTogJGUnKTsKICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogIH0KCiAgLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAIOaPkOmGkuWPr+mdoOaAp++8muWQjuWPsOWtmOa0uyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCiAgLy8vIOaYr+WQpuW3suWKoOWFpeOAjOeUteaxoOS8mOWMluS4jeWPl+mZkOWItuOAjeWQjeWNleOAggogIC8vLwogIC8vLyDpl7npkp/opoHlnKjlkI7lj7DnqLPlrprop6blj5HvvIzns7vnu5/kuI3og73pmo/mhI/kvJHnnKDor6Xov5vnqIvvvIzov5nmmK/liY3nva7mnaHku7bkuYvkuIDjgIIKICAvLy8g5pyq5Yqg55m95ZCN5Y2V5pe26YOo5YiGIFJPTSDkvJrljovliLblkI7lj7DllKTphpLvvIzpl7npkp/lj6/og73lpKfluYXlu7bov5/nlJroh7PkuKLlpLHjgIIKICBGdXR1cmU8Ym9vbD4gaXNJZ25vcmluZ0JhdHRlcnlPcHRpbWl6YXRpb25zKCkgYXN5bmMgewogICAgaWYgKCFQbGF0Zm9ybS5pc0FuZHJvaWQpIHJldHVybiB0cnVlOwogICAgdHJ5IHsKICAgICAgcmV0dXJuIGF3YWl0IF9hbGFybS5pbnZva2VNZXRob2Q8Ym9vbD4oJ2lzSWdub3JpbmdCYXR0ZXJ5T3B0aW1pemF0aW9ucycpID8/IGZhbHNlOwogICAgfSBjYXRjaCAoZSkgewogICAgICBkZWJ1Z1ByaW50KCdbVGFza1JlbWluZGVyXSDor7vlj5bnlLXmsaDkvJjljJbnirbmgIHlpLHotKU6ICRlJyk7CiAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KICB9CgogIC8vLyDot7PovazliLDns7vnu5/nmoTnlLXmsaDkvJjljJborr7nva7pobXvvIzlvJXlr7znlKjmiLfmiormnKwgQXBwIOWKoOWFpeeZveWQjeWNleOAggogIEZ1dHVyZTxib29sPiBvcGVuQmF0dGVyeU9wdGltaXphdGlvblNldHRpbmdzKCkgYXN5bmMgewogICAgaWYgKCFQbGF0Zm9ybS5pc0FuZHJvaWQpIHJldHVybiBmYWxzZTsKICAgIHRyeSB7CiAgICAgIHJldHVybiBhd2FpdCBfYWxhcm0uaW52b2tlTWV0aG9kPGJvb2w+KCdvcGVuQmF0dGVyeU9wdGltaXphdGlvblNldHRpbmdzJykgPz8gZmFsc2U7CiAgICB9IGNhdGNoIChlKSB7CiAgICAgIGRlYnVnUHJpbnQoJ1tUYXNrUmVtaW5kZXJdIOaJk+W8gOeUteaxoOS8mOWMluiuvue9ruWksei0pTogJGUnKTsKICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogIH0KfQo=
+import 'dart:io';
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_local_notifications/flutter_local_notifications.dart';
+
+import 'diary_database.dart';
+
+/// 事项闹钟提醒
+///
+/// 调度与通知下发走**自建链路**（见 `MainActivity` 的 MethodChannel 与
+/// `TaskAlarmReceiver`），插件只保留两件事：初始化 + 发测试通知。
+///
+/// 换掉插件闹钟链路的原因（实测于本机Android 16 设备）：
+/// 插件的闹钟虽然能被系统正常唤起，但接收器内部要把整份通知详情用 Gson
+/// 从 Intent extras 反序列化后再重建通知，这一步会静默失败——通知从未进入
+/// 投递流程（`dumpsys notification` 的 `numEnqueuedByApp` 始终为 0），
+/// 用户表现为「到点完全没反应」，且没有任何报错可查。
+///
+/// 另外两个必须处理的点：
+/// 1. **精确闹钟权限**：Android 14（API 34）起，targetSdk ≥ 34 的应用
+///    **默认不授予** `SCHEDULE_EXACT_ALARM`。原生侧检测不到权限时会自动降级为
+///    `setWindow` 近似闹钟（仍会响，可能延迟几分钟），并回报给 Dart 提示用户。
+/// 2. **通知渠道**：Android 8+ 向不存在的渠道发通知会被系统**静默丢弃**，
+///    因此 [init] 与接收器都会确保渠道存在。
+///
+/// 应用启动时 [init] 会重排所有未到期的提醒。
+class TaskReminderService {
+  TaskReminderService._();
+
+  static final TaskReminderService instance = TaskReminderService._();
+
+  static const String _channelId = 'task_reminder';
+  static const String _channelName = '事项提醒';
+
+  /// 自建闹钟通道（MainActivity 里的 MethodChannel），直接用系统 AlarmManager 排程
+  static const MethodChannel _alarm = MethodChannel('me.iweek.CalendarDiary/alarm');
+
+  final FlutterLocalNotificationsPlugin _plugin =
+      FlutterLocalNotificationsPlugin();
+
+  bool _initialized = false;
+
+  /// 最近一次调度的结果说明：
+  /// - `null`：精确调度成功
+  /// - `'inexact'`：已降级为不精确提醒（无精确闹钟权限）
+  /// - 其他字符串：失败原因（供 UI 展示）
+  String? lastError;
+
+  Future<void> init() async {
+    if (_initialized) return;
+    _initialized = true;
+    // 通知小图标必须是 drawable 类型：插件用
+    // getIdentifier(name, "drawable", pkg) 解析，传 @mipmap/xxx 会返回 0，
+    // 系统会以「无有效小图标」静默丢弃通知。图标见 res/drawable/ic_notification.xml
+    const settings = InitializationSettings(
+      android: AndroidInitializationSettings('ic_notification'),
+    );
+    await _plugin.initialize(
+      settings,
+      onDidReceiveNotificationResponse: _onTap,
+    );
+    await _createChannel();
+    // 启动后重排所有未到期提醒
+    await rescheduleAll();
+  }
+
+  void _onTap(NotificationResponse response) {
+    // 点击通知暂无需特殊跳转
+  }
+
+  /// 显式创建通知渠道（幂等；渠道已存在时保留用户已调整的设置）
+  Future<void> _createChannel() async {
+    if (!Platform.isAndroid) return;
+    try {
+      const channel = AndroidNotificationChannel(
+        _channelId,
+        _channelName,
+        description: '日历事项闹钟提醒',
+        importance: Importance.max,
+      );
+      final android = _plugin.resolvePlatformSpecificImplementation<
+          AndroidFlutterLocalNotificationsPlugin>();
+      await android?.createNotificationChannel(channel);
+    } catch (e) {
+      debugPrint('[TaskReminder] 创建通知渠道失败: $e');
+    }
+  }
+
+  /// 申请 Android 13+ 通知权限，返回是否被授予。
+  Future<bool> ensurePermission() async {
+    if (!Platform.isAndroid) return true;
+    try {
+      final android = _plugin.resolvePlatformSpecificImplementation<
+          AndroidFlutterLocalNotificationsPlugin>();
+      final result = await android?.requestNotificationsPermission();
+      return result ?? true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  /// 是否拥有精确闹钟权限。
+  ///
+  /// Android 14+ 且 targetSdk ≥ 34 时**默认拒绝**，需用户在
+  /// 「设置 → 应用 → 特殊应用权限 → 闹钟和提醒」中开启。
+  Future<bool> canScheduleExact() async {
+    if (!Platform.isAndroid) return true;
+    try {
+      final android = _plugin.resolvePlatformSpecificImplementation<
+          AndroidFlutterLocalNotificationsPlugin>();
+      final can = await android?.canScheduleExactNotifications();
+      return can ?? false;
+    } catch (e) {
+      debugPrint('[TaskReminder] 查询精确闹钟权限失败: $e');
+      return false;
+    }
+  }
+
+  /// 打开系统「精确闹钟」授权页，返回用户是否授予。
+  Future<bool> openExactAlarmSettings() async {
+    if (!Platform.isAndroid) return true;
+    try {
+      final android = _plugin.resolvePlatformSpecificImplementation<
+          AndroidFlutterLocalNotificationsPlugin>();
+      final granted = await android?.requestExactAlarmsPermission();
+      return granted ?? false;
+    } catch (e) {
+      debugPrint('[TaskReminder] 请求精确闹钟权限失败: $e');
+      return false;
+    }
+  }
+
+  /// 为单个事项安排提醒（id = task.id）。时间过期或参数缺失则跳过。
+  ///
+  /// 走自建的 MethodChannel（MainActivity 用系统 AlarmManager 排程 + 自己的
+  /// 广播接收器发通知）。返回 false 表示**没有**注册成功，原因见 [lastError]。
+  Future<bool> schedule(TaskItem task) async {
+    lastError = null;
+    if (task.id == null || task.reminder == null) {
+      lastError = '事项未保存或未设置提醒时间';
+      return false;
+    }
+    if (task.reminder!.isBefore(DateTime.now())) {
+      lastError = '提醒时间已过';
+      return false;
+    }
+    try {
+      final exact = await _alarm.invokeMethod<bool>('schedule', {
+        'id': task.id,
+        'epoch': task.reminder!.millisecondsSinceEpoch,
+        'title': _channelName,
+        'body': task.content,
+      });
+      if (exact == true) return true;
+      // 无精确闹钟权限：原生侧已降级为近似闹钟，仍会响但可能延迟
+      lastError = 'inexact';
+      return true;
+    } catch (e) {
+      lastError = '调度失败: $e';
+      debugPrint('[TaskReminder] $lastError');
+      return false;
+    }
+  }
+
+  /// 立即发一条测试通知（绕过闹钟，直接验证「通知链路」是否正常）。
+  ///
+  /// 返回 true = 系统接受了这次投递。用于排查「闹钟到点没反应」到底是
+  /// 闹钟触发的问题还是通知本身发不出去的问题。
+  Future<bool> showTestNotification() async {
+    if (!Platform.isAndroid) return false;
+    await _createChannel();
+    try {
+      await _plugin.show(
+        999999,
+        '事项提醒',
+        '测试通知：如果你看到这条，说明通知链路正常',
+        const NotificationDetails(
+          android: AndroidNotificationDetails(
+            _channelId,
+            _channelName,
+            channelDescription: '日历事项闹钟提醒',
+            importance: Importance.max,
+            priority: Priority.high,
+            icon: 'ic_notification',
+          ),
+        ),
+      );
+      return true;
+    } catch (e) {
+      debugPrint('[TaskReminder] 测试通知失败: $e');
+      lastError = '测试通知失败: $e';
+      return false;
+    }
+  }
+
+  /// 取消某事项的提醒
+  Future<void> cancel(int taskId) async {
+    try {
+      await _alarm.invokeMethod<bool>('cancel', {'id': taskId});
+      // 同步清掉插件侧可能残留的旧调度（升级前排的）
+      await _plugin.cancel(taskId);
+    } catch (e) {
+      debugPrint('[TaskReminder] 取消提醒失败: $e');
+    }
+  }
+
+  /// 重排所有未到期提醒（冷启动 / 开机广播 / 切回前台时调用）
+  Future<void> rescheduleAll() async {
+    try {
+      final list = await DiaryDatabase.instance.pendingReminders();
+      var ok = 0;
+      for (final t in list) {
+        if (await schedule(t)) ok++;
+      }
+      if (lastError != null) {
+        debugPrint('[TaskReminder] 重排完成 $ok/${list.length}，$lastError');
+      }
+    } catch (e) {
+      // 重排失败不影响主流程
+      debugPrint('[TaskReminder] 重排异常: $e');
+    }
+  }
+
+  // ─────────────────────── 提醒可靠性：渠道重要性 ───────────────────────
+
+  /// 「事项提醒」渠道当前的**实际**重要性；`null` 表示渠道尚未创建。
+  ///
+  /// 渠道一旦创建，importance 会被系统或用户固化 —— 改代码里的 `Importance.max`
+  /// 是无效的。实测发现部分 ROM 会把HIGH 静默降级为 DEFAULT（`mUserLockedFields=0`
+  /// 说明并非用户操作），表现为到点通知不弹横幅、锁屏不显内容，用户误以为没响。
+  /// 因此必须在运行时读真实值，再引导用户手动调回「重要」。
+  Future<int?> channelImportance() async {
+    if (!Platform.isAndroid) return null;
+    try {
+      return await _alarm.invokeMethod<int>('channelImportance');
+    } catch (e) {
+      debugPrint('[TaskReminder] 读取渠道重要性失败: $e');
+      return null;
+    }
+  }
+
+  /// 跳转到本应用的系统「通知」设置页，供用户把渠道重要度调回「重要」。
+  Future<bool> openNotificationSettings() async {
+    if (!Platform.isAndroid) return false;
+    try {
+      return await _alarm.invokeMethod<bool>('openNotificationSettings') ?? false;
+    } catch (e) {
+      debugPrint('[TaskReminder] 打开通知设置失败: $e');
+      return false;
+    }
+  }
+
+  // ─────────────────────── 提醒可靠性：后台存活 ───────────────────────
+
+  /// 是否已加入「电池优化不受限制」名单。
+  ///
+  /// 闹钟要在后台稳定触发，系统不能随意休眠该进程，这是前置条件之一。
+  /// 未加白名单时部分 ROM 会压制后台唤醒，闹钟可能大幅延迟甚至丢失。
+  Future<bool> isIgnoringBatteryOptimizations() async {
+    if (!Platform.isAndroid) return true;
+    try {
+      return await _alarm.invokeMethod<bool>('isIgnoringBatteryOptimizations') ?? false;
+    } catch (e) {
+      debugPrint('[TaskReminder] 读取电池优化状态失败: $e');
+      return false;
+    }
+  }
+
+  /// 跳转到系统的电池优化设置页，引导用户把本 App 加入白名单。
+  Future<bool> openBatteryOptimizationSettings() async {
+    if (!Platform.isAndroid) return false;
+    try {
+      return await _alarm.invokeMethod<bool>('openBatteryOptimizationSettings') ?? false;
+    } catch (e) {
+      debugPrint('[TaskReminder] 打开电池优化设置失败: $e');
+      return false;
+    }
+  }
+}
